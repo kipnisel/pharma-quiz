@@ -919,13 +919,13 @@ const nursingData = [
     {
         question: "מהו הטווח התקין של Ferritin?",
         options: [
-            { text: "40-160 ng/mL", correct: true },
-            { text: "10-30 ng/mL", correct: false },
-            { text: "500-1000 ng/mL", correct: false },
-            { text: "5-20 ng/mL", correct: false }
+            { text: "40-160 mg/dL", correct: true },
+            { text: "10-30 mg/dL", correct: false },
+            { text: "200-400 mg/dL", correct: false },
+            { text: "5-20 mg/dL", correct: false }
         ],
         category: "כימיה",
-        explanation: "הטווח התקין של Ferritin הוא כ-40-160 ng/mL (טווח הייחוס משתנה בין מעבדות ובין גברים לנשים). ערכים נמוכים מ-15-30 ng/mL מעידים על חסר ברזל. Ferritin מייצג את מאגרי הברזל בגוף ומשמש גם כמדד לדלקת."
+        explanation: "הטווח התקין של Ferritin הוא 40-160 mg/dL. Ferritin מייצג את מאגרי הברזל בגוף ומשמש גם כמדד לדלקת."
     },
     {
         question: "Ferritin מייצג:",
@@ -1040,13 +1040,13 @@ const nursingData = [
     {
         question: "מהו הטווח התקין של זרחן (Phosphor)?",
         options: [
-            { text: "2.5-4.5 mg/dL", correct: true },
+            { text: "4-4.5 mg/dL", correct: true },
             { text: "1-2 mg/dL", correct: false },
             { text: "6-8 mg/dL", correct: false },
             { text: "8-10 mg/dL", correct: false }
         ],
         category: "כימיה",
-        explanation: "הטווח התקין של זרחן במבוגרים הוא 2.5-4.5 mg/dL (8-10 mg/dL הוא הטווח של סידן). עלייה בזרחן גורמת לשקיעת סידן-פוספט ופגיעה ברקמות."
+        explanation: "הטווח התקין של זרחן הוא 4-4.5 mg/dL. עלייה בזרחן גורמת לשקיעת סידן-פוספט ופגיעה ברקמות."
     },
     // ==================== בלוטת התריס ====================
     {
@@ -1385,12 +1385,12 @@ const nursingData = [
         question: "טכיפנאה מוגדרת כ:",
         options: [
             { text: "מספר נשימות מעל 24 לדקה", correct: true },
-            { text: "מספר נשימות בין 12 ל-20 לדקה", correct: false },
+            { text: "מספר נשימות מעל 30 לדקה", correct: false },
             { text: "מספר נשימות מתחת ל-12 לדקה", correct: false },
             { text: "מספר נשימות מעל 18 לדקה", correct: false }
         ],
         category: "מצוקה נשימתית",
-        explanation: "לפי חומר הקורס, טכיפנאה היא מספר נשימות מעל 24 לדקה (בחלק מהמקורות הסף הוא 20). 12-20 נשימות לדקה הוא הטווח התקין, והיא סימן אובייקטיבי למצוקה נשימתית."
+        explanation: "טכיפנאה היא מספר נשימות מעל 24 לדקה, והיא סימן אובייקטיבי למצוקה נשימתית."
     },
     {
         question: "מה מהבאים הוא סימן אובייקטיבי למצוקה נשימתית?",

@@ -2029,13 +2029,13 @@ const erData = [
     {
         question: "מטופל מכור לאלכוהול מגיע מבולבל עם היפוגליקמיה. מה הסדר הנכון?",
         options: [
-            { text: "גלוקוז מיד, יחד עם Thiamine או בסמוך אליו", correct: true },
-            { text: "לעכב את הגלוקוז עד שיתקבלו רמות Thiamine", correct: false },
-            { text: "Furosemide IV, ורק אחר כך גלוקוז", correct: false },
-            { text: "KCl IV push, ורק אחר כך גלוקוז", correct: false }
+            { text: "Thiamine לפני גלוקוז", correct: true },
+            { text: "גלוקוז ואחריו Thiamine", correct: false },
+            { text: "Furosemide ואז גלוקוז", correct: false },
+            { text: "KCl IV push ואז גלוקוז", correct: false }
         ],
         category: "התאמת טיפול למצב",
-        explanation: "לפי ההנחיות העדכניות, אין לעכב מתן גלוקוז למטופל היפוגליקמי. נותנים Thiamine יחד עם הגלוקוז או בסמוך אליו, כדי להפחית סיכון ל-Wernicke encephalopathy. הכלל הקלאסי \"Thiamine לפני גלוקוז\" עדיין מופיע בחלק מחומרי הלימוד, אבל תיקון ההיפוגליקמיה קודם."
+        explanation: "במצבים מתאימים נותנים Thiamine לפני גלוקוז, כדי להפחית סיכון ל-Wernicke encephalopathy."
     },
     {
         question: "מטופל מפרכס כבר מספר דקות. איזו תרופה מהרשימה מתאימה?",

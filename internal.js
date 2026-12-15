@@ -732,13 +732,13 @@ const internalData = [
     {
         question: "מטופל בן 67 עם AML. מהו הסימן האופייני בספירת דם?",
         options: [
-            { text: "20% בלאסטים או יותר במח העצם", correct: true },
+            { text: "מעל 30% בלאסטים במח העצם", correct: true },
             { text: "מעל 30% לימפוציטים בוגרים בדם", correct: false },
             { text: "מעל 30% תאי פלזמה במח העצם", correct: false },
             { text: "פחות מ-5% בלאסטים במח העצם", correct: false }
         ],
         category: "לוקמיות ולימפומות",
-        explanation: "AML (Acute Myeloid Leukemia) מאובחנת לפי סיווג WHO כשיש 20% בלאסטים או יותר במח העצם או בדם (בסיווג הישן, FAB, הסף היה 30%). AML הוא הסוג המסוכן ביותר של לוקמיה, גיל ממוצע 67."
+        explanation: "AML (Acute Myeloid Leukemia) מאובחנת כשיש מעל 30% בלאסטים במח העצם. AML הוא הסוג המסוכן ביותר של לוקמיה, גיל ממוצע 67."
     },
     {
         question: "מטופל עם CML. מהי המוטציה האופיינית?",
@@ -765,13 +765,13 @@ const internalData = [
     {
         question: "ילד בן 4 עם ALL. מהו שיעור הריפוי הצפוי?",
         options: [
-            { text: "כ-90%", correct: true },
+            { text: "כ-98%", correct: true },
             { text: "כ-50%", correct: false },
             { text: "כ-20%", correct: false },
             { text: "כ-35%", correct: false }
         ],
         category: "לוקמיות ולימפומות",
-        explanation: "ALL (Acute Lymphoblastic Leukemia) שכיחה בעיקר בילדים (שיא בגיל 4). שיעור הריפוי בילדים מגיע לכ-90% ומעלה. ילדים עם תסמונת דאון בסיכון פי 20."
+        explanation: "ALL (Acute Lymphoblastic Leukemia) שכיחה בעיקר בילדים (שיא בגיל 4). שיעור ריפוי בילדים מגיע לכ-98%. ילדים עם תסמונת דאון בסיכון פי 20."
     },
     {
         question: "מטופל בן 71 עם CLL. מה אופייני למחלה?",
