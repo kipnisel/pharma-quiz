@@ -3,10 +3,10 @@ const nutritionData = [
     {
         question: "מהו התפקיד העיקרי של הרוק בתהליך העיכול?",
         options: [
-            { text: "פירוק שומנים", correct: false },
-            { text: "פירוק עמילן באמצעות אנזים אמילאז", correct: true },
-            { text: "פירוק חלבונים", correct: false },
-            { text: "ספיגת מינרלים", correct: false }
+            { text: "פירוק עמילן באמצעות אמילאז", correct: true },
+            { text: "פירוק חלבונים באמצעות פפסין", correct: false },
+            { text: "פירוק לקטוז באמצעות לקטאז", correct: false },
+            { text: "פירוק סוכרוז באמצעות סוכראז", correct: false }
         ],
         category: "מערכת העיכול",
         explanation: "הרוק מכיל את האנזים אמילאז (עמילאז) שמתחיל את פירוק העמילן כבר בפה."
@@ -14,8 +14,8 @@ const nutritionData = [
     {
         question: "באיזה חלק של מערכת העיכול מתחיל פירוק החלבונים?",
         options: [
-            { text: "הפה", correct: false },
             { text: "הקיבה", correct: true },
+            { text: "הפה", correct: false },
             { text: "המעי הדק", correct: false },
             { text: "המעי הגס", correct: false }
         ],
@@ -25,9 +25,9 @@ const nutritionData = [
     {
         question: "מהו pH הקיבה?",
         options: [
+            { text: "1-2", correct: true },
             { text: "5-6", correct: false },
             { text: "7 (ניטרלי)", correct: false },
-            { text: "1-2", correct: true },
             { text: "3-4", correct: false }
         ],
         category: "מערכת העיכול",
@@ -36,10 +36,10 @@ const nutritionData = [
     {
         question: "מה תפקידם של מלחי המרה?",
         options: [
-            { text: "פירוק חלבונים", correct: false },
-            { text: "אמולסיפיקציה של שומנים - פירוק טיפות שומן גדולות לקטנות", correct: true },
-            { text: "ספיגת מים", correct: false },
-            { text: "פירוק עמילן", correct: false }
+            { text: "אמולסיפיקציה של שומנים", correct: true },
+            { text: "פירוק טריגליצרידים לחומצות שומן", correct: false },
+            { text: "הפעלת טריפסינוגן במעי הדק", correct: false },
+            { text: "ספיגת מים ואלקטרוליטים", correct: false }
         ],
         category: "מערכת העיכול",
         explanation: "מלחי המרה מבצעים אמולסיפיקציה - הם מפרקים טיפות שומן גדולות לטיפות קטנות כדי להגדיל את שטח הפנים לפעילות האנזים ליפאז."
@@ -47,8 +47,8 @@ const nutritionData = [
     {
         question: "היכן מיוצרת המרה?",
         options: [
-            { text: "בלבלב", correct: false },
             { text: "בכבד", correct: true },
+            { text: "בלבלב", correct: false },
             { text: "בכיס המרה", correct: false },
             { text: "בקיבה", correct: false }
         ],
@@ -58,10 +58,10 @@ const nutritionData = [
     {
         question: "מהם הווילי (Villi)?",
         options: [
-            { text: "בלוטות המפרישות מיצי עיכול", correct: false },
-            { text: "שרירים חלקים במעי", correct: false },
-            { text: "בליטות אצבעוניות במעי הדק המגדילות את שטח הספיגה", correct: true },
-            { text: "חיידקים במעי הגס", correct: false }
+            { text: "בליטות במעי הדק המגדילות את שטח הספיגה", correct: true },
+            { text: "בלוטות במעי הדק המפרישות אנזימי עיכול", correct: false },
+            { text: "קפלים בקיבה המגדילים את נפח האגירה", correct: false },
+            { text: "בליטות במעי הגס הסופחות מים ומלחים", correct: false }
         ],
         category: "מערכת העיכול",
         explanation: "הווילי הם בליטות אצבעוניות הנמצאות בדופן המעי הדק ומגדילות את שטח הספיגה. על גביהן ישנם מיקרווילי שמגדילים את השטח עוד יותר."
@@ -69,10 +69,10 @@ const nutritionData = [
     {
         question: "היכן מתבצעת עיקר ספיגת רכיבי המזון?",
         options: [
-            { text: "בקיבה", correct: false },
-            { text: "במעי הגס", correct: false },
-            { text: "בתריסריון ובג'ג'ונום (מעי ריק)", correct: true },
-            { text: "בוושט", correct: false }
+            { text: "בתריסריון ובג'ג'ונום", correct: true },
+            { text: "באיליום המרוחק ובמעי הגס", correct: false },
+            { text: "בקיבה ובתריסריון", correct: false },
+            { text: "במעי הגס ובחלחולת", correct: false }
         ],
         category: "מערכת העיכול",
         explanation: "עיקר הספיגה של חומצות אמינו, חד-סוכרים ושומנים מתרחש בג'ג'ונום ובחלק העליון של האיליום."
@@ -80,10 +80,10 @@ const nutritionData = [
     {
         question: "היכן נספג ויטמין B12?",
         options: [
-            { text: "בתריסריון", correct: false },
-            { text: "בג'ג'ונום", correct: false },
             { text: "בקצה המרוחק של האיליום", correct: true },
-            { text: "במעי הגס", correct: false }
+            { text: "בקיבה בעזרת Intrinsic Factor", correct: false },
+            { text: "בג'ג'ונום העליון", correct: false },
+            { text: "בתריסריון יחד עם הברזל", correct: false }
         ],
         category: "מערכת העיכול",
         explanation: "ויטמין B12 נספג בקצה המרוחק של האיליום בעזרת Intrinsic Factor. לכן כריתה של חלק זה מצריכה תוסף B12."
@@ -91,10 +91,10 @@ const nutritionData = [
     {
         question: "מהו כילומיקרון?",
         options: [
-            { text: "אנזים המפרק שומנים", correct: false },
-            { text: "ליפופרוטאין גדול הנוצר בתאי האפיתל של המעי המוביל שומנים דרך הלימפה", correct: true },
-            { text: "חלבון המסייע בספיגת סידן", correct: false },
-            { text: "הורמון המופרש מהקיבה", correct: false }
+            { text: "ליפופרוטאין המוביל שומן מהמעי ללימפה", correct: true },
+            { text: "ליפופרוטאין המוביל כולסטרול מהרקמות חזרה לכבד", correct: false },
+            { text: "אנזים לבלבי המפרק טריגליצרידים במעי הדק", correct: false },
+            { text: "חלבון נשא המוביל חומצות שומן חופשיות בדם", correct: false }
         ],
         category: "מערכת העיכול",
         explanation: "הכילומיקרון הוא ליפופרוטאין גדול שנוצר בתאי האפיתל של המעי ואורז טריגליצרידים, ויטמינים מסיסי שומן וכולסטרול. בגלל גודלו הוא עובר ללימפה ולא ישירות לדם."
@@ -102,9 +102,9 @@ const nutritionData = [
     {
         question: "כמה ליטר מים מגיעים למעי הדק ביממה?",
         options: [
+            { text: "כ-9 ליטר", correct: true },
             { text: "כ-2 ליטר", correct: false },
             { text: "כ-5 ליטר", correct: false },
-            { text: "כ-9 ליטר", correct: true },
             { text: "כ-15 ליטר", correct: false }
         ],
         category: "מערכת העיכול",
@@ -113,10 +113,10 @@ const nutritionData = [
     {
         question: "מה נספג במעי הגס?",
         options: [
-            { text: "חלבונים ושומנים בלבד", correct: false },
-            { text: "מים, מלחים, ויטמין K וויטמין B12 שמיוצרים על ידי חיידקים", correct: true },
-            { text: "גלוקוז וחומצות אמינו בלבד", correct: false },
-            { text: "שום דבר - המעי הגס רק מוציא פסולת", correct: false }
+            { text: "מים, מלחים וויטמינים K ו-B12", correct: true },
+            { text: "גלוקוז, חומצות אמינו וחומצות שומן", correct: false },
+            { text: "מים, מלחים, ברזל וחומצה פולית", correct: false },
+            { text: "מלחי מרה וויטמין B12 בעזרת Intrinsic Factor", correct: false }
         ],
         category: "מערכת העיכול",
         explanation: "במעי הגס נספגים מים (מגיעים כ-2 ליטר ורובם נספגים), מלחים (אשלגן, סידן, מגנזיום, אבץ, נתרן), וויטמינים K ו-B12 שמיוצרים על ידי חיידקים."
@@ -124,10 +124,10 @@ const nutritionData = [
     {
         question: "מדוע מומלץ ליטול ויטמין D עם אוכל שומני?",
         options: [
-            { text: "השומן מגן על הויטמין מפני חומצת הקיבה", correct: false },
-            { text: "ויטמין D הוא שומני ונדרש כילומיקרון שנוצר מספיגת שומנים כדי להיספג לדם", correct: true },
-            { text: "השומן מאט את העיכול ונותן יותר זמן לספיגה", correct: false },
-            { text: "ויטמין D מסיס רק בשומן חד בלתי רווי", correct: false }
+            { text: "הוא מסיס בשומן ונארז בכילומיקרון לספיגה", correct: true },
+            { text: "השומן מגן על הוויטמין מפני חומצת הקיבה", correct: false },
+            { text: "השומן מאט את התרוקנות הקיבה ומאריך את הספיגה", correct: false },
+            { text: "השומן מפעיל את הוויטמין לצורתו הפעילה בכבד", correct: false }
         ],
         category: "מערכת העיכול",
         explanation: "ויטמין D הוא ויטמין מסיס בשומן. כדי שייספג הוא צריך להיארז בכילומיקרון שנוצר כשיש ספיגת שומנים. ללא שומן, הכילומיקרון לא נוצר והויטמין יצא דרך הצואה."
@@ -135,10 +135,10 @@ const nutritionData = [
     {
         question: "מדוע שתיית חלב גורמת לשלשול אצל אנשים עם אי סבילות ללקטוז?",
         options: [
-            { text: "הלקטוז גורם לתגובה אלרגית במעי", correct: false },
-            { text: "הלקטוז לא מתפרק (חסר אנזים לקטאז), נשאר במעי ומושך מים", correct: true },
-            { text: "החלב מכיל חיידקים שפוגעים במעי", correct: false },
-            { text: "השומן שבחלב גורם לגירוי של המעי", correct: false }
+            { text: "חסר לקטאז, והלקטוז נשאר במעי ומושך מים", correct: true },
+            { text: "תגובה אלרגית לחלבון הלקטוז ברירית המעי", correct: false },
+            { text: "חסר ליפאז, ושומן החלב מגרה את דופן המעי", correct: false },
+            { text: "הלקטוז נספג מהר מדי ומושך מים לדם", correct: false }
         ],
         category: "מערכת העיכול",
         explanation: "באנשים עם אי סבילות ללקטוז חסר האנזים לקטאז. הלקטוז נשאר שלם במעי כדו-סוכר, מושך מים לתוך המעי (אוסמוזה), וחיידקים מתססים אותו ויוצרים גזים."
@@ -146,10 +146,10 @@ const nutritionData = [
     {
         question: "מהו IF (Intrinsic Factor) ומהו תפקידו?",
         options: [
-            { text: "הורמון שמעודד הפרשת מיצי קיבה", correct: false },
-            { text: "חלבון המופרש מהקיבה ונדרש לספיגת ויטמין B12 באיליום", correct: true },
-            { text: "אנזים שמפרק שומנים בתריסריון", correct: false },
-            { text: "נשא שמוביל ברזל בדם", correct: false }
+            { text: "חלבון מהקיבה לספיגת B12 באיליום", correct: true },
+            { text: "הורמון מהקיבה המעודד הפרשת חומצה", correct: false },
+            { text: "חלבון מהלבלב הנדרש לספיגת ברזל בתריסריון", correct: false },
+            { text: "אנזים מהקיבה המפרק חלבונים לפפטידים", correct: false }
         ],
         category: "מערכת העיכול",
         explanation: "Intrinsic Factor הוא חלבון המופרש מתאי הקיבה ונקשר לויטמין B12 כדי לאפשר את ספיגתו בקצה המרוחק של האיליום."
@@ -157,10 +157,10 @@ const nutritionData = [
     {
         question: "צואה שומנית (סטאטוריאה) מעידה על:",
         options: [
+            { text: "בעיה בלבלב או בכבד הפוגעת בעיכול שומנים", correct: true },
+            { text: "בעיה במעי הגס הפוגעת בספיגת מים", correct: false },
             { text: "צריכה מוגזמת של סיבים תזונתיים", correct: false },
-            { text: "בעיה בלבלב או בכבד הפוגעת בעיכול וספיגת שומנים", correct: true },
-            { text: "צריכה מוגזמת של חלבונים", correct: false },
-            { text: "חסר בויטמין C", correct: false }
+            { text: "חסר בלקטאז הפוגע בפירוק סוכר החלב", correct: false }
         ],
         category: "מערכת העיכול",
         explanation: "בדרך כלל 97% מהשומנים נספגים. צואה שומנית מעידה על בעיה בלבלב (חסר בליפאז) או בכבד/מרה (חסר במלחי מרה) הפוגעת בעיכול וספיגת שומנים. מצב זה נפוץ גם בסיסטיק פיברוזיס."
@@ -170,9 +170,9 @@ const nutritionData = [
         question: "מהם שלושת טיפוסי הגוף הגנטיים?",
         options: [
             { text: "אנדומורפי, מזומורפי, אקטומורפי", correct: true },
-            { text: "שרירי, שומני, עצמי", correct: false },
-            { text: "רזה, בינוני, שמן", correct: false },
-            { text: "גבוה, ממוצע, נמוך", correct: false }
+            { text: "היפרטרופי, היפרפלסטי, מעורב", correct: false },
+            { text: "אנדרואידי, גינקואידי, אינטרמדיאטי", correct: false },
+            { text: "ויסראלי, תת-עורי, שרירי", correct: false }
         ],
         category: "הרכב הגוף",
         explanation: "שלושת הטיפוסים: אקטומורפי (גבוהים ורזים), אנדומורפי (ירכיים רחבות, מאגרי שומן גדולים), מזומורפי (מבנה אתלטי, שרירי)."
@@ -180,8 +180,8 @@ const nutritionData = [
     {
         question: "מהו הטווח הבריא של BMI?",
         options: [
-            { text: "15-20", correct: false },
             { text: "19-25", correct: true },
+            { text: "15-18.5", correct: false },
             { text: "25-30", correct: false },
             { text: "20-30", correct: false }
         ],
@@ -191,10 +191,10 @@ const nutritionData = [
     {
         question: "מהי אחת המגבלות העיקריות של מדד BMI?",
         options: [
-            { text: "הוא לא מתאים לאנשים מתחת לגיל 20", correct: false },
-            { text: "הוא לא מבדיל בין מסת שריר למסת שומן", correct: true },
-            { text: "הוא לא לוקח בחשבון גובה", correct: false },
-            { text: "הוא מדויק רק לנשים", correct: false }
+            { text: "לא מבדיל בין מסת שריר לשומן", correct: true },
+            { text: "לא לוקח בחשבון את גובה הנבדק", correct: false },
+            { text: "מחושב לפי היקף מותניים ולא משקל", correct: false },
+            { text: "דורש מכשיר הדמיה יקר", correct: false }
         ],
         category: "הרכב הגוף",
         explanation: "BMI לא לוקח בחשבון מגדר, גיל, מבנה גוף, אחוז שומן ופיזורו בגוף. ספורטאי עם מסת שריר גדולה יקבל BMI גבוה למרות שהוא בריא."
@@ -202,9 +202,9 @@ const nutritionData = [
     {
         question: "מהו היקף מותניים המעיד על סיכון בריאותי אצל נשים?",
         options: [
+            { text: "מעל 88 ס\"מ", correct: true },
             { text: "מעל 72 ס\"מ", correct: false },
             { text: "מעל 80 ס\"מ", correct: false },
-            { text: "מעל 88 ס\"מ", correct: true },
             { text: "מעל 102 ס\"מ", correct: false }
         ],
         category: "הרכב הגוף",
@@ -213,10 +213,10 @@ const nutritionData = [
     {
         question: "מהו ההבדל בין שומן תת-עורי לשומן ויסראלי?",
         options: [
-            { text: "שומן תת-עורי נמצא סביב האיברים ושומן ויסראלי מתחת לעור", correct: false },
-            { text: "שומן תת-עורי בריא יחסית, שומן ויסראלי מפריש חומרים דלקתיים ומגביר סיכון למחלות", correct: true },
-            { text: "אין הבדל משמעותי ביניהם", correct: false },
-            { text: "שומן ויסראלי קיים רק אצל גברים", correct: false }
+            { text: "הוויסראלי פעיל דלקתית ומגביר סיכון מטבולי", correct: true },
+            { text: "התת-עורי נמצא סביב האיברים והוויסראלי מתחת לעור", correct: false },
+            { text: "התת-עורי מגביר עמידות לאינסולין יותר מהוויסראלי", correct: false },
+            { text: "הוויסראלי מגן על האיברים ומפחית סיכון לבבי", correct: false }
         ],
         category: "הרכב הגוף",
         explanation: "שומן תת-עורי הוא בריא יחסית. שומן ויסראלי (תוך-בטני) מפריש חומרים פרו-דלקתיים, גורם לעמידות לאינסולין ומהווה גורם סיכון לתחלואה קרדיווסקולרית."
@@ -224,10 +224,10 @@ const nutritionData = [
     {
         question: "מהי השמנת 'תפוח' לעומת השמנת 'אגס'?",
         options: [
-            { text: "תפוח - השמנה בירכיים, אגס - השמנה בבטן", correct: false },
-            { text: "תפוח - השמנה מרכזית/בטנית (אנדרואידית), אגס - השמנה בפלג גוף תחתון (גינקואידית)", correct: true },
-            { text: "שתיהן זהות אך בגילאים שונים", correct: false },
-            { text: "תפוח - השמנה תת-עורית, אגס - השמנה ויסראלית", correct: false }
+            { text: "תפוח - השמנה בטנית, אגס - השמנה בירכיים", correct: true },
+            { text: "תפוח - השמנה בירכיים, אגס - השמנה בטנית", correct: false },
+            { text: "תפוח - השמנה תת-עורית, אגס - השמנה ויסראלית", correct: false },
+            { text: "תפוח - אופיינית לנשים, אגס - אופיינית לגברים", correct: false }
         ],
         category: "הרכב הגוף",
         explanation: "השמנת תפוח (אנדרואידית) היא השמנה מרכזית בבטן, אופיינית לגברים ומזיקה יותר. השמנת אגס (גינקואידית) היא בירכיים, אופיינית לנשים ופחות מסוכנת."
@@ -235,10 +235,10 @@ const nutritionData = [
     {
         question: "מהי שיטת BIA למדידת הרכב גוף?",
         options: [
+            { text: "זרם חשמלי חלש, המוליך טוב יותר בשריר", correct: true },
+            { text: "זרם חשמלי חלש, המוליך טוב יותר בשומן", correct: false },
             { text: "מדידת עובי קפלי עור בעזרת קליפר", correct: false },
-            { text: "שיטה המבוססת על מוליכות חשמלית - רקמת שריר עשירה במים ומוליכה חשמל טוב יותר", correct: true },
-            { text: "צילום רנטגן בשני רמות אנרגיה", correct: false },
-            { text: "מדידת נפח הגוף במים", correct: false }
+            { text: "שקילה הידרוסטטית ומדידת נפח הגוף במים", correct: false }
         ],
         category: "הרכב הגוף",
         explanation: "BIA (Bioelectrical Impedance Analysis) מעבירה זרם חשמלי חלש בגוף. רקמת שריר עשירה במים (73%) ומוליכה טוב, בעוד רקמת שומן דלה במים (10-20%) ומוליכה פחות. מוליכות גבוהה = אחוז שומן נמוך."
@@ -246,10 +246,10 @@ const nutritionData = [
     {
         question: "מהי שיטת DEXA?",
         options: [
-            { text: "מדידת שומן בעזרת אולטרסאונד", correct: false },
-            { text: "השיטה המדויקת ביותר, מבוססת על קרינת רנטגן, מודדת שומן, שריר וצפיפות עצם", correct: true },
-            { text: "מדידת התנגדות חשמלית", correct: false },
-            { text: "מדידת קפלי עור", correct: false }
+            { text: "קרינת רנטגן המודדת שומן, שריר וצפיפות עצם", correct: true },
+            { text: "אולטרסאונד המודד עובי שומן תת-עורי ושריר", correct: false },
+            { text: "זרם חשמלי המודד מים, שומן וצפיפות עצם", correct: false },
+            { text: "תהודה מגנטית המודדת שומן ויסראלי ושריר", correct: false }
         ],
         category: "הרכב הגוף",
         explanation: "DEXA (Dual Energy X-ray Absorptiometry) היא השיטה המדויקת ביותר. משתמשת בקרני X בשתי רמות אנרגיה ומודדת מסת שומן, מסת שריר וצפיפות עצם. הקרינה מינימלית."
@@ -257,10 +257,10 @@ const nutritionData = [
     {
         question: "מהו הלפטין?",
         options: [
-            { text: "הורמון הרעב המופרש מהקיבה", correct: false },
-            { text: "הורמון השובע המופרש מרקמת השומן", correct: true },
-            { text: "אנזים המפרק שומנים", correct: false },
-            { text: "ויטמין המסייע בספיגת סידן", correct: false }
+            { text: "הורמון שובע מרקמת השומן", correct: true },
+            { text: "הורמון רעב מרקמת השומן", correct: false },
+            { text: "הורמון רעב המופרש מהקיבה", correct: false },
+            { text: "הורמון שובע המופרש מהלבלב", correct: false }
         ],
         category: "הרכב הגוף",
         explanation: "הלפטין הוא הורמון השובע המופרש מרקמת השומן. ככל שיש יותר שומן מופרש יותר לפטין. בהשמנה מתפתחת עמידות ללפטין והמוח מפסיק להגיב לו."
@@ -268,10 +268,10 @@ const nutritionData = [
     {
         question: "מהי Hypertrophy לעומת Hyperplasia ברקמת שומן?",
         options: [
-            { text: "Hypertrophy - גידול במספר תאי שומן, Hyperplasia - גידול בנפח התאים", correct: false },
-            { text: "Hypertrophy - גידול בנפח תאי השומן, Hyperplasia - ייצור תאי שומן חדשים", correct: true },
-            { text: "שתי התופעות זהות", correct: false },
-            { text: "Hypertrophy קורה רק אצל מבוגרים", correct: false }
+            { text: "Hypertrophy - גידול בנפח התאים, Hyperplasia - גידול במספרם", correct: true },
+            { text: "Hypertrophy - גידול במספר התאים, Hyperplasia - גידול בנפחם", correct: false },
+            { text: "Hypertrophy - פירוק תאי שומן, Hyperplasia - ייצור תאים חדשים", correct: false },
+            { text: "Hypertrophy - גידול בתאי שריר, Hyperplasia - גידול בתאי שומן", correct: false }
         ],
         category: "הרכב הגוף",
         explanation: "בשלב ראשון תאי השומן הקיימים גדלים בנפח (Hypertrophy). בהמשך, אם ממשיכים לאכול עודף, נוצרים תאי שומן חדשים (Hyperplasia). הבעיה - בירידה במשקל מספר התאים כמעט לא יורד."
@@ -279,9 +279,9 @@ const nutritionData = [
     {
         question: "כמה אחוזים ממי הגוף מצויים ברקמת השריר?",
         options: [
+            { text: "73%", correct: true },
             { text: "30%", correct: false },
             { text: "50%", correct: false },
-            { text: "73%", correct: true },
             { text: "90%", correct: false }
         ],
         category: "הרכב הגוף",
@@ -291,10 +291,10 @@ const nutritionData = [
     {
         question: "כמה קילו-קלוריות מספק 1 גרם שומן?",
         options: [
-            { text: "4 קק\"ל", correct: false },
-            { text: "7 קק\"ל", correct: false },
             { text: "9 קק\"ל", correct: true },
-            { text: "2 קק\"ל", correct: false }
+            { text: "7 קק\"ל", correct: false },
+            { text: "4 קק\"ל", correct: false },
+            { text: "12 קק\"ל", correct: false }
         ],
         category: "מאזן אנרגיה",
         explanation: "1 גרם שומן = 9 קק\"ל. לעומת זאת: פחמימות = 4 קק\"ל, חלבון = 4 קק\"ל, אלכוהול = 7 קק\"ל, סיבים = 2 קק\"ל."
@@ -302,8 +302,8 @@ const nutritionData = [
     {
         question: "כמה קילו-קלוריות מספק 1 גרם חלבון?",
         options: [
-            { text: "2 קק\"ל", correct: false },
             { text: "4 קק\"ל", correct: true },
+            { text: "2 קק\"ל", correct: false },
             { text: "7 קק\"ל", correct: false },
             { text: "9 קק\"ל", correct: false }
         ],
@@ -313,10 +313,10 @@ const nutritionData = [
     {
         question: "כמה קילו-קלוריות מספק 1 גרם אלכוהול?",
         options: [
-            { text: "4 קק\"ל", correct: false },
             { text: "7 קק\"ל", correct: true },
+            { text: "4 קק\"ל", correct: false },
             { text: "9 קק\"ל", correct: false },
-            { text: "2 קק\"ל", correct: false }
+            { text: "12 קק\"ל", correct: false }
         ],
         category: "מאזן אנרגיה",
         explanation: "1 גרם אלכוהול = 7 קק\"ל. האלכוהול עשיר בקלוריות - יותר מפחמימות וחלבון (4 קק\"ל) אך פחות משומן (9 קק\"ל)."
@@ -324,10 +324,10 @@ const nutritionData = [
     {
         question: "מהו NEAT?",
         options: [
-            { text: "האפקט התרמי של המזון", correct: false },
-            { text: "קלוריות שנשרפות בפעילות גופנית יזומה", correct: false },
-            { text: "קלוריות שנשרפות בפעילות גופנית ספונטנית של אורח חיים פעיל", correct: true },
-            { text: "צריכה בסיסית של אנרגיה במנוחה", correct: false }
+            { text: "קלוריות מפעילות ספונטנית שאינה אימון", correct: true },
+            { text: "קלוריות מפעילות גופנית מתוכננת ויזומה", correct: false },
+            { text: "קלוריות המושקעות בעיכול וספיגת מזון", correct: false },
+            { text: "קלוריות לתפקוד בסיסי של הגוף במנוחה", correct: false }
         ],
         category: "מאזן אנרגיה",
         explanation: "NEAT (Non-Exercise Activity Thermogenesis) הוא הקלוריות שנשרפות מפעילות ספונטנית - מדרגות, קימה מהכיסא, הליכה. אנשים עם NEAT גבוה הם הרזים יותר."
@@ -335,10 +335,10 @@ const nutritionData = [
     {
         question: "מהו TEF (Thermic Effect of Food)?",
         options: [
-            { text: "כמות החום שנפלטת בזמן בישול", correct: false },
-            { text: "הקלוריות שהגוף מוציא על עיכול וספיגת המזון", correct: true },
-            { text: "כמות הקלוריות שנשרפות בשינה", correct: false },
-            { text: "הערך הקלורי של המזון", correct: false }
+            { text: "האנרגיה המושקעת בעיכול המזון", correct: true },
+            { text: "הערך הקלורי שמשתחרר מפירוק המזון", correct: false },
+            { text: "האנרגיה הנשרפת בפעילות ספונטנית", correct: false },
+            { text: "האנרגיה הדרושה לתפקוד בסיסי במנוחה", correct: false }
         ],
         category: "מאזן אנרגיה",
         explanation: "TEF הוא האפקט התרמי של המזון - כ-10% מההוצאה האנרגטית היומית. לחלבונים יש את האפקט התרמי הגבוה ביותר מבין המאקרונוטריאנטים."
@@ -346,9 +346,9 @@ const nutritionData = [
     {
         question: "לאיזה מאקרונוטריאנט יש את האפקט התרמי הגבוה ביותר?",
         options: [
+            { text: "חלבונים", correct: true },
             { text: "שומנים", correct: false },
             { text: "פחמימות", correct: false },
-            { text: "חלבונים", correct: true },
             { text: "סיבים תזונתיים", correct: false }
         ],
         category: "מאזן אנרגיה",
@@ -357,9 +357,9 @@ const nutritionData = [
     {
         question: "איזה איבר מוציא הכי הרבה אנרגיה במנוחה?",
         options: [
+            { text: "הכבד", correct: true },
             { text: "המוח", correct: false },
             { text: "הלב", correct: false },
-            { text: "הכבד", correct: true },
             { text: "השרירים", correct: false }
         ],
         category: "מאזן אנרגיה",
@@ -368,8 +368,8 @@ const nutritionData = [
     {
         question: "במאזן אנרגטי שלילי (ירידה במשקל), כמה אחוז מהירידה הוא ממסת השומן?",
         options: [
-            { text: "50-60%", correct: false },
             { text: "75-80%", correct: true },
+            { text: "50-60%", correct: false },
             { text: "90-95%", correct: false },
             { text: "100%", correct: false }
         ],
@@ -379,8 +379,8 @@ const nutritionData = [
     {
         question: "כמה אחוז מההוצאה האנרגטית היומית מוקדש לתפקוד בסיסי של מערכות הגוף (RMR)?",
         options: [
-            { text: "30-40%", correct: false },
             { text: "60-80%", correct: true },
+            { text: "30-40%", correct: false },
             { text: "10-20%", correct: false },
             { text: "50%", correct: false }
         ],
@@ -390,10 +390,10 @@ const nutritionData = [
     {
         question: "מה ההמלצה לגבי פעילות גופנית לירידה במשקל?",
         options: [
-            { text: "פעילות גופנית בלבד מספיקה", correct: false },
-            { text: "פעילות אירובית בלבד", correct: false },
-            { text: "שילוב תזונה ופעילות גופנית כולל אימוני כוח", correct: true },
-            { text: "רק דיאטה, פעילות גופנית לא עוזרת", correct: false }
+            { text: "שילוב תזונה, פעילות אירובית ואימוני כוח", correct: true },
+            { text: "פעילות אירובית ממושכת ללא שינוי תזונתי", correct: false },
+            { text: "דיאטה דלת קלוריות ללא פעילות גופנית", correct: false },
+            { text: "שילוב תזונה ופעילות אירובית, ללא אימוני כוח", correct: false }
         ],
         category: "מאזן אנרגיה",
         explanation: "פעילות אירובית בלבד מורידה רק כ-0.3 ק\"ג שומן לשבוע. חייב שילוב של תזונה ופעילות גופנית. פעילות אירובית מורידה שומן תת-עורי ואימוני כוח מורידים שומן ויסראלי ובונים שריר."
@@ -402,8 +402,8 @@ const nutritionData = [
     {
         question: "מהם שלושת סוגי החד-סוכרים העיקריים?",
         options: [
-            { text: "סוכרוז, לקטוז, מלטוז", correct: false },
             { text: "גלוקוז, פרוקטוז, גלקטוז", correct: true },
+            { text: "סוכרוז, לקטוז, מלטוז", correct: false },
             { text: "עמילן, גליקוגן, תאית", correct: false },
             { text: "עמילוז, עמילופקטין, פקטין", correct: false }
         ],
@@ -413,8 +413,8 @@ const nutritionData = [
     {
         question: "ממה מורכב סוכרוז (הסוכר הלבן)?",
         options: [
-            { text: "גלוקוז + גלקטוז", correct: false },
             { text: "גלוקוז + פרוקטוז", correct: true },
+            { text: "גלוקוז + גלקטוז", correct: false },
             { text: "גלוקוז + גלוקוז", correct: false },
             { text: "פרוקטוז + גלקטוז", correct: false }
         ],
@@ -424,9 +424,9 @@ const nutritionData = [
     {
         question: "ממה מורכב לקטוז (סוכר החלב)?",
         options: [
+            { text: "גלוקוז + גלקטוז", correct: true },
             { text: "גלוקוז + פרוקטוז", correct: false },
             { text: "גלוקוז + גלוקוז", correct: false },
-            { text: "גלוקוז + גלקטוז", correct: true },
             { text: "פרוקטוז + גלקטוז", correct: false }
         ],
         category: "פחמימות",
@@ -435,10 +435,10 @@ const nutritionData = [
     {
         question: "מהו ההבדל בין עמילוז לעמילופקטין?",
         options: [
-            { text: "עמילוז נמצא רק בבעלי חיים, עמילופקטין בצמחים", correct: false },
-            { text: "עמילוז - שרשרת לא מסועפת, עמיד לפירוק; עמילופקטין - מסועף, מתפרק בקלות", correct: true },
-            { text: "עמילוז הוא סוכר פשוט, עמילופקטין מורכב", correct: false },
-            { text: "אין הבדל משמעותי", correct: false }
+            { text: "עמילוז - לא מסועף; עמילופקטין - מסועף", correct: true },
+            { text: "עמילוז - מסועף ומתפרק מהר; עמילופקטין - לא מסועף", correct: false },
+            { text: "עמילוז - מאוחסן בכבד; עמילופקטין - בשרירים", correct: false },
+            { text: "עמילוז - חד-סוכר; עמילופקטין - רב-סוכר מסועף", correct: false }
         ],
         category: "פחמימות",
         explanation: "עמילוז הוא שרשרת לא מסועפת, עמיד לפעילות אנזימטית ומשחרר גלוקוז לאט (נפוץ בקטניות). עמילופקטין הוא מסועף, מתפרק בקלות ונמצא בפסטות ודגנים."
@@ -446,10 +446,10 @@ const nutritionData = [
     {
         question: "מהו אינדקס גליקמי (GI)?",
         options: [
-            { text: "כמות הסוכר במזון", correct: false },
-            { text: "מדד בין 0-100 המבטא את קצב העלייה ברמת הגלוקוז בדם אחרי אכילת מזון", correct: true },
-            { text: "כמות הקלוריות במנת מזון", correct: false },
-            { text: "יחס בין פחמימות לחלבון במזון", correct: false }
+            { text: "מדד לקצב עליית הגלוקוז בדם אחרי אכילת מזון", correct: true },
+            { text: "מדד לכמות הפחמימות במנה סטנדרטית של מזון", correct: false },
+            { text: "מדד לקצב הפרשת האינסולין מהלבלב אחרי ארוחה", correct: false },
+            { text: "מדד לתכולת הסוכרים הפשוטים במזון", correct: false }
         ],
         category: "פחמימות",
         explanation: "אינדקס גליקמי הוא מדד כמותי בין 0-100% שמבטא את התגובה הגליקמית - כלומר כמה מהר ובכמה עולה רמת הגלוקוז בדם אחרי אכילת מזון. נמוך = פחות מ-55, גבוה = מעל 70."
@@ -457,9 +457,9 @@ const nutritionData = [
     {
         question: "איזה מזון בעל אינדקס גליקמי נמוך?",
         options: [
+            { text: "קטניות", correct: true },
             { text: "לחם לבן", correct: false },
             { text: "אורז לבן", correct: false },
-            { text: "קטניות", correct: true },
             { text: "תפוחי אדמה", correct: false }
         ],
         category: "פחמימות",
@@ -468,8 +468,8 @@ const nutritionData = [
     {
         question: "מהי רמת גלוקוז תקינה בדם?",
         options: [
-            { text: "40-70 מ\"ג/100 מ\"ל", correct: false },
             { text: "70-100 מ\"ג/100 מ\"ל", correct: true },
+            { text: "40-70 מ\"ג/100 מ\"ל", correct: false },
             { text: "100-150 מ\"ג/100 מ\"ל", correct: false },
             { text: "150-200 מ\"ג/100 מ\"ל", correct: false }
         ],
@@ -479,10 +479,10 @@ const nutritionData = [
     {
         question: "מה המשמעות של 'ללא סוכר' על מוצר מזון?",
         options: [
-            { text: "המוצר לא מכיל שום סוג של סוכר", correct: false },
-            { text: "המוצר לא מכיל סוכרוז אך עשוי להכיל תחליפי סוכר כמו פרוקטוז או רב-כהלים", correct: true },
-            { text: "המוצר מתאים לחולי סוכרת", correct: false },
-            { text: "המוצר דל בקלוריות", correct: false }
+            { text: "ללא סוכרוז, אך ייתכנו תחליפי סוכר", correct: true },
+            { text: "אינו מכיל פחמימות ומתאים לחולי סוכרת", correct: false },
+            { text: "אינו מכיל קלוריות מסוכר ומתאים לדיאטה", correct: false },
+            { text: "אינו מכיל פרוקטוז, אך עשוי להכיל סוכרוז", correct: false }
         ],
         category: "פחמימות",
         explanation: "\"ללא סוכר\" = לא מכיל סוכרוז, אך עשוי להכיל פרוקטוז, סורביטול, מניטול וקסיליטול שהם בעלי ערך קלורי. עשוי להכיל גם שומן וקמח לבן ואינו בהכרח מתאים לדיאטה."
@@ -490,8 +490,8 @@ const nutritionData = [
     {
         question: "כמה מהגליקוגן בגוף מצוי בשרירים וכמה בכבד?",
         options: [
-            { text: "50% בשרירים, 50% בכבד", correct: false },
             { text: "75% בשרירים, 25% בכבד", correct: true },
+            { text: "50% בשרירים, 50% בכבד", correct: false },
             { text: "25% בשרירים, 75% בכבד", correct: false },
             { text: "90% בשרירים, 10% בכבד", correct: false }
         ],
@@ -501,10 +501,10 @@ const nutritionData = [
     {
         question: "מדוע פחמימות חשובות גם כשיש שומנים וחלבונים?",
         options: [
-            { text: "הם מקור בלעדי לאנרגיה לכל תאי הגוף", correct: false },
-            { text: "הם מקור בלעדי לאנרגיה למוח ולתאי דם אדומים ומונעים פירוק חלבון לאנרגיה", correct: true },
-            { text: "הם היחידים שמספקים ויטמינים", correct: false },
-            { text: "רק פחמימות יכולות להיאגר כגליקוגן", correct: false }
+            { text: "דלק עיקרי למוח ולכדוריות אדומות, וחוסכות חלבון", correct: true },
+            { text: "מקור בלעדי לשריר הלב ולכבד ומונעות פירוק שומן", correct: false },
+            { text: "מקור בלעדי לכל תאי הגוף ומונעות אגירת שומן", correct: false },
+            { text: "היחידות שנאגרות בגוף כמאגר אנרגיה ארוך טווח", correct: false }
         ],
         category: "פחמימות",
         explanation: "פחמימות הן מקור אנרגיה בלעדי למוח ולתאי דם אדומים. כשיש מספיק פחמימות, הגוף נמנע מפירוק חלבון (בעיקר שרירים) כמקור אנרגיה חלופי."
@@ -512,9 +512,9 @@ const nutritionData = [
     {
         question: "משלושת חלקי גרעין הדגן, איזה חלק נשאר בדגנים מעובדים?",
         options: [
+            { text: "האנדוספרם", correct: true },
             { text: "הנבט", correct: false },
             { text: "הקליפה (סובין)", correct: false },
-            { text: "האנדוספרם", correct: true },
             { text: "כל שלושת החלקים", correct: false }
         ],
         category: "פחמימות",
@@ -524,9 +524,9 @@ const nutritionData = [
     {
         question: "מה ההמלצה לצריכת סיבים תזונתיים ביום למבוגר?",
         options: [
+            { text: "25-35 גרם", correct: true },
             { text: "5-10 גרם", correct: false },
             { text: "15 גרם", correct: false },
-            { text: "25-35 גרם", correct: true },
             { text: "50-60 גרם", correct: false }
         ],
         category: "סיבים תזונתיים",
@@ -535,10 +535,10 @@ const nutritionData = [
     {
         question: "מה ההבדל בין סיבים מסיסים ללא מסיסים במים?",
         options: [
-            { text: "סיבים מסיסים נמצאים רק בדגנים, לא מסיסים רק בירקות", correct: false },
-            { text: "מסיסים סופחים מים ויוצרים ג'ל צמיגי המאט ספיגה; לא מסיסים שומרים על נפח ומזרזים מעבר מזון", correct: true },
-            { text: "אין הבדל בריאותי ביניהם", correct: false },
-            { text: "מסיסים מתפרקים בקיבה, לא מסיסים רק במעי הגס", correct: false }
+            { text: "מסיסים יוצרים ג'ל; לא מסיסים מגדילים נפח צואה", correct: true },
+            { text: "מסיסים מגדילים נפח צואה; לא מסיסים יוצרים ג'ל צמיגי", correct: false },
+            { text: "מסיסים מתפרקים בקיבה; לא מסיסים מתפרקים במעי הדק", correct: false },
+            { text: "מסיסים מעלים כולסטרול; לא מסיסים מורידים אותו", correct: false }
         ],
         category: "סיבים תזונתיים",
         explanation: "סיבים מסיסים (כמו פקטין) סופחים מים ויוצרים ג'ל צמיגי שמאט ספיגת גלוקוז וכולסטרול. סיבים לא מסיסים (כמו תאית) שומרים על נפח הצואה ומזרזים את מעבר המזון, מונעים עצירות."
@@ -546,10 +546,10 @@ const nutritionData = [
     {
         question: "מהי פרה-ביוטיקה?",
         options: [
-            { text: "חיידקים טובים שמוסיפים למזון", correct: false },
-            { text: "סיבים תזונתיים שמשמשים מצע מזון לחיידקים ידידותיים במעי", correct: true },
-            { text: "תרופות נגד חיידקים", correct: false },
-            { text: "ויטמינים המסייעים לעיכול", correct: false }
+            { text: "סיבים המשמשים מזון לחיידקי המעי", correct: true },
+            { text: "חיידקים ידידותיים חיים המוספים למוצרי מזון", correct: false },
+            { text: "אנזימי עיכול צמחיים המסייעים לפירוק סיבים", correct: false },
+            { text: "תוספי ויטמינים המיוצרים על ידי חיידקי המעי", correct: false }
         ],
         category: "סיבים תזונתיים",
         explanation: "פרה-ביוטיקה הם סיבים תזונתיים שלא מתעכלים אלא משמשים מצע מזון לחיידקים הידידותיים במעי. נמצאים בתפוחים, שום, בצל, שיבולת שועל ובננה."
@@ -557,10 +557,10 @@ const nutritionData = [
     {
         question: "מה ההבדל בין פרה-ביוטיקה לפרו-ביוטיקה?",
         options: [
-            { text: "אין הבדל, שתיהן אותו דבר", correct: false },
-            { text: "פרה-ביוטיקה = מזון לחיידקים הטובים (סיבים), פרו-ביוטיקה = החיידקים הטובים עצמם", correct: true },
-            { text: "פרה-ביוטיקה = חיידקים, פרו-ביוטיקה = סיבים", correct: false },
-            { text: "שתיהן סוגים של ויטמינים", correct: false }
+            { text: "פרה-ביוטיקה = מזון לחיידקים, פרו-ביוטיקה = החיידקים עצמם", correct: true },
+            { text: "פרה-ביוטיקה = החיידקים עצמם, פרו-ביוטיקה = מזון לחיידקים", correct: false },
+            { text: "פרה-ביוטיקה = ויטמינים, פרו-ביוטיקה = אנזימי עיכול", correct: false },
+            { text: "פרה-ביוטיקה = חיידקים מתים, פרו-ביוטיקה = חיידקים חיים", correct: false }
         ],
         category: "סיבים תזונתיים",
         explanation: "פרה-ביוטיקה הם סיבים תזונתיים שמשמשים מצע מזון לחיידקים הטובים. פרו-ביוטיקה הם החיידקים הטובים עצמם שמכניסים למוצרי מזון (כמו יוגורט פרוביוטי)."
@@ -568,10 +568,10 @@ const nutritionData = [
     {
         question: "לאילו חומצות שומן קצרות מפרקים החיידקים את הסיבים התזונתיים במעי הגס?",
         options: [
-            { text: "אומגה 3 ואומגה 6", correct: false },
-            { text: "חומצת חומץ (אצטית), חומצה פרופיונית וחומצה בוטירית", correct: true },
-            { text: "חומצה פולית וחומצה אסקורבית", correct: false },
-            { text: "חומצה אולאית וחומצה לינולנית", correct: false }
+            { text: "אצטית, פרופיונית ובוטירית", correct: true },
+            { text: "אולאית, לינולאית ולינולנית", correct: false },
+            { text: "פלמיטית, סטארית ומיריסטית", correct: false },
+            { text: "אומגה 3, אומגה 6 ואומגה 9", correct: false }
         ],
         category: "סיבים תזונתיים",
         explanation: "חיידקי המעי מפרקים סיבים מסיסים ל-3 חומצות שומן קצרות: חומצת חומץ (אצטית), פרופיונית ובוטירית. אלה עוברות למוח ומגינות מפני סרטן מעי גס ודלקות."
@@ -579,10 +579,10 @@ const nutritionData = [
     {
         question: "מדוע אכילת סיבים תזונתיים ללא שתייה מספקת עלולה לגרום לעצירות?",
         options: [
-            { text: "הסיבים מעכבים את תנועתיות המעי", correct: false },
-            { text: "הסיבים סופחים מים - ללא מספיק מים הם מתייבשים וגורמים לעצירות", correct: true },
-            { text: "הסיבים הורגים חיידקים טובים", correct: false },
-            { text: "הסיבים מעלים את חומציות המעי", correct: false }
+            { text: "הסיבים סופחים מים ותוכן המעי מתייבש", correct: true },
+            { text: "הסיבים מתפרקים לגזים שחוסמים את מעבר הצואה", correct: false },
+            { text: "הסיבים מעלים את חומציות המעי ומשתקים את הדופן", correct: false },
+            { text: "הסיבים מעכבים את התכווצות שריר המעי החלק", correct: false }
         ],
         category: "סיבים תזונתיים",
         explanation: "הסיבים התזונתיים סופחים מים. אם לא שותים מספיק, הסיבים יספחו את המים הקיימים ויגרמו ליובש בתוכן המעי ולעצירות. לכן חשוב לשתות הרבה כשאוכלים סיבים."
@@ -591,10 +591,10 @@ const nutritionData = [
     {
         question: "מה ההבדל בין שומן רווי לבלתי רווי?",
         options: [
-            { text: "שומן רווי מגיע מצמחים, בלתי רווי מבעלי חיים", correct: false },
-            { text: "שומן רווי מלא במימנים ומוצק, בלתי רווי יש לו קשרים כפולים והוא נוזלי", correct: true },
-            { text: "שומן רווי דל בקלוריות, בלתי רווי עשיר בקלוריות", correct: false },
-            { text: "אין הבדל מבני, רק הבדל במקור", correct: false }
+            { text: "רווי - מוצק ללא קשרים כפולים; בלתי רווי - נוזלי עם קשרים כפולים", correct: true },
+            { text: "רווי - נוזלי עם קשרים כפולים; בלתי רווי - מוצק ללא קשרים כפולים", correct: false },
+            { text: "רווי - מקור צמחי ונוזלי; בלתי רווי - מקור מן החי ומוצק", correct: false },
+            { text: "רווי - דל בקלוריות; בלתי רווי - עשיר בקלוריות", correct: false }
         ],
         category: "שומנים",
         explanation: "שומן רווי מלא במימנים, הקשרים חזקים והוא מוצק בטמפ' החדר (בשר, חמאה). שומן בלתי רווי יש לו קשרים כפולים, נוזלי בטמפ' החדר (שמן זית, דגים)."
@@ -602,10 +602,10 @@ const nutritionData = [
     {
         question: "מהי אומגה 3 וממה ניתן לקבל אותה?",
         options: [
-            { text: "חומצת שומן רוויה הנמצאת בבשר", correct: false },
-            { text: "חומצת שומן חיונית רב בלתי רוויה הנמצאת בדגים, אגוזי מלך ושמן קנולה", correct: true },
-            { text: "ויטמין מסיס בשומן", correct: false },
-            { text: "סוג של כולסטרול", correct: false }
+            { text: "חומצת שומן חיונית, מדגים ואגוזי מלך", correct: true },
+            { text: "חומצת שומן רוויה חיונית, מבשר אדום ומחמאה", correct: false },
+            { text: "חומצת שומן חד בלתי רוויה, משמן זית ואבוקדו", correct: false },
+            { text: "חומצת שומן טראנס, ממרגרינה ומאפים תעשייתיים", correct: false }
         ],
         category: "שומנים",
         explanation: "אומגה 3 (חומצה לינולנית) היא חומצת שומן חיונית שהגוף לא מייצר. מקורות: דגים (סלמון, סרדינים - מכילים EPA ו-DHA), אגוזי מלך וזרעי פשתן."
@@ -613,10 +613,10 @@ const nutritionData = [
     {
         question: "מדוע חשוב לשמור על יחס נכון בין אומגה 3 לאומגה 6?",
         options: [
-            { text: "שתיהן זהות בהשפעתן", correct: false },
-            { text: "עודף אומגה 6 מבטל את ההשפעות החיוביות של אומגה 3 ומעודד דלקת", correct: true },
-            { text: "עודף אומגה 3 מסוכן לכבד", correct: false },
-            { text: "היחס משפיע רק על טעם המזון", correct: false }
+            { text: "עודף אומגה 6 מעודד דלקת ומדכא את אומגה 3", correct: true },
+            { text: "עודף אומגה 3 מעודד דלקת ומדכא את אומגה 6", correct: false },
+            { text: "היחס קובע את קצב ספיגת השומנים במעי הדק", correct: false },
+            { text: "עודף אומגה 3 פוגע בספיגת ויטמינים מסיסי שומן", correct: false }
         ],
         category: "שומנים",
         explanation: "אומגה 3 היא אנטי-דלקתית ומגינה על הלב, בעוד אומגה 6 היא פרו-דלקתית. שתיהן משתמשות באותו אנזים. עודף אומגה 6 (מבשר מעובד) מבטל את אומגה 3. היחס המומלץ: 1:3 (אומגה 3:6)."
@@ -624,10 +624,10 @@ const nutritionData = [
     {
         question: "מהו שומן טרנס ומדוע הוא מזיק?",
         options: [
-            { text: "שומן טבעי מדגים שלא מזיק", correct: false },
-            { text: "שומן צמחי שעבר הידרוגנציה - מעלה LDL ומוריד HDL, מגביר טרשת עורקים", correct: true },
-            { text: "שומן רווי ממוצרי חלב", correct: false },
-            { text: "שומן בלתי רווי מאגוזים", correct: false }
+            { text: "שומן צמחי שעבר הידרוגנציה; מעלה LDL ומוריד HDL", correct: true },
+            { text: "שומן שמקורו בדגים; מוריד LDL ומעלה HDL", correct: false },
+            { text: "שומן צמחי בלתי רווי; מעלה HDL ומגן על הלב", correct: false },
+            { text: "שומן רווי ממוצרי חלב שאינו משפיע על LDL", correct: false }
         ],
         category: "שומנים",
         explanation: "שומן טרנס נוצר מהידרוגנציה של שומן צמחי (הופך נוזלי למוצק). מעלה LDL, מוריד HDL, גורם לדלקת, השמנה ביטנית וטרשת עורקים. נמצא בצ'יפס ומרגרינה. מגביר סיכון יותר משומן רווי."
@@ -635,10 +635,10 @@ const nutritionData = [
     {
         question: "מהם EPA ו-DHA?",
         options: [
-            { text: "סוגי כולסטרול", correct: false },
-            { text: "נגזרות של אומגה 3 הנמצאות בדגים, חשובות להתפתחות מוח ועיניים ונגד דלקת", correct: true },
-            { text: "נגזרות של אומגה 6", correct: false },
-            { text: "ויטמינים מסיסים בשומן", correct: false }
+            { text: "נגזרות אומגה 3 מדגים, חשובות למוח ולעיניים", correct: true },
+            { text: "נגזרות אומגה 6 משמן תירס, מעודדות דלקת", correct: false },
+            { text: "חומצות שומן רוויות מחלב, מעלות את רמת ה-HDL", correct: false },
+            { text: "ויטמינים מסיסים בשומן, חיוניים לקרישת הדם התקינה", correct: false }
         ],
         category: "שומנים",
         explanation: "EPA ו-DHA הם נגזרות של אומגה 3, נמצאים בעיקר בדגים. חיוניים להתפתחות מוח ורשתית העין (במיוחד בהריון), נגד דלקת, מפחיתים טריגליצרידים ומגנים על הלב."
@@ -657,10 +657,10 @@ const nutritionData = [
     {
         question: "מהו ההבדל בין LDL ל-HDL?",
         options: [
-            { text: "שניהם מובילים כולסטרול לרקמות", correct: false },
-            { text: "LDL מוביל כולסטרול לרקמות ועלול לשקוע בעורקים; HDL מפנה כולסטרול לכבד", correct: true },
-            { text: "LDL נמצא רק בדגים, HDL רק בבשר", correct: false },
-            { text: "אין הבדל ביניהם", correct: false }
+            { text: "LDL מוביל כולסטרול לרקמות; HDL מפנה אותו לכבד", correct: true },
+            { text: "HDL מוביל כולסטרול לרקמות; LDL מפנה אותו לכבד", correct: false },
+            { text: "LDL מפנה כולסטרול לכבד; HDL מוביל טריגליצרידים לשריר", correct: false },
+            { text: "שניהם מובילים כולסטרול לרקמות, LDL בכמות גדולה יותר", correct: false }
         ],
         category: "שומנים",
         explanation: "LDL (כולסטרול 'רע') מוביל כולסטרול לרקמות ועלול לשקוע בעורקים ולגרום לטרשת. HDL (כולסטרול 'טוב') מפנה כולסטרול מהרקמות חזרה לכבד לסילוק."
@@ -679,10 +679,10 @@ const nutritionData = [
     {
         question: "מדוע אומגה 3 חשובה במיוחד לנשים בהריון?",
         options: [
-            { text: "היא מפחיתה בחילות", correct: false },
-            { text: "היא חיונית להתפתחות מערכת העצבים, המוח ורשתית העין של העובר", correct: true },
-            { text: "היא מונעת סוכרת הריון", correct: false },
-            { text: "היא עוזרת לספיגת ברזל", correct: false }
+            { text: "חיונית להתפתחות המוח ורשתית העין של העובר", correct: true },
+            { text: "מפחיתה בחילות והקאות בשליש הראשון של ההריון", correct: false },
+            { text: "מונעת סוכרת הריון על ידי שיפור רגישות לאינסולין", correct: false },
+            { text: "משפרת ספיגת ברזל ומונעת אנמיה בהריון", correct: false }
         ],
         category: "שומנים",
         explanation: "אומגה 3, ובפרט הנגזרות DHA ו-EPA, חיוניות להתפתחות מערכת העצבים והמוח של העובר ולהתפתחות רשתית העין. חוסר עלול לגרום לפגיעה בהתפתחות העוברית."
@@ -713,10 +713,10 @@ const nutritionData = [
     {
         question: "מהו חלבון מלא (Complete Protein)?",
         options: [
-            { text: "חלבון שמכיל הכי הרבה קלוריות", correct: false },
             { text: "חלבון שמכיל את כל 9 חומצות האמינו החיוניות", correct: true },
-            { text: "חלבון מבעלי חיים בלבד", correct: false },
-            { text: "חלבון עם ערך קלורי גבוה מ-4 קק\"ל לגרם", correct: false }
+            { text: "חלבון מהצומח שמכיל את כל חומצות האמינו הלא חיוניות", correct: false },
+            { text: "חלבון שעבר פירוק מלא לחומצות אמינו בקיבה", correct: false },
+            { text: "חלבון שמספק את מלוא הקלוריות היומיות", correct: false }
         ],
         category: "חלבונים",
         explanation: "חלבון מלא מכיל את כל 9 חומצות האמינו החיוניות. נמצא בבשר, עוף, ביצים, גבינות. מהצומח: סויה (טופו) וקינואה. שילוב דגנים + קטניות גם יוצר חלבון מלא."
@@ -735,10 +735,10 @@ const nutritionData = [
     {
         question: "מהי סרקופניה?",
         options: [
-            { text: "מחלת עור הנגרמת ממחסור בחלבון", correct: false },
-            { text: "ירידה טבעית במסת השריר ובכוח עם הגיל", correct: true },
-            { text: "עלייה במסת שומן אצל ספורטאים", correct: false },
-            { text: "מחסור בסידן בעצמות", correct: false }
+            { text: "ירידה במסת השריר ובכוחו עם הגיל", correct: true },
+            { text: "ירידה בצפיפות העצם עקב מחסור בסידן", correct: false },
+            { text: "דלדול שריר חריף עקב מחסור בחלבון בילדות", correct: false },
+            { text: "החלפת רקמת שריר ברקמת שומן אצל ספורטאים", correct: false }
         ],
         category: "חלבונים",
         explanation: "סרקופניה היא ירידה טבעית במסת השריר ובכוח עם הגיל. מגדילה סיכון לנפילות, שברים ואיבוד עצמאות. ההמלצה: 2-3 אימוני התנגדות בשבוע וצריכת חלבון מספקת."
@@ -746,10 +746,10 @@ const nutritionData = [
     {
         question: "מהן ההשפעות של צריכת עודף חלבון?",
         options: [
-            { text: "רק תועלות - בניית שריר מוגברת", correct: false },
-            { text: "עומס על כבד וכליות, איבוד סידן מהעצמות (אוסטאופורוזיס)", correct: true },
-            { text: "עלייה ברמת הסוכר בדם", correct: false },
-            { text: "עלייה בלחץ הדם בלבד", correct: false }
+            { text: "עומס על הכבד והכליות ואיבוד סידן מהעצמות", correct: true },
+            { text: "עלייה ברמת הסוכר בדם ותנגודת לאינסולין", correct: false },
+            { text: "ירידה בייצור אוריאה ואצירת נוזלים", correct: false },
+            { text: "עלייה בספיגת סידן והסתיידות כלי דם", correct: false }
         ],
         category: "חלבונים",
         explanation: "עודף חלבון מעמיס על הכבד (פירוק חלבון) והכליות (סינון אוריאה). גורם לאיבוד סידן מהעצמות (אוסטאופורוזיס) כי תוצרי הפירוק חומציים. דיאטה עשירה בחלבון בד\"כ גם עשירה בשומן רווי."
@@ -757,10 +757,10 @@ const nutritionData = [
     {
         question: "כמה גרם חלבון מינימום מומלץ בכל ארוחה לעידוד בניית שריר?",
         options: [
-            { text: "5-10 גרם", correct: false },
             { text: "20-35 גרם", correct: true },
-            { text: "50 גרם", correct: false },
-            { text: "80 גרם", correct: false }
+            { text: "10-15 גרם", correct: false },
+            { text: "50-60 גרם", correct: false },
+            { text: "80-100 גרם", correct: false }
         ],
         category: "חלבונים",
         explanation: "20-35 גרם חלבון בארוחה הוא המינימום הנדרש כדי לעודד בניית שריר. חשוב לפזר את צריכת החלבון על פני היום ולא לאכול הכל בבת אחת."
@@ -768,10 +768,10 @@ const nutritionData = [
     {
         question: "איזה שילוב מזון צמחי יוצר חלבון מלא?",
         options: [
-            { text: "ירקות + פירות", correct: false },
-            { text: "דגנים + קטניות (אורז עם שעועית)", correct: true },
-            { text: "אגוזים + שמנים", correct: false },
-            { text: "תפוחי אדמה + בטטה", correct: false }
+            { text: "דגנים עם קטניות", correct: true },
+            { text: "פירות עם ירקות", correct: false },
+            { text: "אגוזים עם שמנים", correct: false },
+            { text: "פקעות עם עלים ירוקים", correct: false }
         ],
         category: "חלבונים",
         explanation: "שילוב דגנים + קטניות (כמו אורז עם שעועית, חומוס עם שומשום) יוצר חלבון מלא. בכל אחד חסרה חומצת אמינו אחרת, וביחד מתקבל חלבון שלם. לא חובה באותה ארוחה - חלון של 12 שעות."
@@ -782,7 +782,7 @@ const nutritionData = [
         options: [
             { text: "B ו-C", correct: false },
             { text: "D, E, K, A", correct: true },
-            { text: "B1, B2, B3", correct: false },
+            { text: "B1, B6, B12, C", correct: false },
             { text: "C, D, E", correct: false }
         ],
         category: "ויטמינים ומינרלים",
@@ -791,10 +791,10 @@ const nutritionData = [
     {
         question: "מדוע ויטמין D נחשב גם להורמון?",
         options: [
-            { text: "כי הוא נמצא רק בתרופות", correct: false },
-            { text: "כי הגוף מייצר אותו (בעור בחשיפה לשמש) והוא פועל על רקמות מטרה", correct: true },
-            { text: "כי הוא נספג רק בכבד", correct: false },
-            { text: "כי הוא מפורק על ידי אנזימים", correct: false }
+            { text: "כי הגוף מייצרו בעור והוא פועל על רקמות מטרה", correct: true },
+            { text: "כי הוא נאגר בכבד ובשומן ומשתחרר לדם לפי הצורך", correct: false },
+            { text: "כי הוא מיוצר בבלוטת התריס ומווסת את קצב חילוף החומרים", correct: false },
+            { text: "כי הוא נספג רק בנוכחות מלחי מרה ומסיס היטב בשומן", correct: false }
         ],
         category: "ויטמינים ומינרלים",
         explanation: "ויטמין D מיוצר בגוף (בעור בחשיפה לשמש), הופך לצורה פעילה בכליות (calcitriol), ופועל על רקמות מטרה רבות - עונה על הגדרת הורמון. חשוב לעצמות, מערכת חיסון ומניעת סרטן."
@@ -802,10 +802,10 @@ const nutritionData = [
     {
         question: "מדוע תינוקות בישראל מקבלים ויטמין K מיד לאחר הלידה?",
         options: [
-            { text: "למניעת עיוורון לילה", correct: false },
-            { text: "למניעת דימומים - ויטמין K חיוני לקרישת דם והתינוק נולד עם רמות נמוכות", correct: true },
-            { text: "לחיזוק העצמות", correct: false },
-            { text: "לחיזוק מערכת החיסון", correct: false }
+            { text: "למניעת דימומים, כי התינוק נולד עם רמות K נמוכות", correct: true },
+            { text: "למניעת צהבת, כי הכבד של התינוק אינו בשל", correct: false },
+            { text: "לחיזוק העצמות, כי ספיגת הסידן אצל התינוק נמוכה מאוד", correct: false },
+            { text: "למניעת עיוורון לילה, כי מאגרי הויטמין בעובר נמוכים", correct: false }
         ],
         category: "ויטמינים ומינרלים",
         explanation: "ויטמין K חיוני לקרישת דם. תינוקות נולדים עם רמות נמוכות ועלולים להיות חשופים לדימומים. לכן כל תינוק בישראל מקבל זריקת ויטמין K בשעתיים הראשונות לחייו."
@@ -813,10 +813,10 @@ const nutritionData = [
     {
         question: "מהי הקשר בין ויטמין K לקומדין?",
         options: [
-            { text: "קומדין מחזק את פעולת ויטמין K", correct: false },
-            { text: "קומדין מעכב ייצור ויטמין K כדי לדלל את הדם, ולכן יש לצרוך K בכמות קבועה", correct: true },
-            { text: "אין קשר ביניהם", correct: false },
-            { text: "ויטמין K מגביר את פעולת הקומדין", correct: false }
+            { text: "קומדין מעכב את מחזור ויטמין K; יש לצרוך K בכמות קבועה", correct: true },
+            { text: "קומדין מגביר את פעולת ויטמין K, ולכן יש להפחית ממנו בתפריט", correct: false },
+            { text: "ויטמין K מגביר את פעולת הקומדין ומעלה את הסיכון לדימום", correct: false },
+            { text: "יש להפסיק לחלוטין לצרוך ויטמין K במהלך הטיפול בקומדין", correct: false }
         ],
         category: "ויטמינים ומינרלים",
         explanation: "קומדין מדלל דם על ידי עיכוב האנזים שמייצר ויטמין K מחדש. ויטמין K גורם לקרישה. ההמלצה: לצרוך K בכמות קבועה ובאופן סדיר, לא להפסיק לגמרי - כדי לשמור על איזון."
@@ -846,10 +846,10 @@ const nutritionData = [
     {
         question: "מחסור באיזה ויטמין גורם לאנמיה מגלובלסטית?",
         options: [
-            { text: "ויטמין A", correct: false },
-            { text: "ויטמין C", correct: false },
-            { text: "ויטמין B12 או חומצה פולית (B9)", correct: true },
-            { text: "ויטמין K", correct: false }
+            { text: "ויטמין A או ויטמין D", correct: false },
+            { text: "ויטמין B6 או ברזל", correct: false },
+            { text: "B12 או חומצה פולית", correct: true },
+            { text: "ויטמין K או ויטמין E", correct: false }
         ],
         category: "ויטמינים ומינרלים",
         explanation: "מחסור בויטמין B12 או חומצה פולית (B9) גורם לאנמיה מגלובלסטית. B12 חיוני לסינתזת DNA ויצירת כדוריות דם אדומות. מחסור ב-B12 גורם גם לפגיעות נוירולוגיות."
@@ -857,10 +857,10 @@ const nutritionData = [
     {
         question: "מה מיוחד בויטמין B12 בהשוואה לויטמינים אחרים מסיסי מים?",
         options: [
-            { text: "הוא לא נספג במעי", correct: false },
-            { text: "הוא נאגר בגוף לאורך זמן, בניגוד לרוב הויטמינים מסיסי המים", correct: true },
-            { text: "הוא רעיל בכל כמות", correct: false },
-            { text: "הוא מסיס גם בשומן", correct: false }
+            { text: "נאגר בגוף זמן רב למרות שהוא מסיס במים", correct: true },
+            { text: "מסיס גם בשומן, ולכן נאגר ברקמת השומן בגוף", correct: false },
+            { text: "נספג ישירות בקיבה ללא צורך בפקטור פנימי", correct: false },
+            { text: "מצוי בעיקר במזון מהצומח ולא במזון מן החי", correct: false }
         ],
         category: "ויטמינים ומינרלים",
         explanation: "B12 הוא יוצא דופן - למרות שהוא מסיס במים, הוא נאגר בגוף לאורך זמן. לכן צמחונים לא מרגישים מחסור מיד אלא לאחר תקופה ארוכה."
@@ -868,10 +868,10 @@ const nutritionData = [
     {
         question: "מהו תפקיד ויטמין A?",
         options: [
-            { text: "בניית עצמות", correct: false },
+            { text: "ספיגת סידן ובניית עצמות חזקות", correct: false },
             { text: "ראיית לילה ושמירה על עור חלק", correct: true },
-            { text: "קרישת דם", correct: false },
-            { text: "ספיגת ברזל", correct: false }
+            { text: "קרישת דם ומניעת דימומים", correct: false },
+            { text: "ספיגת ברזל וייצור המוגלובין", correct: false }
         ],
         category: "ויטמינים ומינרלים",
         explanation: "ויטמין A חיוני לראיית לילה (השתתפות ביצירת רודופסין) ושמירה על עור חלק. מחסור גורם לעיוורון לילה וחולשה במערכת החיסון. מקורות: גזר, בטטה, פלפל."
@@ -883,7 +883,7 @@ const nutritionData = [
             { text: "בקיבה", correct: false },
             { text: "בתריסריון", correct: true },
             { text: "במעי הגס", correct: false },
-            { text: "בוושט", correct: false }
+            { text: "באילאום הסופי", correct: false }
         ],
         category: "ויטמינים ומינרלים",
         explanation: "הברזל נספג בעיקר בתריסריון. ברזל ממקור חי (הם - heme) נספג טוב יותר מברזל צמחי. ויטמין C מזרז ספיגת ברזל צמחי."
@@ -891,10 +891,10 @@ const nutritionData = [
     {
         question: "מה מעכב ספיגת ברזל?",
         options: [
-            { text: "ויטמין C", correct: false },
-            { text: "טנינים בתה, קפאין, חומצה פיטית בסיבים ואוקסלית בתרד", correct: true },
-            { text: "חלבונים", correct: false },
-            { text: "שומנים בלתי רוויים", correct: false }
+            { text: "טנינים בתה, קפאין וחומצה פיטית", correct: true },
+            { text: "ויטמין C וחומצות אורגניות בפירות", correct: false },
+            { text: "חלבון מן החי ובשר אדום", correct: false },
+            { text: "חומצת קיבה וסביבה חומצית במעי", correct: false }
         ],
         category: "ויטמינים ומינרלים",
         explanation: "טנינים (בתה), קפאין (בקפה), חומצה פיטית (בסיבים) ואוקסלית (בתרד) קושרים ברזל ומעכבים ספיגתו. לעומת זאת, ויטמין C מזרז ספיגת ברזל ממקור צמחי."
@@ -902,10 +902,10 @@ const nutritionData = [
     {
         question: "מה גורם לירידה בספיגת סידן?",
         options: [
-            { text: "פעילות גופנית", correct: false },
-            { text: "מחסור בויטמין D, צריכת קפאין ומלח גבוהה ועודף חלבון", correct: true },
-            { text: "צריכת מוצרי חלב", correct: false },
-            { text: "שינה מספקת", correct: false }
+            { text: "מחסור בויטמין D ועודף קפאין ומלח", correct: true },
+            { text: "צריכה גבוהה של לקטוז ומוצרי חלב מותססים", correct: false },
+            { text: "עודף ויטמין D וחשיפה ממושכת לאור השמש", correct: false },
+            { text: "פעילות גופנית סדירה הכוללת נשיאת משקל", correct: false }
         ],
         category: "ויטמינים ומינרלים",
         explanation: "מחסור בויטמין D פוגע בספיגת סידן. קפאין ומלח מגבירים הפרשת סידן בשתן. עודף חלבון גורם לסביבה חומצית שגורמת להפרשת סידן מהעצמות."
@@ -913,10 +913,10 @@ const nutritionData = [
     {
         question: "מהו תפקיד היוד בגוף?",
         options: [
-            { text: "בניית עצמות", correct: false },
-            { text: "סינתזת הורמוני בלוטת התריס T3 ו-T4", correct: true },
-            { text: "העברת חמצן בדם", correct: false },
-            { text: "קרישת דם", correct: false }
+            { text: "סינתזת הורמוני התריס T3 ו-T4", correct: true },
+            { text: "סינתזת המוגלובין והעברת חמצן בדם", correct: false },
+            { text: "הפעלת פקטורי קרישה בכבד", correct: false },
+            { text: "סינתזת אינסולין בלבלב", correct: false }
         ],
         category: "ויטמינים ומינרלים",
         explanation: "יוד חיוני לסינתזת הורמוני T3 ו-T4 בבלוטת התריס, שמוסתים טמפרטורה, מטבוליזם, גדילה והתפתחות. מחסור גורם לגויטר ופגיעה שכלית. מקורות: דגים, ביצים, מלח מעושר."
@@ -924,8 +924,8 @@ const nutritionData = [
     {
         question: "כמה מלח בישול מומלץ לצרוך ביום?",
         options: [
-            { text: "עד 10 גרם", correct: false },
-            { text: "עד 5-6 גרם (כפית)", correct: true },
+            { text: "עד 10-12 גרם", correct: false },
+            { text: "עד 5-6 גרם", correct: true },
             { text: "עד 15 גרם", correct: false },
             { text: "עד 1 גרם", correct: false }
         ],
@@ -936,10 +936,10 @@ const nutritionData = [
     {
         question: "מה ההבדל בין אלרגיה למזון לאי סבילות למזון?",
         options: [
-            { text: "אין הבדל, שניהם אותו דבר", correct: false },
-            { text: "אלרגיה מערבת מערכת חיסון (IgE) וגם כמות קטנה מסוכנת; אי סבילות - מנגנון אחר והתגובה יחסית לכמות", correct: true },
-            { text: "אלרגיה היא תמיד קלה ואי סבילות חמורה", correct: false },
-            { text: "אלרגיה רק לילדים, אי סבילות רק למבוגרים", correct: false }
+            { text: "אלרגיה מערבת IgE; באי סבילות התגובה תלויה בכמות", correct: true },
+            { text: "אי סבילות מערבת IgE; באלרגיה עוצמת התגובה תלויה בכמות", correct: false },
+            { text: "שתיהן מערבות IgE, אך אלרגיה מופיעה רק בילדות", correct: false },
+            { text: "אלרגיה גורמת לתסמיני עיכול ואי סבילות לתסמיני עור", correct: false }
         ],
         category: "רגישות למזון",
         explanation: "אלרגיה = תגובה חיסונית (IgE + Mast Cells), גם כמות זעירה מסוכנת, עד שוק אנפילקטי ומוות. אי סבילות = מנגנון לא חיסוני, עוצמת התגובה ביחס ישר לכמות (כמו אי סבילות ללקטוז)."
@@ -947,10 +947,10 @@ const nutritionData = [
     {
         question: "מהם המזונות האלרגניים השכיחים ביותר?",
         options: [
-            { text: "גזר, בטטה, אורז", correct: false },
-            { text: "חלב, ביצים, בוטנים, אגוזים, סויה, חיטה, דגים, פירות ים", correct: true },
-            { text: "בננה, תפוח, אבטיח", correct: false },
-            { text: "שום, בצל, תירס", correct: false }
+            { text: "חלב, ביצים, בוטנים, סויה, חיטה ודגים", correct: true },
+            { text: "גזר, אורז, תפוח, בננה ותפוח אדמה", correct: false },
+            { text: "שום, בצל, תירס, עגבנייה ואבטיח", correct: false },
+            { text: "חסה, מלפפון, שיבולת שועל ואגס", correct: false }
         ],
         category: "רגישות למזון",
         explanation: "8 המזונות האלרגניים השכיחים: חלב, ביצים, בוטנים, אגוזי עץ, סויה, חיטה, דגים ופירות ים. אלרגיות לסויה, ביצים וחלב לרוב חולפות עד גיל 16."
@@ -958,10 +958,10 @@ const nutritionData = [
     {
         question: "מהו אפיפן (EpiPen)?",
         options: [
-            { text: "תרופה למניעת אלרגיה", correct: false },
-            { text: "זריקת אדרנלין חירומית לטיפול בתגובה אלרגית חמורה (אנפילקסיס)", correct: true },
-            { text: "תרופה נגד שלשולים", correct: false },
-            { text: "תרופה נגד בחילות", correct: false }
+            { text: "מזרק אדרנלין לטיפול באנפילקסיס", correct: true },
+            { text: "מזרק אנטיהיסטמין למניעת אלרגיה", correct: false },
+            { text: "מזרק קורטיקוסטרואיד לטיפול באסתמה", correct: false },
+            { text: "מזרק גלוקגון לטיפול בהיפוגליקמיה", correct: false }
         ],
         category: "רגישות למזון",
         explanation: "אפיפן מכיל אדרנלין שמעלה קצב לב ולחץ דם ומרחיב סמפונות. חיוני בתגובה אלרגית חמורה (שוק אנפילקטי). חשוב שאנשים עם אלרגיות ישאו אותו תמיד."
@@ -969,10 +969,10 @@ const nutritionData = [
     {
         question: "מהו מנגנון אי סבילות ללקטוז?",
         options: [
-            { text: "תגובה חיסונית של IgE נגד הלקטוז", correct: false },
-            { text: "חסר באנזים לקטאז - הלקטוז לא מתפרק, נשאר במעי, מושך מים וגורם לגזים ושלשולים", correct: true },
-            { text: "אלרגיה לחלבון החלב", correct: false },
-            { text: "עודף חיידקים רעים במעי", correct: false }
+            { text: "חסר לקטאז; הלקטוז נשאר במעי ומושך מים", correct: true },
+            { text: "תגובת IgE לחלבוני החלב (קזאין ומי גבינה)", correct: false },
+            { text: "חסר באנזים עמילאז, ולכן הלקטוז אינו מתפרק", correct: false },
+            { text: "עודף חומצת קיבה שמפרקת את הלקטוז לגזים", correct: false }
         ],
         category: "רגישות למזון",
         explanation: "באי סבילות ללקטוז חסר האנזים לקטאז. הלקטוז (דו-סוכר) לא מתפרק, נשאר במעי, מושך מים (אוסמוזה) וגורם לשלשולים. חיידקים מתססים אותו ויוצרים גזים."
@@ -980,10 +980,10 @@ const nutritionData = [
     {
         question: "כיצד ניתן לאבחן אי סבילות ללקטוז?",
         options: [
-            { text: "בדיקת דם לנוגדני IgE", correct: false },
-            { text: "בדיקת נשיפה (גילוי גז מימן), רישום תסמינים, ובדיקת רמת גלוקוז בדם אחרי מתן לקטוז", correct: true },
-            { text: "ביופסיה של המעי", correct: false },
-            { text: "בדיקת שתן בלבד", correct: false }
+            { text: "בדיקת נשיפה למימן ובדיקת גלוקוז אחרי מתן לקטוז", correct: true },
+            { text: "בדיקת דם לנוגדני IgE נגד חלבון החלב", correct: false },
+            { text: "בדיקת נשיפה לאוריאה ובדיקת צואה לדם סמוי", correct: false },
+            { text: "תבחין עור (Prick test) לחלבוני חלב", correct: false }
         ],
         category: "רגישות למזון",
         explanation: "3 שיטות: 1) בדיקת נשיפה - חיידקים מתססים לקטוז ופולטים מימן. 2) רישום תסמינים אחרי מתן לקטוז. 3) בדיקת גלוקוז בדם - אם לא עולה אחרי מתן 50 גרם לקטוז, סימן לאי סבילות."
@@ -991,10 +991,10 @@ const nutritionData = [
     {
         question: "מהי G6PD?",
         options: [
-            { text: "אלרגיה למזון", correct: false },
-            { text: "אי סבילות למזון הנגרמת ממחסור באנזים - יש להימנע מפול", correct: true },
-            { text: "מחלת עור", correct: false },
-            { text: "סוג של סוכרת", correct: false }
+            { text: "אי סבילות אנזימטית; יש להימנע מפול", correct: true },
+            { text: "אלרגיה מסוג IgE לקטניות, בעיקר לבוטנים", correct: false },
+            { text: "מחלה אוטואימונית המחייבת הימנעות מגלוטן", correct: false },
+            { text: "מחסור באנזים לקטאז; יש להימנע ממוצרי חלב", correct: false }
         ],
         category: "רגישות למזון",
         explanation: "G6PD היא אי סבילות למזון (לא אלרגיה) הנגרמת ממחסור באנזים G6PD. האנשים הללו לא יכולים לאכול פול וצריכים להימנע ממזונות מסוימים."
@@ -1003,10 +1003,10 @@ const nutritionData = [
     {
         question: "מדוע חולי אי ספיקת כליות כרונית צריכים להגביל חלבון?",
         options: [
-            { text: "החלבון מעלה לחץ דם", correct: false },
-            { text: "פירוק חלבון יוצר אוריאה שהכליות הפגועות לא מצליחות לסנן", correct: true },
-            { text: "החלבון גורם לעצירות", correct: false },
-            { text: "החלבון מעלה סוכר בדם", correct: false }
+            { text: "פירוק חלבון יוצר אוריאה שהכליות לא מסננות", correct: true },
+            { text: "פירוק חלבון יוצר גלוקוז שמעלה את רמת הסוכר בדם", correct: false },
+            { text: "החלבון מגביר אצירת נתרן ובכך מעלה את לחץ הדם", correct: false },
+            { text: "החלבון מגביר ספיגת אשלגן מהמעי ומעלה אותו בדם", correct: false }
         ],
         category: "תזונה קלינית",
         explanation: "פירוק חלבון יוצר אוריאה (חומר רעיל) שמופרש דרך הכליות. בכשל כלייתי, הכליות לא מסננות מספיק אוריאה וזה מצטבר בדם. ההמלצה: 0.6-0.8 גרם חלבון לק\"ג."
@@ -1014,10 +1014,10 @@ const nutritionData = [
     {
         question: "כמה חלבון מומלץ לחולי אי ספיקת כליות כרונית ללא דיאליזה?",
         options: [
-            { text: "2 גרם לק\"ג", correct: false },
+            { text: "1-1.2 גרם לק\"ג", correct: false },
             { text: "0.6-0.8 גרם לק\"ג", correct: true },
-            { text: "1.5 גרם לק\"ג", correct: false },
-            { text: "אין הגבלה", correct: false }
+            { text: "1.5-2.0 גרם לק\"ג", correct: false },
+            { text: "2-2.5 גרם לק\"ג", correct: false }
         ],
         category: "תזונה קלינית",
         explanation: "מומלצת דיאטה מוגבלת בחלבון של 0.6-0.8 גרם לק\"ג משקל גוף כדי להפחית הצטברות אוריאה. לעומת 0.8-1.2 באדם בריא."
@@ -1025,10 +1025,10 @@ const nutritionData = [
     {
         question: "מדוע חולי כליות צריכים להגביל אשלגן?",
         options: [
-            { text: "אשלגן מעלה סוכר בדם", correct: false },
-            { text: "הכליות הפגועות לא מפרישות אשלגן, רמה גבוהה בדם פוגעת בתפקוד הלב", correct: true },
-            { text: "אשלגן גורם לעצירות", correct: false },
-            { text: "אשלגן מעלה כולסטרול", correct: false }
+            { text: "הכליות לא מפרישות אשלגן, ועודפו פוגע בקצב הלב", correct: true },
+            { text: "אשלגן מעלה את רמת הסוכר בדם ופוגע בתפקוד הלבלב", correct: false },
+            { text: "עודף אשלגן גורם לאצירת נתרן ולבצקות בגפיים התחתונות", correct: false },
+            { text: "אשלגן נקשר לסידן בדם ומונע את ספיגתו התקינה מהמעי", correct: false }
         ],
         category: "תזונה קלינית",
         explanation: "בכשל כלייתי הכליות לא מפרישות אשלגן כראוי, והוא מצטבר בדם. רמה גבוהה של אשלגן משפיעה על תפקוד הלב ועלולה לגרום להפרעות קצב מסכנות חיים."
@@ -1036,10 +1036,10 @@ const nutritionData = [
     {
         question: "מדוע לחולי כליות עדיף לחם לבן על פני לחם מלא?",
         options: [
-            { text: "לחם לבן דל בקלוריות", correct: false },
-            { text: "בדגנים מלאים יש הרבה אשלגן וזרחן שצריך להגביל באי ספיקת כליות", correct: true },
-            { text: "לחם מלא מכיל שומן רווי", correct: false },
-            { text: "לחם לבן עשיר בויטמינים", correct: false }
+            { text: "בלחם מלא יש יותר אשלגן וזרחן", correct: true },
+            { text: "לחם לבן עשיר יותר בסיבים תזונתיים", correct: false },
+            { text: "בלחם מלא יש יותר גלוטן ושומן רווי", correct: false },
+            { text: "לחם מלא מעלה את הסוכר בדם מהר יותר", correct: false }
         ],
         category: "תזונה קלינית",
         explanation: "דגנים מלאים עשירים באשלגן וזרחן (בנבט ובקליפה). חולי כליות צריכים להגביל אשלגן וזרחן, לכן עדיף להם דגנים מעובדים (לחם לבן, אורז לבן) שדלים ברכיבים אלה."
@@ -1058,10 +1058,10 @@ const nutritionData = [
     {
         question: "מהי תסמונת מטבולית?",
         options: [
-            { text: "מחלה גנטית נדירה", correct: false },
-            { text: "אוסף של 3+ גורמי סיכון: השמנה מרכזית, דיסליפידמיה, יתר לחץ דם ורמת גלוקוז לא תקינה", correct: true },
-            { text: "מצב של חסר בויטמינים", correct: false },
-            { text: "מחלה זיהומית", correct: false }
+            { text: "אוסף של 3+ גורמי סיכון לבביים ומטבוליים", correct: true },
+            { text: "מחלה גנטית נדירה בחילוף החומרים", correct: false },
+            { text: "האטה בקצב חילוף החומרים הבסיסי", correct: false },
+            { text: "סוכרת סוג 1 עם תת-פעילות של בלוטת התריס", correct: false }
         ],
         category: "תזונה קלינית",
         explanation: "תסמונת מטבולית = אוסף גורמי סיכון הקשורים למחלות לב וסוכרת סוג 2. הקריטריונים: השמנה מרכזית, דיסליפידמיה, יתר לחץ דם ורמת גלוקוז לא תקינה. אבחון: 3 קריטריונים ומעלה."
@@ -1080,10 +1080,10 @@ const nutritionData = [
     {
         question: "האם תוספי שמן דגים (אומגה 3) מונעים התקף לב?",
         options: [
-            { text: "כן, הוכח במחקרים רבים", correct: false },
-            { text: "לא, תוספי שמן דגים לא הוכחו כמפחיתים תמותה קרדיאלית - מומלץ לקבל מהמזון", correct: true },
-            { text: "רק במינון גבוה מאוד", correct: false },
-            { text: "רק בשילוב עם תרופות", correct: false }
+            { text: "לא, לא הוכח שהם מפחיתים תמותה קרדיאלית", correct: true },
+            { text: "כן, הם מפחיתים תמותה קרדיאלית בכשליש מהמקרים", correct: false },
+            { text: "רק במינון מעל 4 גרם ביום, בשילוב סטטינים", correct: false },
+            { text: "כן, אך רק אצל מי שכבר עבר אוטם", correct: false }
         ],
         category: "תזונה קלינית",
         explanation: "הוכח שתוספי שמן דגים לא מפחיתים תמותה קרדיאלית. משהו בתוסף לא נספג באותה צורה. מומלץ לקבל אומגה 3 מהמזון (דגים) שכן נמצא שצריכת דגים כן מועילה."
@@ -1093,7 +1093,7 @@ const nutritionData = [
         options: [
             { text: "דיאטת אטקינס", correct: false },
             { text: "דיאטה ים-תיכונית", correct: true },
-            { text: "דיאטה דלת שומן", correct: false },
+            { text: "דיאטה דלת שומן קיצונית", correct: false },
             { text: "דיאטה קטוגנית", correct: false }
         ],
         category: "תזונה קלינית",
@@ -1102,10 +1102,10 @@ const nutritionData = [
     {
         question: "מהי ההמלצה לגבי שומן בתזונה למניעת מחלות לב?",
         options: [
-            { text: "להימנע לחלוטין משומן", correct: false },
-            { text: "25-40% מהצריכה, עדיף שומן בלתי רווי (שמן זית, אגוזים), ללא טרנס, להגביל רווי", correct: true },
-            { text: "כל סוגי השומנים מותרים ללא הגבלה", correct: false },
-            { text: "רק שומן מבעלי חיים מותר", correct: false }
+            { text: "25-40% מהצריכה, בעיקר שומן בלתי רווי", correct: true },
+            { text: "פחות מ-10% מהצריכה, ובעיקר שומן רווי מן החי", correct: false },
+            { text: "50-60% מהצריכה, ללא הבחנה בין סוגי שומן", correct: false },
+            { text: "10-15% מהצריכה, תוך הימנעות משמן זית", correct: false }
         ],
         category: "תזונה קלינית",
         explanation: "25-40% מהצריכה (ממוצע 30%). עדיף שומן חד/רב בלתי רווי (שמן זית, אגוזים, אבוקדו). להימנע לחלוטין מטרנס. להגביל שומן רווי לפחות מ-7%. דיאטה דלת פחמימות עדיפה על דלת שומן."
@@ -1113,10 +1113,10 @@ const nutritionData = [
     {
         question: "מדוע רמות גבוהות של זרחן בדם מזיקות לחולי כליות?",
         options: [
-            { text: "גורמות לעצירות", correct: false },
-            { text: "גורמות לפגיעה בכלי דם, לב, ירידה בתפקוד כלייתי, מחלת עצם וגרד בעור", correct: true },
-            { text: "גורמות לעלייה בסוכר", correct: false },
-            { text: "גורמות לאנמיה", correct: false }
+            { text: "פגיעה בכלי הדם ובלב, מחלת עצם וגרד", correct: true },
+            { text: "היפוגליקמיה, עצירות ואנמיה מחוסר ברזל", correct: false },
+            { text: "עלייה בספיגת סידן וחיזוק העצמות", correct: false },
+            { text: "התייבשות ואיבוד אשלגן בשתן", correct: false }
         ],
         category: "תזונה קלינית",
         explanation: "רמות גבוהות של זרחן בדם גורמות לפגיעה בכלי הדם והלב, ירידה בתפקוד הכליות, מחלת עצם וגרד בעור. חולי כליות צריכים להפחית מזונות עשירים בזרחן כמו דגנים מלאים וקטניות."
@@ -1127,7 +1127,7 @@ const nutritionData = [
             { text: "גברים 15, נשים 12", correct: false },
             { text: "גברים 9, נשים 6", correct: true },
             { text: "גברים 3, נשים 2", correct: false },
-            { text: "אין הגבלה", correct: false }
+            { text: "גברים 12, נשים 9", correct: false }
         ],
         category: "פחמימות",
         explanation: "ההנחיה: גברים עד 9 כפיות סוכר מוסף ליום, נשים עד 6 כפיות. סוכר מוסף לא כולל סוכר טבעי בפירות."
@@ -1135,10 +1135,10 @@ const nutritionData = [
     {
         question: "מדוע משקאות דיאט עדיין מהווים בעיה בריאותית?",
         options: [
-            { text: "הם מכילים יותר קלוריות ממשקאות רגילים", correct: false },
-            { text: "הממתיקים המלאכותיים משנים את המיקרוביום במעיים ומגבירים סיכון לסוכרת ומחלות לב", correct: true },
-            { text: "הם מכילים אלכוהול", correct: false },
-            { text: "הם גורמים לאלרגיות", correct: false }
+            { text: "ממתיקים מלאכותיים משנים את המיקרוביום ומגבירים סיכון לסוכרת", correct: true },
+            { text: "הם מכילים יותר קלוריות ממשקאות ממותקים רגילים", correct: false },
+            { text: "הממתיקים מתפרקים לאלכוהול ופוגעים בכבד", correct: false },
+            { text: "הם מעלים את רמת הגלוקוז בדם באותה מידה כמו סוכר", correct: false }
         ],
         category: "פחמימות",
         explanation: "ממתיקים מלאכותיים משנים את הרכב החיידקים (מיקרוביום) במעיים. ההרכב החיידקי השונה מייצר חומרים שמעלים סיכון לעמידות לאינסולין, סוכרת סוג 2 ומחלות לב."
@@ -1146,10 +1146,10 @@ const nutritionData = [
     {
         question: "מהי הדיאטה הקטוגנית?",
         options: [
-            { text: "דיאטה עשירה בפחמימות", correct: false },
-            { text: "דיאטה דלה מאוד בפחמימות (10-20%) ועשירה בשומנים וחלבונים", correct: true },
-            { text: "דיאטה צמחונית", correct: false },
-            { text: "דיאטה דלת שומן", correct: false }
+            { text: "דיאטה דלה מאוד בפחמימות ועשירה בשומן", correct: true },
+            { text: "דיאטה דלה בשומן ועשירה בפחמימות מורכבות", correct: false },
+            { text: "דיאטה עשירה בחלבון ודלה בשומן ובפחמימות", correct: false },
+            { text: "דיאטה צמחונית המבוססת על קטניות ודגנים", correct: false }
         ],
         category: "פחמימות",
         explanation: "הדיאטה הקטוגנית מגבילה פחמימות ל-10-20% (במקום 45-55%). עלולה לגרום לעלייה ב-LDL והעמסה על כבד וכליות. לא כל אחד יכול לעמוד בה לאורך זמן."
@@ -1157,10 +1157,10 @@ const nutritionData = [
     {
         question: "מדוע עדיף לאכול פרי שלם מאשר מיץ?",
         options: [
-            { text: "אין הבדל", correct: false },
-            { text: "בפרי שלם יש סיבים תזונתיים, פחות סוכר ותחושת שובע רבה יותר", correct: true },
-            { text: "המיץ עשיר יותר בויטמינים", correct: false },
-            { text: "הפרי השלם דל יותר בקלוריות מהמיץ תמיד", correct: false }
+            { text: "בפרי שלם יש סיבים, פחות סוכר ויותר שובע", correct: true },
+            { text: "במיץ טבעי יש פחות סוכר כי הוא מדולל במים", correct: false },
+            { text: "המיץ עשיר בסיבים מסיסים וגורם לשובע ממושך", correct: false },
+            { text: "במיץ הסוכר נספג לאט יותר ולכן הוא עדיף", correct: false }
         ],
         category: "פחמימות",
         explanation: "פרי שלם מכיל סיבים תזונתיים שחסרים במיץ, תורם ליותר שובע ומכיל פחות סוכר (מיץ = 2-3 פירות בכוס). תפוז שלם = 80 קק\"ל, כוס מיץ = 175 קק\"ל."
@@ -1179,10 +1179,10 @@ const nutritionData = [
     {
         question: "מהן תכונות האגוזים הבריאותיות?",
         options: [
-            { text: "דלים בקלוריות ועשירים בסוכר", correct: false },
-            { text: "עשירים באומגה 3, 6, 9, סיבים, חלבון, 0 כולסטרול - מפחיתים סיכון למחלות לב", correct: true },
-            { text: "מכילים שומן רווי בלבד", correct: false },
-            { text: "עשירים בברזל ודלים בשומן", correct: false }
+            { text: "עשירים באומגה 3, סיבים וחלבון, ומפחיתים סיכון למחלות לב", correct: true },
+            { text: "עשירים בשומן רווי ובכולסטרול, ומעלים את רמת ה-LDL", correct: false },
+            { text: "דלים בקלוריות ובשומן, ומתאימים לאכילה בכמות חופשית", correct: false },
+            { text: "עשירים בסוכר ובנתרן, ומעלים את לחץ הדם", correct: false }
         ],
         category: "שומנים",
         explanation: "אגוזים הם סופר-פוד: אומגה 3, 6, 9, סיבים, חלבון, אשלגן, 0 כולסטרול. מפחיתים כולסטרול, טריגליצרידים, סיכון לסוכרת ומחלות לב. יש להיזהר בכמות בגלל עושר קלורי."
@@ -1201,10 +1201,10 @@ const nutritionData = [
     {
         question: "כמה מנות ירקות ופירות מומלץ לאכול ביום?",
         options: [
-            { text: "1-2 מנות", correct: false },
             { text: "3 מנות פרי ו-5-6 מנות ירק", correct: true },
-            { text: "10 מנות פרי", correct: false },
-            { text: "רק ירקות, בלי פירות", correct: false }
+            { text: "5-6 מנות פרי ו-3-4 מנות ירק", correct: false },
+            { text: "1-2 מנות פרי ו-2-3 מנות ירק", correct: false },
+            { text: "6-8 מנות פרי ו-8-10 מנות ירק", correct: false }
         ],
         category: "תזונה קלינית",
         explanation: "ההמלצה: 3 מנות פרי ו-5-6 מנות ירק ביום. פרי פחות כי מכיל יותר סוכר. עדיפות לירקות בצבעים כתומים וירוקים כהים. לפחות 5 ירקות ופירות ליום למניעת מחלות לב."
@@ -1212,10 +1212,10 @@ const nutritionData = [
     {
         question: "מדוע מעשנים צריכים יותר ויטמין C?",
         options: [
-            { text: "עישון מפחית ספיגת ויטמין C במעי", correct: false },
-            { text: "עישון גורם לנזק חמצוני מוגבר הדורש 35 מ\"ג יותר ויטמין C ביום", correct: true },
-            { text: "ויטמין C מפחית את הרצון לעשן", correct: false },
-            { text: "אין קשר בין עישון לויטמין C", correct: false }
+            { text: "עישון מגביר נזק חמצוני ולכן נדרשים 35 מ\"ג נוספים", correct: true },
+            { text: "ויטמין C מנטרל ניקוטין בכבד ובכך מפחית את ההתמכרות", correct: false },
+            { text: "עישון מעכב את הייצור העצמי של ויטמין C בכבד ובכליות", correct: false },
+            { text: "ויטמין C מפחית את הצורך בניקוטין ומקל על תהליך הגמילה", correct: false }
         ],
         category: "ויטמינים ומינרלים",
         explanation: "מעשנים צריכים 35 מ\"ג יותר ויטמין C ביום בגלל הנזק החמצוני המוגבר שגורם העישון. ויטמין C הוא נוגד חמצון חשוב."
@@ -1223,10 +1223,10 @@ const nutritionData = [
     {
         question: "מה קורה בגוף במצב של היפוגליקמיה?",
         options: [
-            { text: "עייפות קלה בלבד", correct: false },
-            { text: "חולשה, הזעה, ובמקרים חמורים איבוד הכרה ומוות עקב חוסר גלוקוז למוח", correct: true },
-            { text: "רק תחושת צמא", correct: false },
-            { text: "עלייה בלחץ דם", correct: false }
+            { text: "חולשה, הזעה, ובמצב חמור איבוד הכרה", correct: true },
+            { text: "צמא, השתנה מרובה ונשימת קוסמאול עמוקה", correct: false },
+            { text: "עלייה בלחץ הדם, ברדיקרדיה ועור חם ויבש", correct: false },
+            { text: "עור חם ויבש, בחילה וריח פירותי של אצטון מהפה", correct: false }
         ],
         category: "פחמימות",
         explanation: "היפוגליקמיה (מתחת ל-70 מ\"ג/100 מ\"ל) - חולשה, הזעה, ובמקרים חמורים איבוד הכרה ומוות כי אין גלוקוז למוח. המוח תלוי בגלוקוז כמקור אנרגיה בלעדי."

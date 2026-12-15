@@ -5,10 +5,10 @@ const internalData = [
     {
         question: "מטופל מאושפז עם דימום פעיל. בבדיקת דם נמצא המטוקריט 25%. מה המשמעות של ערך זה?",
         options: [
-            { text: "אחוז נפח הכדוריות האדומות מנפח הדם ירד משמעותית - יש אנמיה", correct: true },
-            { text: "ריכוז ההמוגלובין תקין", correct: false },
-            { text: "מספר הטסיות ירד", correct: false },
-            { text: "תאי הדם הלבנים מוגברים", correct: false }
+            { text: "ירידה משמעותית בנפח הכדוריות האדומות - אנמיה", correct: true },
+            { text: "ירידה משמעותית בריכוז הטסיות - טרומבוציטופניה", correct: false },
+            { text: "ערך בטווח התקין שאינו מעיד על אנמיה", correct: false },
+            { text: "עלייה בצמיגות הדם - סיכון מוגבר לפקקת", correct: false }
         ],
         category: "מרכיבי דם והמטופואזיס",
         explanation: "המטוקריט מודד את אחוז נפח הכדוריות האדומות מנפח הדם הכולל. ערכים תקינים: גברים 40-54%, נשים 36-48%. ערך 25% מעיד על אנמיה משמעותית."
@@ -28,9 +28,9 @@ const internalData = [
         question: "מטופל עם אי ספיקת כליות כרונית מקבל זריקות EPO. מה מטרת הטיפול?",
         options: [
             { text: "עידוד ייצור כדוריות דם אדומות במח העצם", correct: true },
-            { text: "מניעת קרישי דם", correct: false },
-            { text: "הגברת ייצור תאי דם לבנים", correct: false },
-            { text: "הגברת ייצור טסיות", correct: false }
+            { text: "עידוד ייצור טסיות דם במח העצם למניעת דימום", correct: false },
+            { text: "הגברת ייצור תאי דם לבנים למניעת זיהומים", correct: false },
+            { text: "האצת פינוי אוריאה וקריאטינין בכליות", correct: false }
         ],
         category: "מרכיבי דם והמטופואזיס",
         explanation: "אריתרופויאטין (EPO) מופרש מהכליות ומעודד ייצור כדוריות דם אדומות. באי ספיקת כליות הייצור פוחת ונדרשת תוספת EPO חיצוני."
@@ -39,9 +39,9 @@ const internalData = [
         question: "מהו אורך חיי כדורית דם אדומה?",
         options: [
             { text: "120 ימים", correct: true },
-            { text: "30 ימים", correct: false },
-            { text: "7 ימים", correct: false },
-            { text: "365 ימים", correct: false }
+            { text: "כ-180 ימים", correct: false },
+            { text: "כ-60 ימים", correct: false },
+            { text: "כ-30 ימים", correct: false }
         ],
         category: "מרכיבי דם והמטופואזיס",
         explanation: "אורך חיי כדורית דם אדומה הוא כ-120 ימים, לאחר מכן היא עוברת פירוק בטחול."
@@ -52,7 +52,7 @@ const internalData = [
             { text: "נויטרופילים", correct: true },
             { text: "לימפוציטים", correct: false },
             { text: "מונוציטים", correct: false },
-            { text: "בזופילים", correct: false }
+            { text: "אאוזינופילים", correct: false }
         ],
         category: "מרכיבי דם והמטופואזיס",
         explanation: "נויטרופילים הם סוג תאי הדם הלבנים השכיח ביותר (60-70%) ומגיבים ראשונים בזיהום חיידקי."
@@ -62,7 +62,7 @@ const internalData = [
         options: [
             { text: "PT/INR", correct: true },
             { text: "PTT", correct: false },
-            { text: "ספירת טסיות בלבד", correct: false },
+            { text: "ספירת טסיות", correct: false },
             { text: "פיברינוגן", correct: false }
         ],
         category: "מרכיבי דם והמטופואזיס",
@@ -84,8 +84,8 @@ const internalData = [
         options: [
             { text: "ויטמין K", correct: true },
             { text: "פרוטמין סולפט", correct: false },
-            { text: "הפרין", correct: false },
-            { text: "אספירין", correct: false }
+            { text: "אידרוציזומאב", correct: false },
+            { text: "דסמופרסין", correct: false }
         ],
         category: "מרכיבי דם והמטופואזיס",
         explanation: "ורפרין מעכב גורמי קרישה תלויי ויטמין K. במקרה של דימום או INR גבוה מדי, מתן ויטמין K הוא הטיפול הנגדי."
@@ -94,9 +94,9 @@ const internalData = [
         question: "מהו תפקיד האלבומין בפלזמה?",
         options: [
             { text: "שמירה על לחץ אונקוטי ונשיאת חומרים", correct: true },
-            { text: "השתתפות בקרישת דם", correct: false },
-            { text: "הגנה מפני זיהומים", correct: false },
-            { text: "ויסות רמות סוכר", correct: false }
+            { text: "הפיכה לפיברין ויצירת רשת קרישה יציבה", correct: false },
+            { text: "נטרול פתוגנים כחלק מהחיסון ההומורלי", correct: false },
+            { text: "נשיאת חמצן לרקמות ופינוי CO2 מהן", correct: false }
         ],
         category: "מרכיבי דם והמטופואזיס",
         explanation: "אלבומין שומר על הלחץ האונקוטי (מונע בצקות) ומשמש כנשא לתרופות, בילירובין וחומרים נוספים."
@@ -116,9 +116,9 @@ const internalData = [
         question: "מה מציין MCV בספירת דם?",
         options: [
             { text: "נפח ממוצע של כדורית דם אדומה", correct: true },
-            { text: "ריכוז ממוצע של המוגלובין", correct: false },
-            { text: "מספר תאי דם לבנים", correct: false },
-            { text: "מספר טסיות דם", correct: false }
+            { text: "ריכוז ממוצע של המוגלובין בכדוריות", correct: false },
+            { text: "מידת השונות בגודל הכדוריות האדומות", correct: false },
+            { text: "כמות המוגלובין ממוצעת בכל כדורית", correct: false }
         ],
         category: "מרכיבי דם והמטופואזיס",
         explanation: "MCV (Mean Corpuscular Volume) מודד את הנפח הממוצע של כדורית דם אדומה. MCV נמוך = מיקרוציטוזיס, MCV גבוה = מקרוציטוזיס."
@@ -126,10 +126,10 @@ const internalData = [
     {
         question: "מה מייצג ערך רטיקולוציטים מוגבר בספירת דם?",
         options: [
-            { text: "מח העצם מגיב ומייצר כדוריות אדומות בקצב מוגבר", correct: true },
-            { text: "דיכוי מח עצם", correct: false },
-            { text: "זיהום חיידקי פעיל", correct: false },
-            { text: "הפרעת קרישה", correct: false }
+            { text: "מח העצם מגביר ייצור כדוריות אדומות", correct: true },
+            { text: "דיכוי מח העצם וירידה בייצור כדוריות", correct: false },
+            { text: "תגובה לזיהום חיידקי פעיל", correct: false },
+            { text: "חוסר ברזל המעכב את הבשלת הכדוריות האדומות", correct: false }
         ],
         category: "מרכיבי דם והמטופואזיס",
         explanation: "רטיקולוציטים הם כדוריות אדומות צעירות. עלייה בערכם מעידה שמח העצם מגיב ומייצר כדוריות בקצב מוגבר, כפי שקורה בדימום או המוליזה."
@@ -138,9 +138,9 @@ const internalData = [
         question: "מטופל מיובש (דהידרציה). מה צפוי לקרות לערכי המוגלובין והמטוקריט?",
         options: [
             { text: "שניהם יעלו בגלל ריכוז הדם", correct: true },
-            { text: "שניהם יירדו", correct: false },
-            { text: "לא ישתנו", correct: false },
-            { text: "המוגלובין יעלה והמטוקריט יירד", correct: false }
+            { text: "שניהם יירדו בגלל דילול הדם", correct: false },
+            { text: "המוגלובין יעלה והמטוקריט יירד", correct: false },
+            { text: "שניהם יישארו ללא שינוי משמעותי", correct: false }
         ],
         category: "מרכיבי דם והמטופואזיס",
         explanation: "בדהידרציה, נפח הפלזמה יורד ולכן ערכי ההמוגלובין וההמטוקריט עולים (ריכוז הדם). בהידרציית יתר - יירדו."
@@ -149,9 +149,9 @@ const internalData = [
         question: "מהו תפקיד הבזופילים?",
         options: [
             { text: "מפרישים היסטמין ומעורבים בתגובות אלרגיות", correct: true },
-            { text: "בולעים חיידקים בזיהום חריף", correct: false },
-            { text: "מייצרים נוגדנים", correct: false },
-            { text: "הורגים תאים סרטניים", correct: false }
+            { text: "בולעים חיידקים ומגיבים ראשונים בזיהום חריף", correct: false },
+            { text: "מתמיינים לתאי פלזמה ומייצרים נוגדנים", correct: false },
+            { text: "הורגים ישירות תאים נגועים בנגיף ותאים סרטניים", correct: false }
         ],
         category: "מרכיבי דם והמטופואזיס",
         explanation: "בזופילים מכילים גרגירי היסטמין והפרין ומשתתפים בתגובות אלרגיות. הם מהווים פחות מ-1% מתאי הדם הלבנים."
@@ -170,10 +170,10 @@ const internalData = [
     {
         question: "מטופל עם טסיות 40,000/µL. מה יש לצפות?",
         options: [
-            { text: "נטייה לדימום - יש להימנע מהזרקות IM ולעקוב אחר סימני דימום", correct: true },
-            { text: "נטייה לקרישיות - יש לתת נוגד קרישה", correct: false },
-            { text: "ערך תקין, אין צורך בפעולה", correct: false },
-            { text: "הפרעה בתפקודי כבד בלבד", correct: false }
+            { text: "נטייה לדימום - להימנע מהזרקות IM", correct: true },
+            { text: "נטייה לקרישיות - לשקול נוגד קרישה מניעתי", correct: false },
+            { text: "ערך גבולי - לחזור על הבדיקה בעוד חודש", correct: false },
+            { text: "סיכון מוגבר לזיהומים - בידוד הגנתי", correct: false }
         ],
         category: "מרכיבי דם והמטופואזיס",
         explanation: "ערכי טסיות תקינים 130,000-450,000/µL. ערך של 40,000 מעיד על טרומבוציטופניה עם סיכון לדימום. יש להימנע מהזרקות IM, גילוח בסכין, ולעקוב אחר פטכיות ודימומים."
@@ -182,9 +182,9 @@ const internalData = [
         question: "עלייה בנויטרופילים בספירת דם מעידה בעיקר על:",
         options: [
             { text: "זיהום חיידקי חריף", correct: true },
-            { text: "זיהום ויראלי", correct: false },
-            { text: "תגובה אלרגית", correct: false },
-            { text: "מחלה אוטואימונית", correct: false }
+            { text: "זיהום ויראלי חריף", correct: false },
+            { text: "תגובה אלרגית או טפילית", correct: false },
+            { text: "מחלה אוטואימונית פעילה", correct: false }
         ],
         category: "מרכיבי דם והמטופואזיס",
         explanation: "נויטרופיליה (עלייה בנויטרופילים) מעידה על זיהום חיידקי חריף, דלקת, סטרס, או סטרואידים. לימפוציטוזיס מעידה על זיהום ויראלי."
@@ -192,10 +192,10 @@ const internalData = [
     {
         question: "מהו תפקיד פיברינוגן בתהליך הקרישה?",
         options: [
-            { text: "הופך לפיברין ויוצר רשת סיבים שמייצבת את הקריש", correct: true },
-            { text: "מפרק קרישים קיימים", correct: false },
-            { text: "מפעיל טסיות דם", correct: false },
-            { text: "מייצר תרומבין ישירות", correct: false }
+            { text: "הופך לפיברין ויוצר רשת שמייצבת את הקריש", correct: true },
+            { text: "הופך לפלסמין ומפרק קרישים קיימים", correct: false },
+            { text: "מפעיל את פקטור X ומתחיל את המסלול החיצוני", correct: false },
+            { text: "הופך ישירות לתרומבין ומאיץ את תהליך הקרישה", correct: false }
         ],
         category: "מרכיבי דם והמטופואזיס",
         explanation: "פיברינוגן (פקטור I) הופך לפיברין בהשפעת תרומבין, ויוצר רשת סיבים שמייצבת את הפקק הטסיתי."
@@ -208,7 +208,7 @@ const internalData = [
         options: [
             { text: "אנמיה מחוסר ברזל", correct: true },
             { text: "אנמיה מחוסר B12", correct: false },
-            { text: "אנמיה אפלסטית", correct: false },
+            { text: "אנמיה של מחלה כרונית", correct: false },
             { text: "פוליציטמיה ורה", correct: false }
         ],
         category: "אנמיות והפרעות המטולוגיות",
@@ -217,10 +217,10 @@ const internalData = [
     {
         question: "מטופל עם אנמיה מחוסר B12. מה מאפיין אנמיה זו מבחינת גודל הכדוריות?",
         options: [
-            { text: "מקרוציטית - כדוריות גדולות (MCV גבוה)", correct: true },
-            { text: "מיקרוציטית - כדוריות קטנות", correct: false },
-            { text: "נורמוציטית - גודל תקין", correct: false },
-            { text: "גודל הכדוריות לא משתנה", correct: false }
+            { text: "מקרוציטית - MCV גבוה", correct: true },
+            { text: "מיקרוציטית - MCV נמוך", correct: false },
+            { text: "נורמוציטית - MCV תקין", correct: false },
+            { text: "מיקרוציטית והיפוכרומית", correct: false }
         ],
         category: "אנמיות והפרעות המטולוגיות",
         explanation: "חוסר B12 גורם לאנמיה מגלובלסטית/מקרוציטית עם MCV גבוה. בנוסף עלול לגרום לתסמינים נוירולוגיים כמו פרסתזיות ואובדן תחושה."
@@ -228,10 +228,10 @@ const internalData = [
     {
         question: "מטופלת לאחר כריתת קיבה מלאה מפתחת אנמיה. מהו הגורם הסביר?",
         options: [
-            { text: "חוסר ב-Intrinsic Factor ואי ספיגת B12", correct: true },
-            { text: "חוסר ברזל בלבד", correct: false },
-            { text: "דימום פנימי", correct: false },
-            { text: "דיכוי מח עצם", correct: false }
+            { text: "חוסר Intrinsic Factor ואי ספיגת B12", correct: true },
+            { text: "דיכוי מח עצם כתגובה לחומרי ההרדמה", correct: false },
+            { text: "המוליזה אוטואימונית לאחר עירוי דם בניתוח", correct: false },
+            { text: "אובדן ספיגת חומצה פולית בקיבה", correct: false }
         ],
         category: "אנמיות והפרעות המטולוגיות",
         explanation: "Intrinsic Factor מופרש מתאי הקיבה ונדרש לספיגת B12 באילאום. לאחר כריתת קיבה אין הפרשת IF ויש צורך במתן B12 בזריקות."
@@ -239,10 +239,10 @@ const internalData = [
     {
         question: "מהי אנמיה אפלסטית?",
         options: [
-            { text: "כשל מח עצם עם ירידה בכל שורות הדם (פנציטופניה)", correct: true },
-            { text: "הרס מוגבר של כדוריות אדומות", correct: false },
+            { text: "כשל מח עצם עם פנציטופניה", correct: true },
+            { text: "הרס מוגבר של כדוריות אדומות בטחול", correct: false },
             { text: "חוסר ברזל המוביל לכדוריות קטנות", correct: false },
-            { text: "ייצור יתר של כדוריות לא תקינות", correct: false }
+            { text: "ייצור יתר של כדוריות לא בשלות", correct: false }
         ],
         category: "אנמיות והפרעות המטולוגיות",
         explanation: "אנמיה אפלסטית מאופיינת בכשל מח עצם ופנציטופניה (ירידה בכדוריות אדומות, לבנות וטסיות). טיפול: דיכוי חיסוני או השתלת מח עצם."
@@ -250,10 +250,10 @@ const internalData = [
     {
         question: "מטופל עם מחלת חרמשית מגיע עם כאבים עזים בגפיים. מה מתרחש?",
         options: [
-            { text: "כדוריות בצורת חרמש חוסמות כלי דם וגורמות לכאב (משבר VOE)", correct: true },
-            { text: "דימום פנימי מסיבי", correct: false },
-            { text: "זיהום חיידקי בעצמות", correct: false },
-            { text: "שבר פתולוגי", correct: false }
+            { text: "כדוריות חרמשיות חוסמות כלי דם (משבר VOE)", correct: true },
+            { text: "המוליזה מסיבית עם דימום לתוך המפרקים", correct: false },
+            { text: "שברים פתולוגיים עקב הרחבת מח העצם", correct: false },
+            { text: "דלקת מפרקים אוטואימונית משנית למחלה", correct: false }
         ],
         category: "אנמיות והפרעות המטולוגיות",
         explanation: "במחלת חרמשית, HbS גורם לכדוריות לקבל צורת חרמש במצבי היפוקסיה, מה שגורם לחסימת כלי דם (VOE) וכאב עז. טיפול: שיכוך כאב, נוזלים, חמצן."
@@ -262,9 +262,9 @@ const internalData = [
         question: "איזו תרופה מפחיתה משברים במחלת חרמשית?",
         options: [
             { text: "הידרוקסיאוריאה - מעלה רמות HbF", correct: true },
-            { text: "ורפרין - מונע קרישה", correct: false },
-            { text: "מתוטרקסט - מדכא חיסון", correct: false },
-            { text: "EPO - מגרה ייצור כדוריות", correct: false }
+            { text: "ורפרין - מונע אירועי חסימה", correct: false },
+            { text: "מתוטרקסט - מדכא תגובה חיסונית", correct: false },
+            { text: "EPO - מגרה ייצור כדוריות אדומות", correct: false }
         ],
         category: "אנמיות והפרעות המטולוגיות",
         explanation: "הידרוקסיאוריאה מעלה את רמות ההמוגלובין העוברי (HbF) שמונע פולימריזציה של HbS ומפחית משברי חרמשית."
@@ -272,10 +272,10 @@ const internalData = [
     {
         question: "מטופל עם חוסר G6PD אכל פול ומפתח המוליזה חריפה. מה הסיבה?",
         options: [
-            { text: "חוסר באנזים G6PD גורם לפגיעות כדוריות לנזק חמצוני", correct: true },
-            { text: "רעילות ישירה של הפול לכבד", correct: false },
-            { text: "תגובה אלרגית לפול", correct: false },
-            { text: "חסימת מעי", correct: false }
+            { text: "חוסר G6PD מגביר פגיעות הכדוריות לנזק חמצוני", correct: true },
+            { text: "נוגדנים נגד חלבוני הפול תוקפים את הכדוריות", correct: false },
+            { text: "חוסר G6PD פוגע בייצור המוגלובין במח העצם", correct: false },
+            { text: "רעילות כבדית של הפול הגורמת לפירוק כדוריות", correct: false }
         ],
         category: "אנמיות והפרעות המטולוגיות",
         explanation: "חוסר G6PD (תורשה X-linked) גורם לפגיעות כדוריות לנזק חמצוני. חשיפה לפול, תרופות מחמצנות (כלורוקווין, דפסון) או זיהום גורמת להמוליזה חריפה."
@@ -283,10 +283,10 @@ const internalData = [
     {
         question: "מטופל עם עייפות, חולשה, טכיקרדיה וחיוורון. אילו בדיקות דם חשובות להערכת אנמיה?",
         options: [
-            { text: "ספירת דם, MCV, פריטין, B12, חומצה פולית, רטיקולוציטים", correct: true },
-            { text: "תפקודי כבד בלבד", correct: false },
-            { text: "תרבית דם בלבד", correct: false },
-            { text: "גזים בדם בלבד", correct: false }
+            { text: "ספירת דם, פריטין, B12, חומצה פולית ורטיקולוציטים", correct: true },
+            { text: "תפקודי כבד, אלבומין, תרביות דם וגזים בדם עורקי", correct: false },
+            { text: "TSH, אלקטרוליטים, טרופונין ותפקודי קרישה", correct: false },
+            { text: "CRP, שקיעת דם, ANA וסמני דלקת כרונית", correct: false }
         ],
         category: "אנמיות והפרעות המטולוגיות",
         explanation: "הערכת אנמיה כוללת: ספירת דם (Hb, HCT, RBC), אינדקסים (MCV, MCH), מאגרי ברזל (פריטין, TIBC), B12 וחומצה פולית, ורטיקולוציטים להערכת תגובת מח העצם."
@@ -294,10 +294,10 @@ const internalData = [
     {
         question: "מטופל עם תלסמיה מייג'ור מקבל עירויי דם שוטפים. מהו הסיבוך העיקרי שיש לנטר?",
         options: [
-            { text: "עודף ברזל (Iron Overload) - יש לתת טיפול בקלאטור ברזל", correct: true },
-            { text: "חוסר סידן", correct: false },
-            { text: "עודף אשלגן", correct: false },
-            { text: "חוסר ויטמין D", correct: false }
+            { text: "עודף ברזל - נדרש טיפול בקלאטור ברזל", correct: true },
+            { text: "היפוקלצמיה - נדרש מתן סידן קבוע", correct: false },
+            { text: "היפרקלמיה - נדרש ניטור אשלגן יומי", correct: false },
+            { text: "עודף נפח - נדרש מתן משתנים קבוע", correct: false }
         ],
         category: "אנמיות והפרעות המטולוגיות",
         explanation: "עירויי דם חוזרים גורמים להצטברות ברזל בלב, כבד ובלוטות אנדוקריניות. טיפול בקלאטור ברזל (דספרוקסמין) מסיר עודפי ברזל."
@@ -306,9 +306,9 @@ const internalData = [
         question: "מהי פוליציטמיה ורה?",
         options: [
             { text: "ייצור יתר של כדוריות אדומות עם מוטציה JAK2", correct: true },
-            { text: "ייצור יתר של כדוריות לבנות בלבד", correct: false },
-            { text: "ירידה בכל שורות הדם", correct: false },
-            { text: "חוסר ברזל כרוני", correct: false }
+            { text: "ייצור יתר של כדוריות לבנות עם כרומוזום פילדלפיה", correct: false },
+            { text: "עלייה משנית בכדוריות אדומות עקב היפוקסיה כרונית", correct: false },
+            { text: "ירידה בכל שורות הדם עקב כשל מח עצם", correct: false }
         ],
         category: "אנמיות והפרעות המטולוגיות",
         explanation: "פוליציטמיה ורה היא מחלה מיאלופרוליפרטיבית עם מוטציה JAK2. המטוקריט מעל 60%, הדם סמיך וסיכון לפקקת. טיפול: הקזות דם, הידרוקסיאוריאה."
@@ -316,10 +316,10 @@ const internalData = [
     {
         question: "מטופל עם אנמיה מחוסר ברזל מקבל ברזל PO. מה חשוב להנחות אותו?",
         options: [
-            { text: "לקחת על קיבה ריקה עם ויטמין C, הצואה עלולה להשחיר", correct: true },
-            { text: "לקחת עם חלב לספיגה טובה יותר", correct: false },
-            { text: "לקחת רק לפני השינה", correct: false },
-            { text: "לקחת עם אנטאצידים", correct: false }
+            { text: "על קיבה ריקה עם ויטמין C; צואה כהה צפויה", correct: true },
+            { text: "עם כוס חלב לשיפור הספיגה; שתן כהה צפוי", correct: false },
+            { text: "יחד עם נוגד חומצה למניעת צרבת; צואה בהירה צפויה", correct: false },
+            { text: "לאחר ארוחה עם כוס תה; הצואה עלולה להחוויר", correct: false }
         ],
         category: "אנמיות והפרעות המטולוגיות",
         explanation: "ברזל PO נספג הכי טוב על קיבה ריקה עם ויטמין C (מיץ הדרים). יש להימנע ממוצרי חלב, תה וקפה שמפריעים לספיגה. צואה שחורה היא תופעת לוואי צפויה."
@@ -328,9 +328,9 @@ const internalData = [
         question: "מטופלת בת 70 עם אנמיה מגלובלסטית (MCV גבוה) ופרסתזיות ברגליים. מה האבחון הסביר?",
         options: [
             { text: "אנמיה פרנישיוזית (חוסר B12)", correct: true },
-            { text: "אנמיה מחוסר ברזל", correct: false },
-            { text: "אנמיה אפלסטית", correct: false },
-            { text: "מחלת חרמשית", correct: false }
+            { text: "אנמיה מחוסר ברזל (מיקרוציטית)", correct: false },
+            { text: "אנמיה אפלסטית (כשל מח עצם)", correct: false },
+            { text: "אנמיה המוליטית (הרס כדוריות)", correct: false }
         ],
         category: "אנמיות והפרעות המטולוגיות",
         explanation: "אנמיה פרנישיוזית נגרמת מנוגדנים עצמיים נגד Intrinsic Factor. מאופיינת ב-MCV גבוה ותסמינים נוירולוגיים (פרסתזיות, אובדן תחושה). טיפול: זריקות B12."
@@ -338,10 +338,10 @@ const internalData = [
     {
         question: "מטופל עם אנמיה המוליטית. מה צפוי להימצא בבדיקות?",
         options: [
-            { text: "רטיקולוציטים מוגברים, בילירובין מוגבר, LDH מוגבר", correct: true },
-            { text: "רטיקולוציטים נמוכים, פריטין גבוה", correct: false },
-            { text: "MCV מאוד נמוך, ברזל גבוה", correct: false },
-            { text: "כל הערכים תקינים", correct: false }
+            { text: "רטיקולוציטים, בילירובין ו-LDH מוגברים", correct: true },
+            { text: "רטיקולוציטים נמוכים, פריטין ו-TIBC גבוהים", correct: false },
+            { text: "MCV נמוך מאוד, פריטין ו-B12 נמוכים", correct: false },
+            { text: "רטיקולוציטים תקינים, הפטוגלובין ואלבומין מוגברים", correct: false }
         ],
         category: "אנמיות והפרעות המטולוגיות",
         explanation: "באנמיה המוליטית הכדוריות נהרסות בקצב מוגבר. מח העצם מגיב בייצור מוגבר (רטיקולוציטים גבוהים). הפירוק משחרר בילירובין ו-LDH."
@@ -349,10 +349,10 @@ const internalData = [
     {
         question: "מטופל עם DIC (Disseminated Intravascular Coagulation). מה מאפיין מצב זה?",
         options: [
-            { text: "קרישה ודימום בו-זמנית עם צריכת גורמי קרישה וטסיות", correct: true },
-            { text: "קרישה בלבד ללא דימום", correct: false },
-            { text: "דימום בלבד ללא קרישה", correct: false },
-            { text: "רק ירידה בטסיות", correct: false }
+            { text: "קרישה ודימום בו-זמנית עקב צריכת גורמי קרישה", correct: true },
+            { text: "קרישיות יתר עם עלייה בטסיות ובפיברינוגן", correct: false },
+            { text: "דימום עקב חוסר מולד בפקטור VIII", correct: false },
+            { text: "ירידה אוטואימונית בטסיות ללא הפרעת קרישה", correct: false }
         ],
         category: "אנמיות והפרעות המטולוגיות",
         explanation: "DIC מאופיין בהפעלת מערכת הקרישה באופן מפושט - נוצרים קרישים זעירים בכלי הדם וצריכת גורמי קרישה וטסיות גורמת לדימום בו-זמנית."
@@ -360,10 +360,10 @@ const internalData = [
     {
         question: "מהו ההבדל בין אנמיה המוליטית חמה לקרה?",
         options: [
-            { text: "חמה - IgG, פעילה ב-37°C; קרה - IgM, פעילה בטמפרטורות נמוכות", correct: true },
-            { text: "חמה - IgM; קרה - IgG", correct: false },
-            { text: "חמה - קשורה לזיהום בלבד; קרה - קשורה לאוטואימוניות בלבד", correct: false },
-            { text: "אין הבדל מהותי", correct: false }
+            { text: "חמה - IgG ב-37°C; קרה - IgM בטמפרטורה נמוכה", correct: true },
+            { text: "חמה - IgM ב-37°C; קרה - IgG בטמפרטורה נמוכה", correct: false },
+            { text: "חמה - IgG בטמפרטורה נמוכה; קרה - IgM ב-37°C", correct: false },
+            { text: "חמה - IgE ותגובה אלרגית; קרה - IgA ופגיעה ריריתית", correct: false }
         ],
         category: "אנמיות והפרעות המטולוגיות",
         explanation: "אנמיה המוליטית אוטואימונית חמה מתווכת ע\"י IgG ופעילה בטמפרטורת הגוף. קרה מתווכת ע\"י IgM ופעילה בטמפרטורות נמוכות."
@@ -371,10 +371,10 @@ const internalData = [
     {
         question: "מטופל עם ITP (Immune Thrombocytopenic Purpura). מה מאפיין מצב זה?",
         options: [
-            { text: "טסיות נמוכות בגלל הרס אוטואימוני עם פטכיות ודימומים", correct: true },
-            { text: "כדוריות אדומות נמוכות בלבד", correct: false },
-            { text: "כדוריות לבנות גבוהות מאוד", correct: false },
-            { text: "הפרעה בגורמי קרישה ללא קשר לטסיות", correct: false }
+            { text: "הרס אוטואימוני של טסיות עם פטכיות ודימומים", correct: true },
+            { text: "חוסר מולד בפקטור VIII עם דימומים למפרקים", correct: false },
+            { text: "צריכת טסיות בקרישים זעירים מפושטים בכלי הדם", correct: false },
+            { text: "דיכוי מח עצם עם ירידה בכל שורות הדם", correct: false }
         ],
         category: "אנמיות והפרעות המטולוגיות",
         explanation: "ITP נגרם מנוגדנים עצמיים נגד טסיות דם. מאופיין בטסיות נמוכות, פטכיות, פורפורה ודימומים. טיפול: סטרואידים, IVIG, ספלנקטומיה."
@@ -382,10 +382,10 @@ const internalData = [
     {
         question: "מה ההנחיה הסיעודית למטופל עם טרומבוציטופניה חמורה?",
         options: [
-            { text: "להימנע מגילוח בסכין, הזרקות IM, ולהשתמש במברשת שיניים רכה", correct: true },
-            { text: "לעשות פעילות גופנית מאומצת", correct: false },
-            { text: "לקחת אספירין לכאבי ראש", correct: false },
-            { text: "לבצע חוקן שגרתי", correct: false }
+            { text: "להימנע מגילוח בסכין ומזריקות IM", correct: true },
+            { text: "ליטול אספירין לכאב ולהשתמש בחוט דנטלי יומי", correct: false },
+            { text: "להקפיד על חוקן שגרתי למניעת עצירות", correct: false },
+            { text: "להגביר פעילות גופנית לשיפור ייצור הטסיות", correct: false }
         ],
         category: "אנמיות והפרעות המטולוגיות",
         explanation: "בטרומבוציטופניה יש סיכון מוגבר לדימום. יש להימנע מפעולות טראומטיות: גילוח בסכין (להשתמש במכונה), הזרקות IM, חוקנים, אספירין, ולהשתמש במברשת שיניים רכה."
@@ -394,9 +394,9 @@ const internalData = [
         question: "מטופלת צעירה עם מחזור כבד (מנורגיה) מתלוננת על עייפות קשה. איזו אנמיה סבירה?",
         options: [
             { text: "אנמיה מחוסר ברזל", correct: true },
-            { text: "אנמיה מחוסר B12", correct: false },
-            { text: "אנמיה חרמשית", correct: false },
-            { text: "תלסמיה", correct: false }
+            { text: "אנמיה מחוסר חומצה פולית", correct: false },
+            { text: "אנמיה המוליטית אוטואימונית", correct: false },
+            { text: "אנמיה אפלסטית", correct: false }
         ],
         category: "אנמיות והפרעות המטולוגיות",
         explanation: "מנורגיה (דימום וסתי כבד) היא הגורם השכיח ביותר לאנמיה מחוסר ברזל בנשים בגיל הפוריות. איבוד הדם הכרוני מרוקן את מאגרי הברזל."
@@ -405,9 +405,9 @@ const internalData = [
         question: "מטופל עם אנמיה מחוסר חומצה פולית. איזו הנחיה תזונתית חשובה?",
         options: [
             { text: "להרבות בירקות ירוקים, קטניות ודגנים מלאים", correct: true },
-            { text: "להרבות בבשר אדום בלבד", correct: false },
-            { text: "להימנע מפירות הדר", correct: false },
-            { text: "להפחית צריכת מים", correct: false }
+            { text: "להרבות במוצרי חלב וביצים כמקור עיקרי", correct: false },
+            { text: "להימנע מפירות הדר ומירקות עליים", correct: false },
+            { text: "להעדיף ירקות מבושלים היטב לשיפור הספיגה", correct: false }
         ],
         category: "אנמיות והפרעות המטולוגיות",
         explanation: "חומצה פולית נמצאת בירקות עליים ירוקים, קטניות, דגנים מלאים וכבד. חוסר חומצה פולית גורם לאנמיה מקרוציטית, חשוב במיוחד בהריון."
@@ -421,7 +421,7 @@ const internalData = [
             { text: "פחות מ-2 שניות", correct: true },
             { text: "פחות מ-10 שניות", correct: false },
             { text: "פחות מ-30 שניות", correct: false },
-            { text: "פחות מדקה", correct: false }
+            { text: "בין 5 ל-10 שניות", correct: false }
         ],
         category: "מחלות עור",
         explanation: "בדיקת טורגור עור מעריכה מצב הידרציה. בנורמה העור חוזר למקומו תוך פחות מ-2 שניות. חזרה איטית מעידה על התייבשות."
@@ -429,10 +429,10 @@ const internalData = [
     {
         question: "מטופלת מתלוננת על גירוד ופריחה אורטיקרית (סרפדת). מהו המנגנון?",
         options: [
-            { text: "שחרור היסטמין מתאי פיטום הגורם להרחבת כלי דם ובצקת", correct: true },
-            { text: "זיהום חיידקי של העור", correct: false },
-            { text: "חוסר ויטמינים", correct: false },
-            { text: "חשיפה לקרינת UV", correct: false }
+            { text: "שחרור היסטמין מתאי פיטום והרחבת כלי דם", correct: true },
+            { text: "זיהום חיידקי שטחי של השכבה העליונה בעור", correct: false },
+            { text: "תגובת תאי T מאוחרת כמו בדרמטיטיס מגע", correct: false },
+            { text: "חסימת בלוטות זיעה והצטברות זיעה בעור", correct: false }
         ],
         category: "מחלות עור",
         explanation: "אורטיקריה (סרפדת) נגרמת משחרור היסטמין מתאי פיטום, הגורם להרחבת כלי דם, בצקת מקומית וגירוד. טיפול: אנטיהיסטמינים."
@@ -440,9 +440,9 @@ const internalData = [
     {
         question: "מטופל מפתח תסמונת סטיבנס-ג'ונסון (SJS). מהו הגורם השכיח ביותר?",
         options: [
-            { text: "תרופות (מעל 80% מהמקרים)", correct: true },
-            { text: "זיהום חיידקי", correct: false },
-            { text: "חשיפה לשמש", correct: false },
+            { text: "תגובה לתרופות", correct: true },
+            { text: "זיהום חיידקי בעור", correct: false },
+            { text: "חשיפה לקרינת UV", correct: false },
             { text: "אלרגיה למזון", correct: false }
         ],
         category: "מחלות עור",
@@ -451,10 +451,10 @@ const internalData = [
     {
         question: "מטופל עם פסוריאזיס. מהו הסוג השכיח ביותר?",
         options: [
-            { text: "פסוריאזיס פלאקים (Plaque) - פלאקים אדומים מכוסים קשקשים כסופים", correct: true },
+            { text: "פסוריאזיס פלאקים (Plaque)", correct: true },
             { text: "פסוריאזיס טיפתי (Guttate)", correct: false },
             { text: "פסוריאזיס הפוכה (Inverse)", correct: false },
-            { text: "פסוריאזיס פוסטולרית", correct: false }
+            { text: "פסוריאזיס פוסטולרית (Pustular)", correct: false }
         ],
         category: "מחלות עור",
         explanation: "פסוריאזיס פלאקים הוא השכיח ביותר (80-90% מהמקרים). מאופיין בפלאקים אדומים עם קשקשים כסופים, בעיקר במרפקים, ברכיים וקרקפת."
@@ -462,10 +462,10 @@ const internalData = [
     {
         question: "מטופל צעיר מפתח פסוריאזיס טיפתי לאחר דלקת גרון. מה הקשר?",
         options: [
-            { text: "פסוריאזיס טיפתי (Guttate) מופיע לרוב אחרי זיהום סטרפטוקוקלי", correct: true },
-            { text: "זיהום סטרפטוקוקלי גורם ישירות לפסוריאזיס פלאקים", correct: false },
-            { text: "אין קשר בין דלקת גרון לפסוריאזיס", correct: false },
-            { text: "דלקת גרון מחמירה פסוריאזיס הפוכה בלבד", correct: false }
+            { text: "זיהום סטרפטוקוקלי מעורר לרוב פסוריאזיס טיפתי", correct: true },
+            { text: "זיהום סטרפטוקוקלי מעורר לרוב פסוריאזיס פוסטולרית", correct: false },
+            { text: "זיהום ויראלי בגרון גורם לפסוריאזיס פלאקים", correct: false },
+            { text: "האנטיביוטיקה שניתנה לדלקת הגרון גרמה לפריחה", correct: false }
         ],
         category: "מחלות עור",
         explanation: "פסוריאזיס טיפתי מופיע לרוב אחרי זיהום סטרפטוקוקלי (כגון דלקת גרון). מאופיין בנקודות קטנות אדומות על הגוף. לרוב חולף מעצמו."
@@ -473,10 +473,10 @@ const internalData = [
     {
         question: "מהו סדר סולם הטיפול בפסוריאזיס?",
         options: [
-            { text: "טופיקלי (קרמים) → פוטותרפיה (UV) → סיסטמי → ביולוגי", correct: true },
-            { text: "ביולוגי → סיסטמי → טופיקלי → UV", correct: false },
-            { text: "UV → טופיקלי → ביולוגי → סיסטמי", correct: false },
-            { text: "סיסטמי → טופיקלי → UV → ביולוגי", correct: false }
+            { text: "טופיקלי → פוטותרפיה → סיסטמי → ביולוגי", correct: true },
+            { text: "ביולוגי → סיסטמי → טופיקלי → פוטותרפיה", correct: false },
+            { text: "פוטותרפיה → טופיקלי → ביולוגי → סיסטמי", correct: false },
+            { text: "סיסטמי → טופיקלי → פוטותרפיה → ביולוגי", correct: false }
         ],
         category: "מחלות עור",
         explanation: "הטיפול בפסוריאזיס הולך בסולם: 1) טופיקלי (סטרואידים, ויטמין D), 2) פוטותרפיה (UV), 3) סיסטמי (מתוטרקסט, ציקלוספורין), 4) ביולוגי (Anti-TNF)."
@@ -484,10 +484,10 @@ const internalData = [
     {
         question: "מטופל מאושפז עם MRSA. מהו סוג הבידוד הנדרש?",
         options: [
-            { text: "בידוד מגע (Contact Isolation)", correct: true },
+            { text: "בידוד מגע (Contact)", correct: true },
             { text: "בידוד טיפות (Droplet)", correct: false },
             { text: "בידוד אווירי (Airborne)", correct: false },
-            { text: "אין צורך בבידוד", correct: false }
+            { text: "בידוד הגנתי (Protective)", correct: false }
         ],
         category: "מחלות עור",
         explanation: "MRSA (Methicillin-Resistant Staphylococcus Aureus) דורש בידוד מגע: כפפות, חלוק, ציוד ייעודי. הטיפול האנטיביוטי: ונקומיצין IV."
@@ -496,9 +496,9 @@ const internalData = [
         question: "מטופלת עם הרפס זוסטר (שלבקת חוגרת). מתי הטיפול האנטי-ויראלי יעיל ביותר?",
         options: [
             { text: "תוך 72 שעות מתחילת הפריחה", correct: true },
-            { text: "תוך שבוע", correct: false },
-            { text: "תוך 24 שעות בלבד", correct: false },
-            { text: "אין חשיבות לתזמון", correct: false }
+            { text: "תוך שבוע מתחילת הפריחה", correct: false },
+            { text: "תוך 7-10 ימים מתחילת הפריחה", correct: false },
+            { text: "לאחר שלב הקרום של הפריחה", correct: false }
         ],
         category: "מחלות עור",
         explanation: "אנטי-ויראליים (אציקלוביר, ולאציקלוביר) יעילים ביותר כשניתנים תוך 72 שעות מתחילת הפריחה. חיסונים: Zostavax (חי מוחלש) ו-Shingrix (מומלץ)."
@@ -506,10 +506,10 @@ const internalData = [
     {
         question: "מטופל עם גרדת (Scabies). מה האופייני למחלה?",
         options: [
-            { text: "גירוד עז בעיקר בלילה ותלמים ליניאריים בעור", correct: true },
-            { text: "פריחה ללא גירוד", correct: false },
-            { text: "שלפוחיות גדולות ללא כאב", correct: false },
-            { text: "כתמים לבנים בלבד", correct: false }
+            { text: "גירוד לילי עז ותלמים ליניאריים בעור", correct: true },
+            { text: "שלפוחיות מקובצות לאורך דרמטום עם כאב", correct: false },
+            { text: "פלאקים אדומים מכוסים קשקשים כסופים", correct: false },
+            { text: "כתמים לבנים מעגליים שבולטים לאחר חשיפה לשמש", correct: false }
         ],
         category: "מחלות עור",
         explanation: "גרדת נגרמת מקרדית Sarcoptes scabiei. מאופיינת בגירוד עז בעיקר בלילה ותלמים (מנהרות) ליניאריים בעור. דורשת בידוד מגע וטיפול לכל בני המשפחה."
@@ -517,10 +517,10 @@ const internalData = [
     {
         question: "מטופל עם חשד לסרטן עור מלנומה. מהם הקריטריונים ABCDE?",
         options: [
-            { text: "A-אסימטריה, B-גבולות לא סדירים, C-צבע לא אחיד, D-קוטר>6mm, E-שינוי", correct: true },
-            { text: "A-גיל, B-גודל, C-צורה, D-עומק, E-מיקום", correct: false },
-            { text: "A-כאב, B-דימום, C-גירוד, D-נפיחות, E-חום", correct: false },
-            { text: "A-אלרגיה, B-ביופסיה, C-כימותרפיה, D-דרוג, E-הערכה", correct: false }
+            { text: "אסימטריה, גבולות, צבע, קוטר, שינוי", correct: true },
+            { text: "גיל, גודל, צורה, עומק, מיקום", correct: false },
+            { text: "כאב, דימום, גירוד, נפיחות, חום", correct: false },
+            { text: "אסימטריה, בליטה, כאב, דימום, התפשטות", correct: false }
         ],
         category: "מחלות עור",
         explanation: "ABCDE למלנומה: Asymmetry (אסימטריה), Border (גבולות לא סדירים), Color (צבע לא אחיד), Diameter (קוטר מעל 6mm), Evolution (שינוי בגודל/צורה/צבע)."
@@ -530,8 +530,8 @@ const internalData = [
         options: [
             { text: "BCC - קרצינומה של תאי בסיס", correct: true },
             { text: "SCC - קרצינומה של תאי קשקש", correct: false },
-            { text: "מלנומה", correct: false },
-            { text: "סרקומת קפוסי", correct: false }
+            { text: "מלנומה ממאירה של המלנוציטים", correct: false },
+            { text: "סרקומת קפוסי של כלי הדם", correct: false }
         ],
         category: "מחלות עור",
         explanation: "BCC (Basal Cell Carcinoma) הוא סרטן העור השכיח ביותר. מאופיין בגבולות מגולגלים ומראה פרלי. לרוב אינו שולח גרורות אך חודרני מקומית."
@@ -539,10 +539,10 @@ const internalData = [
     {
         question: "מטופלת עם הרפס סימפלקס. מה ההבדל בין סוג 1 לסוג 2?",
         options: [
-            { text: "סוג 1 - בעיקר בפנים ובשפתיים; סוג 2 - בעיקר באזור הגניטלי", correct: true },
-            { text: "סוג 1 - מדבק; סוג 2 - לא מדבק", correct: false },
-            { text: "סוג 1 - חמור יותר; סוג 2 - קל", correct: false },
-            { text: "אין הבדל בין הסוגים", correct: false }
+            { text: "סוג 1 - פנים ושפתיים; סוג 2 - אזור גניטלי", correct: true },
+            { text: "סוג 1 - אזור גניטלי; סוג 2 - פנים ושפתיים", correct: false },
+            { text: "סוג 1 - מדבק במגע; סוג 2 - מדבק באוויר", correct: false },
+            { text: "סוג 1 - חבוי בגנגליון; סוג 2 - נעלם לאחר ריפוי", correct: false }
         ],
         category: "מחלות עור",
         explanation: "HSV-1 גורם בעיקר לנגעים באזור הפנים והשפתיים. HSV-2 גורם בעיקר לנגעים באזור הגניטלי. שניהם נשארים חבויים בגנגליונים ויכולים להתלקח."
@@ -550,10 +550,10 @@ const internalData = [
     {
         question: "מהו קרטוזיס אקטינית (Actinic Keratosis)?",
         options: [
-            { text: "נגע טרום-סרטני הנגרם מחשיפה לשמש ועלול להתקדם ל-SCC", correct: true },
-            { text: "גידול שפיר שאינו דורש מעקב", correct: false },
-            { text: "סרטן עור ממאיר מתקדם", correct: false },
-            { text: "תגובה אלרגית לקרם הגנה", correct: false }
+            { text: "נגע טרום-סרטני מחשיפה לשמש שעלול להתקדם ל-SCC", correct: true },
+            { text: "גידול שפיר מולד שאינו עובר התמרה ממארת", correct: false },
+            { text: "סרטן עור ממאיר מתקדם עם גרורות לימפטיות", correct: false },
+            { text: "תגובה אלרגית מאוחרת לרכיבי קרם הגנה", correct: false }
         ],
         category: "מחלות עור",
         explanation: "קרטוזיס אקטינית הוא נגע טרום-סרטני (Pre-cancerous) הנגרם מחשיפה כרונית לקרינת UV. עלול להתקדם לסרטן SCC. יש לטפל ולעקוב."
@@ -563,8 +563,8 @@ const internalData = [
         options: [
             { text: "SCC - קרצינומה של תאי קשקש", correct: true },
             { text: "BCC - קרצינומה של תאי בסיס", correct: false },
-            { text: "קרטוזיס אקטינית", correct: false },
-            { text: "שומה שפירה", correct: false }
+            { text: "קרטוזיס אקטינית טרום-סרטנית", correct: false },
+            { text: "קרטוזיס סבוראית שפירה", correct: false }
         ],
         category: "מחלות עור",
         explanation: "SCC (Squamous Cell Carcinoma) הוא סרטן עור שיכול לשלוח גרורות דרך מערכת הלימפה. BCC כמעט ולא שולח גרורות אך חודרני מקומית."
@@ -572,10 +572,10 @@ const internalData = [
     {
         question: "מטופל עם גרדת (Scabies). מהי ההנחיה הסיעודית העיקרית?",
         options: [
-            { text: "בידוד מגע, טיפול לכל בני המשפחה, כביסת מצעים ובגדים בחום גבוה", correct: true },
-            { text: "בידוד אווירי בלבד", correct: false },
-            { text: "טיפול למטופל בלבד ללא צורך בטיפול למשפחה", correct: false },
-            { text: "אין צורך בבידוד", correct: false }
+            { text: "בידוד מגע, טיפול לכל בני המשפחה וכביסה בחום גבוה", correct: true },
+            { text: "בידוד אווירי וטיפול אנטיביוטי פומי למטופל", correct: false },
+            { text: "בידוד טיפות, טיפול למטופל וחיטוי המיטה באלכוהול", correct: false },
+            { text: "בידוד מגע, טיפול למטופל וכביסה במים קרים", correct: false }
         ],
         category: "מחלות עור",
         explanation: "גרדת דורשת בידוד מגע, טיפול מקומי (פרמתרין) לכל בני המשפחה בו-זמנית, וכביסת מצעים, מגבות ובגדים בחום גבוה (60°C)."
@@ -597,10 +597,10 @@ const internalData = [
     {
         question: "מהו ההבדל בין גידול שפיר (Benign) לגידול ממאיר (Malignant)?",
         options: [
-            { text: "שפיר - גדל לאט, מוקף קפסולה, לא שולח גרורות; ממאיר - חודרני, שולח גרורות", correct: true },
-            { text: "שפיר - תמיד מסוכן; ממאיר - תמיד שפיר", correct: false },
-            { text: "אין הבדל מהותי ביניהם", correct: false },
-            { text: "שפיר - דורש כימותרפיה; ממאיר - לא דורש טיפול", correct: false }
+            { text: "שפיר - בעל קפסולה וללא גרורות; ממאיר - חודרני ומגרר", correct: true },
+            { text: "שפיר - חודרני ומגרר; ממאיר - בעל קפסולה וללא גרורות", correct: false },
+            { text: "שפיר - גדל מהר ושולח גרורות; ממאיר - גדל לאט", correct: false },
+            { text: "שפיר - מטופל בכימותרפיה; ממאיר - בניתוח וקרינה", correct: false }
         ],
         category: "מבוא לאונקולוגיה ואבחון",
         explanation: "גידול שפיר: גדילה איטית, מוקף קפסולה, מובחן היטב, לא שולח גרורות. גידול ממאיר: גדילה מהירה, חודר רקמות, לא מובחן, שולח גרורות."
@@ -608,10 +608,10 @@ const internalData = [
     {
         question: "מהי דיספלזיה?",
         options: [
-            { text: "שינוי חריג בגודל, צורה וארגון של תאים - שלב טרום-סרטני", correct: true },
-            { text: "גידול ממאיר מפושט", correct: false },
-            { text: "דלקת חריפה בלבד", correct: false },
-            { text: "תהליך ריפוי תקין", correct: false }
+            { text: "שינוי חריג בגודל וצורת התאים - טרום-סרטני", correct: true },
+            { text: "החלפת סוג תא בוגר אחד באחר - תהליך הסתגלותי", correct: false },
+            { text: "עלייה במספר תאים תקינים ברקמה כתגובה לגירוי", correct: false },
+            { text: "גידול ממאיר שחדר את קרום הבסיס", correct: false }
         ],
         category: "מבוא לאונקולוגיה ואבחון",
         explanation: "דיספלזיה היא שינוי חריג בתאים שיכול להתקדם לסרטן אם לא מטופל. מדורגת מקלה (Mild) דרך בינונית (Moderate) ועד קשה (Severe/CIS)."
@@ -619,10 +619,10 @@ const internalData = [
     {
         question: "מהו מערכת הדירוג TNM בסרטן?",
         options: [
-            { text: "T-גודל הגידול, N-מעורבות בלוטות לימפה, M-גרורות מרוחקות", correct: true },
-            { text: "T-סוג הטיפול, N-מספר הטיפולים, M-תמותה", correct: false },
-            { text: "T-טמפרטורה, N-תזונה, M-תרופות", correct: false },
-            { text: "T-זמן, N-בחילות, M-מורפולוגיה", correct: false }
+            { text: "T-גודל הגידול, N-בלוטות לימפה, M-גרורות מרוחקות", correct: true },
+            { text: "T-סוג הגידול, N-מספר הגרורות, M-מיקום הגידול", correct: false },
+            { text: "T-גודל הגידול, N-נמק, M-גרורות מקומיות", correct: false },
+            { text: "T-זמן ההכפלה, N-בלוטות לימפה, M-שוליים", correct: false }
         ],
         category: "מבוא לאונקולוגיה ואבחון",
         explanation: "TNM Staging: T (Tumor) - גודל וחדירה מקומית, N (Nodes) - מעורבות בלוטות לימפה, M (Metastasis) - גרורות מרוחקות."
@@ -663,10 +663,10 @@ const internalData = [
     {
         question: "מהו Grading של גידול סרטני?",
         options: [
-            { text: "דרגת ההתמיינות של תאי הגידול (1-4, כש-1 מובחן ו-4 לא מובחן)", correct: true },
-            { text: "גודל הגידול בלבד", correct: false },
-            { text: "מספר הגרורות", correct: false },
-            { text: "גיל המטופל בעת האבחון", correct: false }
+            { text: "דרגת ההתמיינות של תאי הגידול", correct: true },
+            { text: "גודל הגידול ועומק חדירתו לרקמה", correct: false },
+            { text: "היקף ההתפשטות לבלוטות ולאיברים", correct: false },
+            { text: "מספר הגרורות המרוחקות בעת האבחון", correct: false }
         ],
         category: "מבוא לאונקולוגיה ואבחון",
         explanation: "Grading מדרג את הבחנת התאים: G1 (Well differentiated) - דומים לתאים תקינים, G4 (Undifferentiated) - שונים מאוד ואגרסיביים יותר."
@@ -675,9 +675,9 @@ const internalData = [
         question: "מטופל עם סרטן ריאה. לאן הגרורות הנפוצות?",
         options: [
             { text: "עצמות ומוח", correct: true },
-            { text: "כבד בלבד", correct: false },
-            { text: "כליות בלבד", correct: false },
-            { text: "עור בלבד", correct: false }
+            { text: "טחול ולבלב", correct: false },
+            { text: "כליות ושלפוחית", correct: false },
+            { text: "עור ושרירים", correct: false }
         ],
         category: "מבוא לאונקולוגיה ואבחון",
         explanation: "סרטן ריאה שולח גרורות בעיקר לעצמות ולמוח. דפוסי גרורות: ריאה→עצמות/מוח, מעי גס→כבד, ערמונית→עצמות, שד→עצמות/ריאות."
@@ -685,7 +685,7 @@ const internalData = [
     {
         question: "איזה סמן גידולי משמש למעקב אחרי סרטן הכבד?",
         options: [
-            { text: "AFP (Alpha-Fetoprotein)", correct: true },
+            { text: "AFP", correct: true },
             { text: "PSA", correct: false },
             { text: "CEA", correct: false },
             { text: "CA 15-3", correct: false }
@@ -697,9 +697,9 @@ const internalData = [
         question: "מטופלת עם גוש בשד. מהי הבדיקה האבחנתית הוודאית ביותר?",
         options: [
             { text: "ביופסיה", correct: true },
-            { text: "ממוגרפיה בלבד", correct: false },
-            { text: "אולטרסאונד בלבד", correct: false },
-            { text: "בדיקת דם CEA", correct: false }
+            { text: "ממוגרפיה", correct: false },
+            { text: "אולטרסאונד", correct: false },
+            { text: "MRI שד", correct: false }
         ],
         category: "מבוא לאונקולוגיה ואבחון",
         explanation: "ביופסיה (לקיחת דגימת רקמה) היא הדרך הוודאית לאבחון סרטן. ממוגרפיה ואולטרסאונד הן בדיקות סקירה/הדמיה אך לא אבחנתיות סופיות."
@@ -708,8 +708,8 @@ const internalData = [
         question: "מטופל עם חשד לסרטן לבלב. איזה סמן גידולי רלוונטי?",
         options: [
             { text: "CA 19-9", correct: true },
-            { text: "PSA", correct: false },
-            { text: "AFP", correct: false },
+            { text: "CA 125", correct: false },
+            { text: "CA 15-3", correct: false },
             { text: "CEA", correct: false }
         ],
         category: "מבוא לאונקולוגיה ואבחון",
@@ -719,9 +719,9 @@ const internalData = [
         question: "מהו beta-HCG כסמן גידולי?",
         options: [
             { text: "סמן לכוריוקרצינומה ולגידולי תאי נבט", correct: true },
-            { text: "סמן לסרטן ריאה בלבד", correct: false },
-            { text: "סמן לסרטן עור בלבד", correct: false },
-            { text: "סמן לסרטן כליה בלבד", correct: false }
+            { text: "סמן לסרטן הלבלב ולגידולי דרכי המרה", correct: false },
+            { text: "סמן לסרטן הכבד הראשוני (HCC)", correct: false },
+            { text: "סמן לסרטן השחלה האפיתליאלי", correct: false }
         ],
         category: "מבוא לאונקולוגיה ואבחון",
         explanation: "beta-HCG משמש כסמן גידולי לכוריוקרצינומה ולגידולי תאי נבט (Germ Cell Tumors). כמובן, עולה גם בהריון."
@@ -732,10 +732,10 @@ const internalData = [
     {
         question: "מטופל בן 67 עם AML. מהו הסימן האופייני בספירת דם?",
         options: [
-            { text: "מעל 30% בלאסטים (תאים לא בשלים) במח העצם", correct: true },
-            { text: "עלייה בטסיות בלבד", correct: false },
-            { text: "המוגלובין גבוה מהרגיל", correct: false },
-            { text: "נויטרופילים מוגברים מאוד", correct: false }
+            { text: "מעל 30% בלאסטים במח העצם", correct: true },
+            { text: "מעל 30% לימפוציטים בוגרים בדם", correct: false },
+            { text: "מעל 30% תאי פלזמה במח העצם", correct: false },
+            { text: "פחות מ-5% בלאסטים במח העצם", correct: false }
         ],
         category: "לוקמיות ולימפומות",
         explanation: "AML (Acute Myeloid Leukemia) מאובחנת כשיש מעל 30% בלאסטים במח העצם. AML הוא הסוג המסוכן ביותר של לוקמיה, גיל ממוצע 67."
@@ -743,10 +743,10 @@ const internalData = [
     {
         question: "מטופל עם CML. מהי המוטציה האופיינית?",
         options: [
-            { text: "כרומוזום פילדלפיה (טרנסלוקציה 9:22) וגן BCR-ABL", correct: true },
-            { text: "מוטציה JAK2", correct: false },
-            { text: "מוטציה BRCA1", correct: false },
-            { text: "מוטציה p53", correct: false }
+            { text: "כרומוזום פילדלפיה (BCR-ABL)", correct: true },
+            { text: "מוטציה בגן JAK2 (V617F)", correct: false },
+            { text: "מוטציה תורשתית בגן BRCA1", correct: false },
+            { text: "טריזומיה 21 (תסמונת דאון)", correct: false }
         ],
         category: "לוקמיות ולימפומות",
         explanation: "CML מאופיינת בכרומוזום פילדלפיה (טרנסלוקציה 9:22) היוצר גן BCR-ABL. הטיפול הממוקד: Gleevec (Imatinib)."
@@ -754,10 +754,10 @@ const internalData = [
     {
         question: "מטופל עם CML מטופל ב-Gleevec (Imatinib). מהו סוג התרופה?",
         options: [
-            { text: "מעכב טירוזין קינאז ממוקד (Targeted Therapy)", correct: true },
-            { text: "כימותרפיה קלאסית", correct: false },
-            { text: "אנטיביוטיקה", correct: false },
-            { text: "סטרואיד", correct: false }
+            { text: "מעכב טירוזין קינאז ממוקד", correct: true },
+            { text: "חומר אלקילציה ציטוטוקסי", correct: false },
+            { text: "נוגדן חד-שבטי נגד CD20", correct: false },
+            { text: "אנטי-מטבוליט מעכב חומצה פולית", correct: false }
         ],
         category: "לוקמיות ולימפומות",
         explanation: "Gleevec (Imatinib) הוא מעכב טירוזין קינאז ממוקד נגד חלבון BCR-ABL. שינה את הפרוגנוזה של CML מקטלנית לכרונית מנוהלת."
@@ -765,10 +765,10 @@ const internalData = [
     {
         question: "ילד בן 4 עם ALL. מהו שיעור הריפוי הצפוי?",
         options: [
-            { text: "כ-98% ריפוי בילדים", correct: true },
-            { text: "כ-50% ריפוי", correct: false },
-            { text: "כ-20% ריפוי", correct: false },
-            { text: "כ-80% ריפוי", correct: false }
+            { text: "כ-98%", correct: true },
+            { text: "כ-50%", correct: false },
+            { text: "כ-20%", correct: false },
+            { text: "כ-35%", correct: false }
         ],
         category: "לוקמיות ולימפומות",
         explanation: "ALL (Acute Lymphoblastic Leukemia) שכיחה בעיקר בילדים (שיא בגיל 4). שיעור ריפוי בילדים מגיע לכ-98%. ילדים עם תסמונת דאון בסיכון פי 20."
@@ -776,10 +776,10 @@ const internalData = [
     {
         question: "מטופל בן 71 עם CLL. מה אופייני למחלה?",
         options: [
-            { text: "מהלך איטי, לימפוציטוזיס, שרידות של 15 שנה בשלבים מוקדמים", correct: true },
-            { text: "מהלך חריף ומהיר עם תמותה גבוהה", correct: false },
-            { text: "עלייה בנויטרופילים בלבד", correct: false },
-            { text: "ללא בלוטות לימפה מוגדלות", correct: false }
+            { text: "מהלך איטי עם לימפוציטוזיס ושרידות ארוכה", correct: true },
+            { text: "מהלך חריף ומהיר עם תמותה גבוהה בחודשים", correct: false },
+            { text: "מהלך איטי עם נויטרופיליה וטחול מוגדל", correct: false },
+            { text: "שכיחה בעיקר בילדים עם ריבוי בלאסטים", correct: false }
         ],
         category: "לוקמיות ולימפומות",
         explanation: "CLL (Chronic Lymphocytic Leukemia) שכיחה בגיל 71 בממוצע, מהלך איטי. בשלבים מוקדמים שרידות של 15 שנה. יש מרכיב תורשתי."
@@ -787,10 +787,10 @@ const internalData = [
     {
         question: "מה ההבדל בין לימפומה של הודג'קין לנון-הודג'קין?",
         options: [
-            { text: "הודג'קין - תאי Reed-Sternberg, מתפשט סדיר; נון-הודג'קין - ללא RS, מפושט יותר", correct: true },
-            { text: "הודג'קין - שכיח יותר; נון-הודג'קין - נדיר", correct: false },
-            { text: "הודג'קין - רק בילדים; נון-הודג'קין - רק במבוגרים", correct: false },
-            { text: "אין הבדל מהותי ביניהם", correct: false }
+            { text: "בהודג'קין יש תאי Reed-Sternberg והתפשטות סדירה", correct: true },
+            { text: "בנון-הודג'קין יש תאי Reed-Sternberg והתפשטות סדירה", correct: false },
+            { text: "הודג'קין שכיח יותר ומתפשט באופן מפושט", correct: false },
+            { text: "הודג'קין מופיע בילדים ונון-הודג'קין במבוגרים", correct: false }
         ],
         category: "לוקמיות ולימפומות",
         explanation: "הודג'קין: תאי Reed-Sternberg אופייניים, התפשטות סדירה מבלוטה לבלוטה, פרוגנוזה טובה יותר. נון-הודג'קין: שכיח יותר, התפשטות לא סדירה."
@@ -798,10 +798,10 @@ const internalData = [
     {
         question: "מטופל עם מיאלומה נפוצה (Multiple Myeloma). מהם הממצאים האופייניים?",
         options: [
-            { text: "חלבון M בדם, חלבון Bence Jones בשתן, נגעים ליטיים בעצמות, היפרקלצמיה", correct: true },
-            { text: "חלבון M בלבד ללא ממצאים נוספים", correct: false },
-            { text: "טסיות גבוהות בלבד", correct: false },
-            { text: "לימפוציטוזיס בלבד", correct: false }
+            { text: "חלבון M, Bence Jones בשתן, נגעים ליטיים והיפרקלצמיה", correct: true },
+            { text: "חלבון M, נגעים אוסטאובלסטיים בעצמות והיפוקלצמיה", correct: false },
+            { text: "כרומוזום פילדלפיה, לויקוציטוזיס וטחול מוגדל", correct: false },
+            { text: "לימפוציטוזיס, בלוטות מוגדלות ותאי Reed-Sternberg", correct: false }
         ],
         category: "לוקמיות ולימפומות",
         explanation: "מיאלומה נפוצה: תאי פלזמה ממאירים מייצרים חלבון M (בדם) ו-Bence Jones (בשתן). גורמת לנגעים ליטיים בעצמות, היפרקלצמיה, אנמיה ואי ספיקת כליות."
@@ -810,9 +810,9 @@ const internalData = [
         question: "מטופלת צעירה עם לימפומה של הודג'קין. מהו הסימן הקלאסי?",
         options: [
             { text: "בלוטות לימפה מוגדלות ללא כאב, בעיקר בצוואר", correct: true },
-            { text: "כאבי מפרקים חדים", correct: false },
-            { text: "פריחה נרחבת בכל הגוף", correct: false },
-            { text: "ירידה חדה בלחץ דם", correct: false }
+            { text: "בלוטות לימפה רגישות וכואבות במפשעה לאחר זיהום", correct: false },
+            { text: "פטכיות מפושטות ודימומי חניכיים עם עייפות קשה", correct: false },
+            { text: "כאבי עצמות עזים בגב והיפרקלצמיה", correct: false }
         ],
         category: "לוקמיות ולימפומות",
         explanation: "לימפומת הודג'קין מתבטאת בבלוטות לימפה מוגדלות ללא כאב, בעיקר בצוואר. תסמיני B: חום, הזעות לילה, ירידה במשקל מעל 10%."
@@ -822,7 +822,7 @@ const internalData = [
         options: [
             { text: "תסמיני B", correct: true },
             { text: "תסמיני A", correct: false },
-            { text: "תסמונת הגידול", correct: false },
+            { text: "תסמונת פירוק הגידול", correct: false },
             { text: "תסמיני C", correct: false }
         ],
         category: "לוקמיות ולימפומות",
@@ -831,10 +831,10 @@ const internalData = [
     {
         question: "מטופל עם מיאלומה נפוצה מתלונן על כאבי גב עזים. מה הסיבה הסבירה?",
         options: [
-            { text: "נגעים ליטיים בחוליות עם סיכון לשברים פתולוגיים", correct: true },
-            { text: "עווית שרירים פשוטה", correct: false },
-            { text: "דלקת בכליות", correct: false },
-            { text: "דיסק בולט", correct: false }
+            { text: "נגעים ליטיים בחוליות ושברים פתולוגיים", correct: true },
+            { text: "פריצת דיסק עקב מאמץ ושכיבה ממושכת", correct: false },
+            { text: "פיילונפריטיס עקב הפרשת חלבון בשתן", correct: false },
+            { text: "גרורות אוסטאובלסטיות מסרטן ערמונית נלווה", correct: false }
         ],
         category: "לוקמיות ולימפומות",
         explanation: "במיאלומה נפוצה, תאי הפלזמה הממאירים גורמים לנגעים ליטיים (הרסניים) בעצמות, במיוחד בעמוד השדרה, מה שגורם לכאבים ושברים פתולוגיים."
@@ -848,7 +848,7 @@ const internalData = [
             { text: "נויטרופניה חמורה (100-500)", correct: true },
             { text: "נויטרופניה קלה (500-1500)", correct: false },
             { text: "נויטרופניה חמורה מאוד (מתחת ל-100)", correct: false },
-            { text: "ערך תקין", correct: false }
+            { text: "ספירה תקינה (מעל 1500)", correct: false }
         ],
         category: "טיפולים אונקולוגיים",
         explanation: "דרגות נויטרופניה: קלה 500-1500, חמורה 100-500, חמורה מאוד מתחת ל-100. נויטרופניה חמורה מהווה סיכון גבוה לזיהומים."
@@ -856,10 +856,10 @@ const internalData = [
     {
         question: "מטופלת מקבלת כימותרפיה. מהם סימני הנויטרופניה החייבים דיווח מיידי?",
         options: [
-            { text: "חום מעל 38°C, צמרמורת, כאב גרון - דורשים פנייה מיידית למיון", correct: true },
-            { text: "עייפות קלה בלבד", correct: false },
-            { text: "תיאבון ירוד בלבד", correct: false },
-            { text: "נשירת שיער", correct: false }
+            { text: "חום מעל 38°C, צמרמורת או כאב גרון", correct: true },
+            { text: "נשירת שיער ועייפות בימים הראשונים", correct: false },
+            { text: "בחילה קלה וירידה בתיאבון לאחר הטיפול", correct: false },
+            { text: "חום מתחת ל-37.5°C עם הזעה קלה", correct: false }
         ],
         category: "טיפולים אונקולוגיים",
         explanation: "חום בנויטרופניה (Febrile Neutropenia) הוא מצב חירום! חום מעל 38°C במטופל נויטרופני דורש אנטיביוטיקה רחבת טווח מיידית."
@@ -867,10 +867,10 @@ const internalData = [
     {
         question: "מהו G-CSF ומתי נותנים אותו?",
         options: [
-            { text: "גורם מגרה שורה לבנה - ניתן למניעה/טיפול בנויטרופניה לאחר כימותרפיה", correct: true },
-            { text: "אנטיביוטיקה לטיפול בזיהומים", correct: false },
-            { text: "תרופה נגד בחילות", correct: false },
-            { text: "תרופה לכאב", correct: false }
+            { text: "גורם מגרה שורה לבנה לנויטרופניה לאחר כימותרפיה", correct: true },
+            { text: "גורם מגרה שורה אדומה, ניתן לאנמיה לאחר כימותרפיה", correct: false },
+            { text: "גורם מגרה טסיות, ניתן לטרומבוציטופניה לאחר כימותרפיה", correct: false },
+            { text: "ציטוקין מדכא חיסון, ניתן למניעת דחיית שתל מח עצם", correct: false }
         ],
         category: "טיפולים אונקולוגיים",
         explanation: "G-CSF (Granulocyte Colony-Stimulating Factor) מעודד ייצור נויטרופילים ממח העצם. ניתן למניעה או טיפול בנויטרופניה לאחר כימותרפיה."
@@ -878,10 +878,10 @@ const internalData = [
     {
         question: "מטופל מקבל כימותרפיה ומפתח TLS (Tumor Lysis Syndrome). מה מאפיין מצב זה?",
         options: [
-            { text: "הרס מסיבי של תאי גידול הגורם להיפרקלמיה, היפראוריצמיה, היפרפוספטמיה", correct: true },
-            { text: "עלייה בסוכר בדם", correct: false },
-            { text: "עלייה בסידן בדם", correct: false },
-            { text: "ירידה באשלגן", correct: false }
+            { text: "היפרקלמיה, היפראוריצמיה והיפרפוספטמיה", correct: true },
+            { text: "היפוקלמיה, היפואוריצמיה והיפרקלצמיה חמורה", correct: false },
+            { text: "היפרקלצמיה, היפרגליקמיה והיפונתרמיה חמורה", correct: false },
+            { text: "היפרקלמיה, היפרקלצמיה והיפופוספטמיה חמורה", correct: false }
         ],
         category: "טיפולים אונקולוגיים",
         explanation: "TLS נגרם מהרס מהיר של תאי גידול. משתחררים: אשלגן (היפרקלמיה), חומצת שתן (היפראוריצמיה), פוספט (היפרפוספטמיה). סידן יורד. סיכון לאי ספיקת כליות ואריתמיה."
@@ -889,10 +889,10 @@ const internalData = [
     {
         question: "מה הפעולה הסיעודית למניעת TLS?",
         options: [
-            { text: "הידרציה אגרסיבית ומתן אלופורינול לפני תחילת הכימותרפיה", correct: true },
-            { text: "הגבלת נוזלים", correct: false },
-            { text: "מתן סידן IV", correct: false },
-            { text: "מתן אשלגן IV", correct: false }
+            { text: "הידרציה אגרסיבית ואלופורינול מראש", correct: true },
+            { text: "הגבלת נוזלים ומתן אשלגן לפני הכימותרפיה", correct: false },
+            { text: "הידרציה מתונה ומתן סידן IV לאחר הכימותרפיה", correct: false },
+            { text: "מתן משתנים והגבלת שתייה במהלך הכימותרפיה", correct: false }
         ],
         category: "טיפולים אונקולוגיים",
         explanation: "למניעת TLS: הידרציה אגרסיבית (2-3 ליטר ליום), אלופורינול (מפחית חומצת שתן), ניטור אלקטרוליטים ותפקודי כליות. יש להתחיל לפני הכימותרפיה."
@@ -900,10 +900,10 @@ const internalData = [
     {
         question: "מטופלת מקבלת כימותרפיה ומתלוננת על בחילות חמורות. מה הטיפול התרופתי?",
         options: [
-            { text: "אנטי-אמטיים כגון אונדנסטרון (Zofran) לפני ואחרי הטיפול", correct: true },
-            { text: "אנטיביוטיקה בלבד", correct: false },
-            { text: "סטרואידים בלבד", correct: false },
-            { text: "אין טיפול לבחילות מכימותרפיה", correct: false }
+            { text: "אנטי-אמטיים כגון אונדנסטרון לפני ואחרי הטיפול", correct: true },
+            { text: "אונדנסטרון רק לאחר הופעת הקאות, לא לפני הטיפול", correct: false },
+            { text: "אנטיהיסטמינים כגון לוראטדין לאחר הטיפול", correct: false },
+            { text: "נוגדי חומצה כגון אומפרזול לפני הטיפול", correct: false }
         ],
         category: "טיפולים אונקולוגיים",
         explanation: "בחילות והקאות הן תופעות לוואי שכיחות של כימותרפיה. אנטי-אמטיים (אונדנסטרון, גרניסטרון) ניתנים לפני ואחרי הטיפול למניעה ולטיפול."
@@ -911,10 +911,10 @@ const internalData = [
     {
         question: "מטופל עם סרטן מפתח מוקוזיטיס (דלקת רירית הפה) מכימותרפיה. מה ההנחיה?",
         options: [
-            { text: "שטיפות פה תכופות, מברשת רכה, הימנעות ממזון חריף/חם, הערכת כאב", correct: true },
-            { text: "לא לשתות נוזלים", correct: false },
-            { text: "להשתמש במי חמצן חזקים", correct: false },
-            { text: "אין צורך בטיפול, יעבור מעצמו", correct: false }
+            { text: "שטיפות פה תכופות, מברשת רכה והימנעות ממזון חריף/חם", correct: true },
+            { text: "שטיפות פה במי פה המכילים אלכוהול לחיטוי הרירית הפגועה", correct: false },
+            { text: "מברשת קשה להסרת רובד והגבלת שתייה", correct: false },
+            { text: "מזון חומצי לעידוד ריפוי הרירית והפחתת תדירות הצחצוח", correct: false }
         ],
         category: "טיפולים אונקולוגיים",
         explanation: "מוקוזיטיס שכיח בכימותרפיה. טיפול: שטיפות עם מלח/סודה, מברשת רכה, הימנעות ממזון חריף/חומצי/חם, משככי כאב מקומיים, הידרציה."
@@ -922,10 +922,10 @@ const internalData = [
     {
         question: "מטופלת מקבלת כימותרפיה עם אנתרציקלינים (דוקסורוביצין). איזה סיבוך ייחודי יש לנטר?",
         options: [
-            { text: "רעילות לבבית (קרדיוטוקסיות) - יש לעקוב אחר תפקוד הלב", correct: true },
-            { text: "רעילות כלייתית בלבד", correct: false },
-            { text: "רעילות לעיניים", correct: false },
-            { text: "רעילות לעור בלבד", correct: false }
+            { text: "קרדיוטוקסיות - מעקב תפקוד לב", correct: true },
+            { text: "נפרוטוקסיות - מעקב קריאטינין ותפוקת שתן", correct: false },
+            { text: "אוטוטוקסיות - מעקב בדיקות שמיעה", correct: false },
+            { text: "פיברוזיס ריאתי - מעקב תפקודי ריאה", correct: false }
         ],
         category: "טיפולים אונקולוגיים",
         explanation: "אנתרציקלינים (דוקסורוביצין, דאונורוביצין) גורמים לרעילות לבבית מצטברת. יש לנטר תפקוד לב (אקו לב) ולהגביל מינון מצטבר."
@@ -933,10 +933,10 @@ const internalData = [
     {
         question: "מטופל מקבל סיספלטין (Cisplatin). איזה סיבוך חשוב לנטר?",
         options: [
-            { text: "רעילות כלייתית - יש להידרציה אגרסיבית לפני ואחרי הטיפול", correct: true },
-            { text: "רעילות לבבית", correct: false },
-            { text: "נויטרופניה בלבד", correct: false },
-            { text: "עלייה במשקל", correct: false }
+            { text: "נפרוטוקסיות - הידרציה IV אגרסיבית", correct: true },
+            { text: "קרדיוטוקסיות - מעקב אקו לב לפני כל מחזור", correct: false },
+            { text: "ציסטיטיס דימומית - מתן Mesna עם הטיפול", correct: false },
+            { text: "פיברוזיס ריאתי - מעקב תפקודי ריאה תקופתי", correct: false }
         ],
         category: "טיפולים אונקולוגיים",
         explanation: "סיספלטין גורם לרעילות כלייתית חמורה. יש לבצע הידרציה אגרסיבית (IV) לפני ואחרי הטיפול ולנטר תפקודי כליות. גם רעילות לשמיעה (אוטוטוקסיות)."
@@ -944,10 +944,10 @@ const internalData = [
     {
         question: "מה הפעולה הסיעודית בעת מתן כימותרפיה IV?",
         options: [
-            { text: "ציוד מגן (כפפות, חלוק), וידוא מיקום העירוי בוריד, מעקב אחר סימני אקסטרוזציה", correct: true },
-            { text: "אין צורך בציוד מגן", correct: false },
-            { text: "מתן בזריקה IM מהירה", correct: false },
-            { text: "מתן ללא ניטור", correct: false }
+            { text: "ציוד מגן, וידוא מיקום העירוי ומעקב אחר אקסטרוזציה", correct: true },
+            { text: "כפפות רגילות, דחיפה מהירה ומעקב לאחר סיום העירוי", correct: false },
+            { text: "ציוד מגן, וריד היקפי קטן והמשך העירוי גם בכאב מקומי", correct: false },
+            { text: "שטיפת הווריד במים מזוקקים ומתן תוך-שרירי מהיר", correct: false }
         ],
         category: "טיפולים אונקולוגיים",
         explanation: "כימותרפיה IV דורשת ציוד מגן (חומרים ציטוטוקסיים), וידוא מיקום נכון של העירוי, ומעקב אחר אקסטרוזציה (דליפה מחוץ לוריד) שגורמת לנזק רקמתי."
@@ -955,10 +955,10 @@ const internalData = [
     {
         question: "מטופל עם סרטן מפתח היפרקלצמיה. מהם הסימנים?",
         options: [
-            { text: "עצירות, בלבול, צמא מוגבר, חולשת שרירים, הפרעות קצב", correct: true },
-            { text: "שלשולים ועוויתות שרירים", correct: false },
-            { text: "לחץ דם נמוך בלבד", correct: false },
-            { text: "חום גבוה וצמרמורת", correct: false }
+            { text: "עצירות, בלבול, צמא מוגבר וחולשת שרירים", correct: true },
+            { text: "שלשולים, טטניה, עוויתות שרירים וסימן חבוסטק", correct: false },
+            { text: "פרסתזיות סביב הפה, טטניה וסימן טרוסו חיובי", correct: false },
+            { text: "ברדיקרדיה, היפותרמיה, עלייה במשקל ועייפות", correct: false }
         ],
         category: "טיפולים אונקולוגיים",
         explanation: "היפרקלצמיה שכיחה בסרטן (גרורות לעצמות, מיאלומה). סימנים: 'Stones, Bones, Groans, Moans' - אבני כליה, כאבי עצמות, עצירות, בלבול, הפרעות קצב."
@@ -966,10 +966,10 @@ const internalData = [
     {
         question: "מה ההנחיות הסיעודיות למטופל נויטרופני?",
         options: [
-            { text: "הגבלת מבקרים, הימנעות מפרחים חיים, היגיינת ידיים קפדנית, הימנעות ממזון חי", correct: true },
-            { text: "אין הגבלות מיוחדות", correct: false },
-            { text: "בידוד אווירי בלבד", correct: false },
-            { text: "הגבלת נוזלים בלבד", correct: false }
+            { text: "הגבלת מבקרים, היגיינת ידיים, ללא פרחים ומזון חי", correct: true },
+            { text: "הגבלת נוזלים, מנוחה מלאה במיטה והימנעות מרחצה יומית", correct: false },
+            { text: "תזונה עשירה בירקות טריים לא מבושלים וחיסונים חיים", correct: false },
+            { text: "בידוד בחדר לחץ שלילי ומסכת N95 לכל המבקרים", correct: false }
         ],
         category: "טיפולים אונקולוגיים",
         explanation: "במטופל נויטרופני: הגבלת מבקרים, הימנעות מפרחים (עובש/חיידקים), היגיינת ידיים, דיאטה נויטרופנית (הימנעות מפירות/ירקות חיים, מוצרי חלב לא מפוסטרים)."
@@ -977,10 +977,10 @@ const internalData = [
     {
         question: "מטופלת לאחר הקרנות באזור הראש והצוואר. מהם הסיבוכים השכיחים?",
         options: [
-            { text: "יובש בפה (Xerostomia), מוקוזיטיס, שינויים בטעם, קושי בבליעה", correct: true },
-            { text: "נשירת שיער ברגליים", correct: false },
-            { text: "כאבי בטן חמורים", correct: false },
-            { text: "בעיות ראייה בלבד", correct: false }
+            { text: "יובש בפה, מוקוזיטיס וקושי בבליעה", correct: true },
+            { text: "נשירת שיער מפושטת, שלשולים ודלקת שלפוחית", correct: false },
+            { text: "נוירופתיה היקפית ברגליים, עצירות ושלשולים", correct: false },
+            { text: "ציסטיטיס, פרוקטיטיס ופגיעה בתפקוד הפוריות", correct: false }
         ],
         category: "טיפולים אונקולוגיים",
         explanation: "הקרנות באזור ראש וצוואר גורמות לנזק לבלוטות רוק (יובש בפה), מוקוזיטיס, שינויים בטעם, קושי בבליעה ופגיעה בשיניים."
@@ -988,10 +988,10 @@ const internalData = [
     {
         question: "מטופל סרטן שואל על נשירת שיער מכימותרפיה. מה חשוב לומר לו?",
         options: [
-            { text: "נשירת השיער זמנית והשיער צפוי לצמוח מחדש לאחר סיום הטיפולים", correct: true },
-            { text: "השיער לא יצמח מחדש לעולם", correct: false },
-            { text: "נשירת שיער קורה רק בהקרנות", correct: false },
-            { text: "אין קשר בין כימותרפיה לנשירת שיער", correct: false }
+            { text: "הנשירה זמנית והשיער צפוי לצמוח מחדש", correct: true },
+            { text: "הנשירה קבועה ברוב המטופלים ואינה הפיכה", correct: false },
+            { text: "הנשירה מופיעה רק בהקרנות לראש ולא בכימותרפיה", correct: false },
+            { text: "השיער יצמח מחדש רק אם יגולח לפני תחילת הטיפול", correct: false }
         ],
         category: "טיפולים אונקולוגיים",
         explanation: "אלופציה (נשירת שיער) היא תופעת לוואי שכיחה של כימותרפיה. השיער צומח מחדש לאחר סיום הטיפולים, לעיתים בצבע או מרקם שונה."
@@ -1002,10 +1002,10 @@ const internalData = [
     {
         question: "מהו ההבדל בין מערכת חיסון מולדת (Innate) לנרכשת (Acquired)?",
         options: [
-            { text: "מולדת - תגובה מיידית לא ספציפית; נרכשת - תגובה ספציפית עם זיכרון חיסוני", correct: true },
-            { text: "מולדת - ספציפית; נרכשת - לא ספציפית", correct: false },
-            { text: "מולדת - רק נוגדנים; נרכשת - רק תאים", correct: false },
-            { text: "אין הבדל ביניהן", correct: false }
+            { text: "מולדת - מיידית, לא ספציפית; נרכשת - ספציפית עם זיכרון", correct: true },
+            { text: "מולדת - ספציפית עם זיכרון; נרכשת - מיידית ולא ספציפית", correct: false },
+            { text: "מולדת - נוגדנים ותאי B; נרכשת - פגוציטים, עור וריריות", correct: false },
+            { text: "מולדת - מתפתחת לאחר חיסון; נרכשת - קיימת מהלידה", correct: false }
         ],
         category: "מערכת החיסון ו-HIV",
         explanation: "חיסון מולד: תגובה מיידית, לא ספציפית (עור, ריריות, פגוציטים, NK). חיסון נרכש: ספציפי, זיכרון חיסוני (תאי T, תאי B, נוגדנים)."
@@ -1059,7 +1059,7 @@ const internalData = [
         options: [
             { text: "תאי CD4 (T-helper)", correct: true },
             { text: "תאי CD8 (T-cytotoxic)", correct: false },
-            { text: "תאי B בלבד", correct: false },
+            { text: "לימפוציטים מסוג B", correct: false },
             { text: "נויטרופילים", correct: false }
         ],
         category: "מערכת החיסון ו-HIV",
@@ -1080,9 +1080,9 @@ const internalData = [
         question: "מהי הבדיקה הראשונה לאבחון HIV?",
         options: [
             { text: "ELISA (בדיקת סינון)", correct: true },
-            { text: "Western Blot", correct: false },
+            { text: "Western Blot (בדיקת אישור)", correct: false },
             { text: "תרבית ויראלית", correct: false },
-            { text: "ספירת CD4 בלבד", correct: false }
+            { text: "ספירת CD4", correct: false }
         ],
         category: "מערכת החיסון ו-HIV",
         explanation: "ELISA היא בדיקת סינון ראשונה. אם חיובית - מאשרים ב-Western Blot. NAT (בדיקת חומצת גרעין) מזהה את הנגיף עצמו ומשמשת בחלון הסרולוגי."
@@ -1090,10 +1090,10 @@ const internalData = [
     {
         question: "מהו העיקרון U=U?",
         options: [
-            { text: "Undetectable = Untransmittable - עומס ויראלי בלתי ניתן לגילוי = לא מדביק", correct: true },
-            { text: "Universal = Urgent - כולם צריכים בדיקה דחופה", correct: false },
-            { text: "Unique = Uncurable - כל מקרה שונה ואין ריפוי", correct: false },
-            { text: "Unknown = Unsafe - לא ידוע = לא בטוח", correct: false }
+            { text: "Undetectable = Untransmittable - עומס ויראלי לא מדיד אינו מדביק", correct: true },
+            { text: "Undetectable = Uncured - עומס לא מדיד עדיין מדביק במגע מיני", correct: false },
+            { text: "Undiagnosed = Untreated - יש לבדוק ולטפל בכל מי שאינו מאובחן", correct: false },
+            { text: "Universal = Unprotected - נקיטת אמצעי הגנה אוניברסליים בכל מגע", correct: false }
         ],
         category: "מערכת החיסון ו-HIV",
         explanation: "U=U: מטופל HIV עם עומס ויראלי בלתי ניתן לגילוי בדם לא יכול להעביר את הנגיף בקשר מיני. זהו הישג מרכזי של טיפול ART."
@@ -1101,10 +1101,10 @@ const internalData = [
     {
         question: "מהו PrEP ומתי ניתן?",
         options: [
-            { text: "טיפול מניעתי לפני חשיפה ל-HIV (Truvada) - יעיל לאחר 7 ימים של נטילה", correct: true },
-            { text: "טיפול לאחר חשיפה לנגיף", correct: false },
-            { text: "חיסון נגד HIV", correct: false },
-            { text: "בדיקת סינון ל-HIV", correct: false }
+            { text: "טיפול מניעתי לפני חשיפה ל-HIV (Truvada)", correct: true },
+            { text: "טיפול מניעתי לאחר חשיפה ל-HIV, תוך 72 שעות", correct: false },
+            { text: "חיסון נגד HIV הניתן בשלוש מנות", correct: false },
+            { text: "טיפול אנטי-רטרוויראלי למטופל עם CD4 נמוך", correct: false }
         ],
         category: "מערכת החיסון ו-HIV",
         explanation: "PrEP (Pre-Exposure Prophylaxis): Truvada ניתן לאנשים בסיכון גבוה ל-HIV. דורש 7 ימים ליעילות. שונה מ-PEP שניתן אחרי חשיפה."
@@ -1112,10 +1112,10 @@ const internalData = [
     {
         question: "אחות נדקרה ממחט של מטופל HIV חיובי. מהו הפרוטוקול?",
         options: [
-            { text: "להתחיל PEP תוך שעתיים, למשך 28 יום. הסיכון בדקירת מחט: 0.3%", correct: true },
-            { text: "אין צורך בטיפול, הסיכון אפסי", correct: false },
-            { text: "להתחיל PEP תוך שבוע", correct: false },
-            { text: "לקחת אנטיביוטיקה בלבד", correct: false }
+            { text: "להתחיל PEP תוך שעתיים, למשך 28 יום", correct: true },
+            { text: "להתחיל PEP תוך שבוע, למשך 7 ימים", correct: false },
+            { text: "לבדוק נוגדנים ולהתחיל PEP רק אם יצאו חיוביים", correct: false },
+            { text: "להתחיל PrEP תוך 24 שעות, למשך 3 חודשים", correct: false }
         ],
         category: "מערכת החיסון ו-HIV",
         explanation: "PEP (Post-Exposure Prophylaxis): יש להתחיל אידיאלית תוך 2 שעות (עד 72 שעות), למשך 28 יום. סיכון בדקירת מחט: 0.3%."
@@ -1123,10 +1123,10 @@ const internalData = [
     {
         question: "מטופל HIV עם CD4 של 150 מפתח שיעול יבש וקוצר נשימה. מהו הזיהום האופורטוניסטי החשוד?",
         options: [
-            { text: "PCP (Pneumocystis Pneumonia)", correct: true },
-            { text: "שפעת רגילה", correct: false },
+            { text: "דלקת ריאות PCP", correct: true },
+            { text: "שפעת עונתית חריפה", correct: false },
             { text: "ברונכיטיס חריפה", correct: false },
-            { text: "אסתמה", correct: false }
+            { text: "התלקחות של אסתמה", correct: false }
         ],
         category: "מערכת החיסון ו-HIV",
         explanation: "PCP (Pneumocystis jirovecii) הוא זיהום אופורטוניסטי שכיח ב-AIDS. מופיע ב-CD4 מתחת ל-200. סימנים: שיעול יבש, קוצר נשימה, חום. טיפול: TMP-SMX."
@@ -1134,10 +1134,10 @@ const internalData = [
     {
         question: "מטופל HIV עם CD4 נמוך מאוד מפתח כתמים סגולים על העור. מהו האבחון?",
         options: [
-            { text: "סרקומת קפוסי (Kaposi Sarcoma)", correct: true },
-            { text: "פסוריאזיס", correct: false },
+            { text: "סרקומת קפוסי", correct: true },
             { text: "חבורות מטרומבוציטופניה", correct: false },
-            { text: "אלרגיה לתרופות", correct: false }
+            { text: "פסוריאזיס פלאקית", correct: false },
+            { text: "תגובה אלרגית לתרופות", correct: false }
         ],
         category: "מערכת החיסון ו-HIV",
         explanation: "סרקומת קפוסי היא גידול ממאיר הקשור ל-HHV-8, שכיח ב-AIDS. מתבטא בנגעים סגולים/חומים על העור, ריריות ואיברים פנימיים."
@@ -1145,10 +1145,10 @@ const internalData = [
     {
         question: "מטופלת HIV חיובית מעוניינת להיכנס להריון. מה חשוב להדגיש?",
         options: [
-            { text: "עם טיפול ART נכון, הסיכון להעברה לעובר יורד מתחת ל-1%", correct: true },
-            { text: "אסור לה להרות בשום מצב", correct: false },
-            { text: "הסיכון להעברה לעובר הוא 100%", correct: false },
-            { text: "אין צורך בטיפול במהלך ההריון", correct: false }
+            { text: "עם ART נכון הסיכון להעברה לעובר יורד מתחת ל-1%", correct: true },
+            { text: "עם ART נכון הסיכון להעברה לעובר עדיין נשאר כ-25%", correct: false },
+            { text: "ההריון מותר, אך יש להפסיק ART כדי להגן על העובר", correct: false },
+            { text: "עם ART נכון ההנקה מומלצת ובטוחה לחלוטין", correct: false }
         ],
         category: "מערכת החיסון ו-HIV",
         explanation: "עם טיפול ART, הסיכון להעברה מאם לעובר יורד מ-25% למתחת ל-1%. יש לשמור על עומס ויראלי בלתי ניתן לגילוי, לשקול ניתוח קיסרי, ולהימנע מהנקה."
@@ -1159,10 +1159,10 @@ const internalData = [
     {
         question: "מטופל מפתח אנפילקסיס לאחר מתן פניצילין. מהי התרופה הראשונה שיש לתת?",
         options: [
-            { text: "אפינפרין (אדרנלין) IM לירך", correct: true },
-            { text: "בנדריל (דיפנהידרמין)", correct: false },
-            { text: "סטרואידים IV", correct: false },
-            { text: "אנטיביוטיקה חלופית", correct: false }
+            { text: "אפינפרין IM לירך", correct: true },
+            { text: "דיפנהידרמין IV", correct: false },
+            { text: "הידרוקורטיזון IV", correct: false },
+            { text: "סלבוטמול באינהלציה", correct: false }
         ],
         category: "תגובות אלרגיות ואנפילקסיס",
         explanation: "אנפילקסיס הוא מצב חירום! אפינפרין IM לירך הוא הטיפול הראשון והחשוב ביותר. אנטיהיסטמינים וסטרואידים הם טיפול משלים בלבד."
@@ -1170,10 +1170,10 @@ const internalData = [
     {
         question: "מהם הסימנים המוקדמים של אנפילקסיס?",
         options: [
-            { text: "גירוד, אורטיקריה, בצקת שפתיים/לשון, קוצר נשימה, ירידה בלחץ דם", correct: true },
-            { text: "חום גבוה בלבד", correct: false },
-            { text: "כאבי בטן קלים בלבד", correct: false },
-            { text: "עייפות ממושכת", correct: false }
+            { text: "גירוד, אורטיקריה, בצקת וקוצר נשימה", correct: true },
+            { text: "חום, צמרמורת וכאבי מפרקים לאחר מספר ימים", correct: false },
+            { text: "ברדיקרדיה, יתר לחץ דם ועור יבש וחם למגע", correct: false },
+            { text: "פריחה מתפשטת עם שלפוחיות וקילוף עור", correct: false }
         ],
         category: "תגובות אלרגיות ואנפילקסיס",
         explanation: "סימני אנפילקסיס: גירוד ואורטיקריה, בצקת אנגיואדמה (שפתיים, לשון, גרון), ברונכוספזם, טכיקרדיה, ירידה בלחץ דם, עד הלם והפסקת נשימה."
@@ -1182,9 +1182,9 @@ const internalData = [
         question: "מהו המנגנון של תגובה אלרגית מסוג I (מיידית)?",
         options: [
             { text: "IgE נקשר לאלרגן ומפעיל תאי פיטום לשחרור היסטמין", correct: true },
-            { text: "תאי T תוקפים ישירות את הרקמה", correct: false },
-            { text: "קומפלקסים חיסוניים שוקעים ברקמות", correct: false },
-            { text: "נוגדנים IgG הורסים תאים", correct: false }
+            { text: "תאי T מופעלים ותוקפים את הרקמה לאחר 48-72 שעות", correct: false },
+            { text: "קומפלקסים של אנטיגן-נוגדן שוקעים בכלי הדם וברקמות", correct: false },
+            { text: "נוגדני IgG/IgM נקשרים לתאים וגורמים להרס שלהם", correct: false }
         ],
         category: "תגובות אלרגיות ואנפילקסיס",
         explanation: "תגובה אלרגית מסוג I: אלרגן נקשר ל-IgE על תאי פיטום → שחרור היסטמין → הרחבת כלי דם, בצקת, ברונכוספזם, גירוד."
@@ -1192,10 +1192,10 @@ const internalData = [
     {
         question: "מטופל עם אלרגיה חמורה לדבורים מקבל EpiPen. מה חשוב להדריך?",
         options: [
-            { text: "להזריק לירך החיצונית, לפנות מיד למיון גם לאחר ההזרקה", correct: true },
-            { text: "להזריק לזרוע ולחזור הביתה", correct: false },
-            { text: "לקחת כדור אנטיהיסטמין במקום", correct: false },
-            { text: "להזריק רק אם מאבד הכרה", correct: false }
+            { text: "להזריק לירך החיצונית ולפנות למיון גם לאחר ההזרקה", correct: true },
+            { text: "להזריק לשריר הדלטואיד ולפנות למיון רק אם אין שיפור", correct: false },
+            { text: "להזריק לירך ולהישאר בבית אם הסימנים חלפו", correct: false },
+            { text: "ליטול אנטיהיסטמין תחילה ולהזריק רק אם יש איבוד הכרה", correct: false }
         ],
         category: "תגובות אלרגיות ואנפילקסיס",
         explanation: "EpiPen: הזרקה IM לירך החיצונית (ניתן דרך הבגדים). לאחר ההזרקה חובה לפנות למיון - ייתכן ביפאזיות (חזרת תגובה). לשאת תמיד 2 מנות."
@@ -1203,10 +1203,10 @@ const internalData = [
     {
         question: "מטופלת מפתחת אורטיקריה (סרפדת) חריפה. מהו הטיפול התרופתי?",
         options: [
-            { text: "אנטיהיסטמינים (לוראטדין, צטיריזין)", correct: true },
-            { text: "אנטיביוטיקה", correct: false },
-            { text: "כימותרפיה", correct: false },
-            { text: "אנטי-ויראליים", correct: false }
+            { text: "אנטיהיסטמינים כגון צטיריזין", correct: true },
+            { text: "אנטיביוטיקה כגון אמוקסיצילין", correct: false },
+            { text: "חוסמי משאבת פרוטון כגון אומפרזול", correct: false },
+            { text: "אנטי-ויראליים כגון אציקלוביר", correct: false }
         ],
         category: "תגובות אלרגיות ואנפילקסיס",
         explanation: "אורטיקריה מטופלת באנטיהיסטמינים (חוסמי H1): לוראטדין, צטיריזין (דור 2 - פחות ישנוניות), דיפנהידרמין (דור 1 - גורם ישנוניות)."
@@ -1214,10 +1214,10 @@ const internalData = [
     {
         question: "מטופל מקבל עירוי דם ומפתח חום, צמרמורת ודפיקות לב. מה הפעולה הסיעודית הראשונה?",
         options: [
-            { text: "לעצור מיד את עירוי הדם ולהודיע לרופא", correct: true },
-            { text: "להאט את קצב העירוי", correct: false },
-            { text: "לתת פרצטמול ולהמשיך", correct: false },
-            { text: "להחליף לשקית דם אחרת", correct: false }
+            { text: "לעצור מיד את העירוי ולהודיע לרופא", correct: true },
+            { text: "להאט את קצב העירוי ולהמשיך במעקב", correct: false },
+            { text: "לתת פרצטמול ולהמשיך את העירוי", correct: false },
+            { text: "לעצור את העירוי ולחבר שקית דם חדשה", correct: false }
         ],
         category: "תגובות אלרגיות ואנפילקסיס",
         explanation: "בכל תגובה לעירוי דם: עצור מיד את העירוי, שמור על קו ורידי פתוח (NaCl 0.9%), הודע לרופא, שלח דגימות דם ושארית שקית לבדיקה."
@@ -1225,10 +1225,10 @@ const internalData = [
     {
         question: "מהם ארבעת סוגי התגובות החיסוניות (Type I-IV)?",
         options: [
-            { text: "I-מיידית(IgE), II-ציטוטוקסית(IgG/IgM), III-קומפלקסים, IV-מושהית(תאי T)", correct: true },
-            { text: "I-איטית, II-מהירה, III-בינונית, IV-מיידית", correct: false },
-            { text: "I-חיידקית, II-ויראלית, III-טפילית, IV-פטרייתית", correct: false },
-            { text: "כולן מתווכות על ידי IgE בלבד", correct: false }
+            { text: "I-מיידית(IgE), II-ציטוטוקסית, III-קומפלקסים, IV-מושהית(תאי T)", correct: true },
+            { text: "I-מושהית(תאי T), II-קומפלקסים, III-ציטוטוקסית, IV-מיידית(IgE)", correct: false },
+            { text: "I-ציטוטוקסית(IgG), II-מיידית(IgE), III-מושהית, IV-קומפלקסים", correct: false },
+            { text: "I-מיידית(IgE), II-קומפלקסים, III-ציטוטוקסית, IV-מושהית(תאי B)", correct: false }
         ],
         category: "תגובות אלרגיות ואנפילקסיס",
         explanation: "סוגי תגובות: Type I - מיידית (IgE, אנפילקסיס), Type II - ציטוטוקסית (IgG/IgM, תגובת עירוי), Type III - קומפלקסים חיסוניים, Type IV - מושהית (תאי T, דרמטיטיס מגע)."
@@ -1236,10 +1236,10 @@ const internalData = [
     {
         question: "מטופלת עם אלרגיה לאספירין. מאיזה קבוצת תרופות עליה להיזהר?",
         options: [
-            { text: "NSAIDs (תרופות נוגדות דלקת לא-סטרואידליות) - איבופרופן, נפרוקסן", correct: true },
-            { text: "אנטיביוטיקה בלבד", correct: false },
-            { text: "סטרואידים בלבד", correct: false },
-            { text: "משככי כאב אופיואידים", correct: false }
+            { text: "NSAIDs, כגון איבופרופן", correct: true },
+            { text: "אופיואידים, כגון קודאין", correct: false },
+            { text: "פניצילינים, כגון אמוקסיצילין", correct: false },
+            { text: "סטרואידים, כגון פרדניזון", correct: false }
         ],
         category: "תגובות אלרגיות ואנפילקסיס",
         explanation: "אספירין ו-NSAIDs חולקים מנגנון פעולה דומה (עיכוב COX). אלרגיה לאספירין עלולה לגרום לרגישות צולבת ל-NSAIDs אחרים כמו איבופרופן ונפרוקסן."
@@ -1247,10 +1247,10 @@ const internalData = [
     {
         question: "מהו אנגיואדמה ומדוע הוא מסוכן?",
         options: [
-            { text: "בצקת עמוקה בשפתיים/לשון/גרון שעלולה לחסום את דרכי האוויר", correct: true },
-            { text: "גירוד עורי שטחי בלבד", correct: false },
-            { text: "דלקת בעיניים", correct: false },
-            { text: "פריחה אדומה ללא סכנה", correct: false }
+            { text: "בצקת עמוקה בלשון ובגרון העלולה לחסום דרכי אוויר", correct: true },
+            { text: "פריחה שטחית מגרדת העלולה להתפשט במהירות לכל הגוף", correct: false },
+            { text: "בצקת בגפיים התחתונות העלולה לגרום לפקקת ורידים עמוקה", correct: false },
+            { text: "דלקת בלחמית העין העלולה לפגוע בראייה", correct: false }
         ],
         category: "תגובות אלרגיות ואנפילקסיס",
         explanation: "אנגיואדמה היא בצקת עמוקה של השכבות התת-עוריות. כשמערבת את הגרון או הלשון - מסכנת חיים בגלל חסימת דרכי אוויר. דורשת אפינפרין מיידי."
@@ -1258,10 +1258,10 @@ const internalData = [
     {
         question: "מהן הפעולות הסיעודיות באנפילקסיס לאחר מתן אפינפרין?",
         options: [
-            { text: "להשכיב עם רגליים מורמות, חמצן, ניטור סימנים חיוניים, קו ורידי", correct: true },
-            { text: "להושיב את המטופל ולחכות", correct: false },
-            { text: "לתת שתייה חמה ולשחרר הביתה", correct: false },
-            { text: "לתת אנטיביוטיקה IV", correct: false }
+            { text: "רגליים מורמות, חמצן, ניטור וקו ורידי", correct: true },
+            { text: "הושבה זקופה, שתייה מרובה ושחרור לאחר שעה", correct: false },
+            { text: "השכבה על הבטן, חמצן ומתן אנטיביוטיקה IV", correct: false },
+            { text: "השכבה שטוחה, צום ושחרור מיד עם התייצבות", correct: false }
         ],
         category: "תגובות אלרגיות ואנפילקסיס",
         explanation: "לאחר אפינפרין: מצב Trendelenburg (רגליים מורמות) אם אין קוצר נשימה, חמצן בזרימה גבוהה, ניטור BP/HR/O2, קו ורידי ומעקב 4-6 שעות (ביפאזיות)."
@@ -1272,10 +1272,10 @@ const internalData = [
     {
         question: "מטופלת עם זאבת (SLE). מהו הסימן האופייני ביותר על הפנים?",
         options: [
-            { text: "פריחת פרפר (Butterfly Rash) על הלחיים וגשר האף", correct: true },
-            { text: "שלפוחיות על המצח", correct: false },
-            { text: "גירוד באוזניים", correct: false },
-            { text: "הלבנה סביב השפתיים", correct: false }
+            { text: "פריחת פרפר על הלחיים וגשר האף", correct: true },
+            { text: "פלאקים קשקשיים על המצח והקרקפת", correct: false },
+            { text: "שלפוחיות מקובצות לאורך דרמטום", correct: false },
+            { text: "הלבנת עור סביב הפה והעיניים", correct: false }
         ],
         category: "מחלות ראומטיות ואוטואימוניות",
         explanation: "SLE (Systemic Lupus Erythematosus) מתאפיינת בפריחת פרפר על הפנים, כאבי מפרקים, רגישות לשמש, ופגיעה רב-מערכתית (כליות, לב, מוח)."
@@ -1283,10 +1283,10 @@ const internalData = [
     {
         question: "מטופלת עם SLE. מה ההנחיה הסיעודית החשובה ביותר?",
         options: [
-            { text: "הימנעות מחשיפה לשמש והגנה בקרם SPF גבוה", correct: true },
-            { text: "פעילות גופנית אינטנסיבית יומית", correct: false },
-            { text: "הימנעות מכל נוזלים", correct: false },
-            { text: "חשיפה מרובה לשמש", correct: false }
+            { text: "הימנעות מחשיפה לשמש וקרם הגנה SPF גבוה", correct: true },
+            { text: "חשיפה יומית לשמש להעלאת ויטמין D", correct: false },
+            { text: "הגבלת נוזלים ודיאטה דלת חלבון קבועה", correct: false },
+            { text: "פעילות גופנית אינטנסיבית גם בזמן התלקחות", correct: false }
         ],
         category: "מחלות ראומטיות ואוטואימוניות",
         explanation: "מטופלי SLE רגישים מאוד לשמש (פוטוסנסיטיביות) שמחמירה את המחלה. יש להשתמש בקרם הגנה SPF 50+, ביגוד מגן, ולהימנע מחשיפת שמש ישירה."
@@ -1294,10 +1294,10 @@ const internalData = [
     {
         question: "מטופל עם דלקת מפרקים שגרונית (RA). מה מאפיין את המחלה?",
         options: [
-            { text: "דלקת סימטרית של מפרקים קטנים עם נוקשות בוקר מעל 30 דקות", correct: true },
-            { text: "פגיעה במפרק אחד גדול בלבד", correct: false },
-            { text: "כאבי גב בלבד", correct: false },
-            { text: "כאבים רק בלילה", correct: false }
+            { text: "דלקת סימטרית במפרקים קטנים עם נוקשות בוקר מעל 30 דקות", correct: true },
+            { text: "פגיעה א-סימטרית במפרקים גדולים עם נוקשות פחות מ-30 דקות", correct: false },
+            { text: "דלקת חריפה בבוהן הגדולה עם כאב לילי פתאומי", correct: false },
+            { text: "כאב גב תחתון דלקתי המשתפר בתנועה", correct: false }
         ],
         category: "מחלות ראומטיות ואוטואימוניות",
         explanation: "RA היא מחלה אוטואימונית סימטרית של מפרקים קטנים (ידיים, כפות רגליים). נוקשות בוקר מעל 30 דקות (לעומת OA - עד 30 דקות). RF חיובי."
@@ -1305,10 +1305,10 @@ const internalData = [
     {
         question: "מטופל עם RA מטופל במתוטרקסט. מה חשוב לנטר?",
         options: [
-            { text: "ספירת דם ותפקודי כבד באופן סדיר, ומתן חומצה פולית", correct: true },
-            { text: "רמת סוכר בדם בלבד", correct: false },
-            { text: "תפקודי ריאות בלבד", correct: false },
-            { text: "אין צורך בניטור", correct: false }
+            { text: "ספירת דם ותפקודי כבד, ומתן חומצה פולית", correct: true },
+            { text: "רמת סוכר בדם ומתן ויטמין K", correct: false },
+            { text: "תפקודי בלוטת התריס ומתן ברזל", correct: false },
+            { text: "רמת אשלגן ומתן ויטמין B12 במקום חומצה פולית", correct: false }
         ],
         category: "מחלות ראומטיות ואוטואימוניות",
         explanation: "מתוטרקסט מדכא מח עצם (ספירת דם!) ורעיל לכבד (תפקודי כבד!). חובה לתת חומצה פולית למניעת תופעות לוואי. אסור בהריון."
@@ -1316,10 +1316,10 @@ const internalData = [
     {
         question: "מהו ההבדל בין דלקת מפרקים שגרונית (RA) לאוסטיאוארתריטיס (OA)?",
         options: [
-            { text: "RA - אוטואימונית, דלקתית, סימטרית; OA - ניוונית, מכנית, לא סימטרית", correct: true },
-            { text: "RA - ניוונית; OA - אוטואימונית", correct: false },
-            { text: "RA - רק בקשישים; OA - רק בצעירים", correct: false },
-            { text: "אין הבדל ביניהן", correct: false }
+            { text: "RA - אוטואימונית וסימטרית; OA - ניוונית ולא סימטרית", correct: true },
+            { text: "RA - ניוונית ומכנית; OA - אוטואימונית, דלקתית וסימטרית", correct: false },
+            { text: "RA - בעיקר במפרקים גדולים; OA - בעיקר במפרקים קטנים", correct: false },
+            { text: "RA - נוקשות בוקר קצרה; OA - נוקשות בוקר ממושכת", correct: false }
         ],
         category: "מחלות ראומטיות ואוטואימוניות",
         explanation: "RA: דלקתית-אוטואימונית, סימטרית, נוקשות בוקר ממושכת. OA: ניוונית, מכנית, לא סימטרית, נוקשות עד 30 דקות, מחמירה בפעילות."
@@ -1327,10 +1327,10 @@ const internalData = [
     {
         question: "מטופלת עם תסמונת שוגרן (Sjögren's). מהם הסימנים האופייניים?",
         options: [
-            { text: "יובש בעיניים (Dry Eyes) ויובש בפה (Dry Mouth)", correct: true },
-            { text: "כאבי גב חמורים", correct: false },
-            { text: "פריחת פרפר בפנים", correct: false },
-            { text: "נפיחות במפרקים גדולים בלבד", correct: false }
+            { text: "יובש בעיניים ויובש בפה", correct: true },
+            { text: "פריחת פרפר ורגישות לשמש", correct: false },
+            { text: "עיבוי עור ותופעת ריינו", correct: false },
+            { text: "כאב גב ונוקשות בוקר", correct: false }
         ],
         category: "מחלות ראומטיות ואוטואימוניות",
         explanation: "תסמונת שוגרן היא מחלה אוטואימונית הפוגעת בבלוטות רוק ודמעות. סימנים: יובש בעיניים (Keratoconjunctivitis sicca) ויובש בפה (Xerostomia)."
@@ -1338,10 +1338,10 @@ const internalData = [
     {
         question: "מטופל עם גאוט (שיגדון). מה גורם למחלה?",
         options: [
-            { text: "הצטברות גבישי חומצת שתן (אוראט) במפרקים", correct: true },
-            { text: "הצטברות סידן במפרקים", correct: false },
-            { text: "זיהום חיידקי במפרק", correct: false },
-            { text: "שחיקת סחוס בלבד", correct: false }
+            { text: "הצטברות גבישי חומצת שתן במפרקים", correct: true },
+            { text: "הצטברות גבישי סידן פירופוספט במפרקים", correct: false },
+            { text: "זיהום חיידקי במפרק בעקבות פציעה", correct: false },
+            { text: "שחיקת סחוס מפרקי עם הגיל", correct: false }
         ],
         category: "מחלות ראומטיות ואוטואימוניות",
         explanation: "גאוט נגרם מהצטברות גבישי חומצת שתן במפרקים (בעיקר בוהן כף הרגל). גורמים: היפראוריצמיה, תזונה עשירת פורינים, אלכוהול, אי ספיקת כליות."
@@ -1349,10 +1349,10 @@ const internalData = [
     {
         question: "מטופל עם גאוט חריף. מהו הטיפול בהתקף?",
         options: [
-            { text: "קולכיצין או NSAIDs - אלופורינול לא ניתן בהתקף חריף!", correct: true },
-            { text: "אלופורינול מיד", correct: false },
-            { text: "אנטיביוטיקה IV", correct: false },
-            { text: "פיזיותרפיה אינטנסיבית", correct: false }
+            { text: "קולכיצין או NSAIDs, לא אלופורינול", correct: true },
+            { text: "התחלת אלופורינול מיד להורדת חומצת שתן", correct: false },
+            { text: "אנטיביוטיקה IV וניקוז דחוף של המפרק", correct: false },
+            { text: "אספירין במינון נמוך וחימום מקומי של המפרק", correct: false }
         ],
         category: "מחלות ראומטיות ואוטואימוניות",
         explanation: "בהתקף גאוט חריף: קולכיצין, NSAIDs, או סטרואידים. אלופורינול ניתן למניעה בלבד ואסור להתחיל בזמן התקף חריף כי עלול להחמיר."
@@ -1360,10 +1360,10 @@ const internalData = [
     {
         question: "מטופלת עם סקלרודרמה. מהו הסימן האופייני?",
         options: [
-            { text: "עיבוי והקשחת העור, תופעת ריינו (הלבנת אצבעות בקור)", correct: true },
-            { text: "פריחת פרפר בפנים", correct: false },
-            { text: "יובש בעיניים בלבד", correct: false },
-            { text: "כאבי מפרקים ללא שינויי עור", correct: false }
+            { text: "עיבוי והקשחת העור ותופעת ריינו", correct: true },
+            { text: "פריחת פרפר על הפנים ורגישות לשמש", correct: false },
+            { text: "יובש בעיניים ובפה עם הגדלת בלוטות", correct: false },
+            { text: "פלאקים כסופים על המרפקים והברכיים", correct: false }
         ],
         category: "מחלות ראומטיות ואוטואימוניות",
         explanation: "סקלרודרמה גורמת לפיברוזיס של העור ואיברים פנימיים. סימנים: עיבוי עור, תופעת ריינו (הלבנה→כחלון→אדמומיות באצבעות בקור), קושי בבליעה."
@@ -1371,10 +1371,10 @@ const internalData = [
     {
         question: "מטופלת עם SLE. אילו בדיקות דם אופייניות?",
         options: [
-            { text: "ANA חיובי, Anti-dsDNA חיובי, משלים (C3, C4) נמוך", correct: true },
-            { text: "RF חיובי בלבד", correct: false },
-            { text: "Anti-CCP חיובי", correct: false },
-            { text: "חומצת שתן גבוהה", correct: false }
+            { text: "ANA ו-Anti-dsDNA חיוביים, משלים נמוך", correct: true },
+            { text: "RF ו-Anti-CCP חיוביים, משלים תקין או גבוה", correct: false },
+            { text: "HLA-B27 חיובי, ANA שלילי", correct: false },
+            { text: "ANA שלילי, משלים (C3, C4) גבוה מהתקין", correct: false }
         ],
         category: "מחלות ראומטיות ואוטואימוניות",
         explanation: "SLE: ANA חיובי (רגיש אך לא ספציפי), Anti-dsDNA (ספציפי ל-SLE ומנבא פגיעה כלייתית), משלים נמוך (C3, C4 נצרכים). RF אופייני ל-RA."
@@ -1382,10 +1382,10 @@ const internalData = [
     {
         question: "מטופל עם דלקת מפרקים ספונדילית (Ankylosing Spondylitis). מהו המאפיין?",
         options: [
-            { text: "כאב גב תחתון דלקתי שמשתפר עם תנועה ומחמיר במנוחה", correct: true },
-            { text: "כאב גב שמחמיר עם תנועה ומשתפר במנוחה", correct: false },
-            { text: "כאב בידיים בלבד", correct: false },
-            { text: "נפיחות בברכיים בלבד", correct: false }
+            { text: "כאב גב תחתון דלקתי המשתפר בתנועה ומחמיר במנוחה", correct: true },
+            { text: "כאב גב מכני המחמיר בתנועה ומשתפר במנוחה ובשינה", correct: false },
+            { text: "דלקת סימטרית במפרקי כפות הידיים הקטנים ובפרקי כף היד", correct: false },
+            { text: "נפיחות בברכיים עם נוקשות בוקר קצרה", correct: false }
         ],
         category: "מחלות ראומטיות ואוטואימוניות",
         explanation: "Ankylosing Spondylitis: דלקת כרונית במפרקי עמוד השדרה. כאב דלקתי: מחמיר במנוחה ובלילה, משתפר עם תנועה. קשור ל-HLA-B27."
@@ -1393,10 +1393,10 @@ const internalData = [
     {
         question: "מטופלת עם פיברומיאלגיה. מהם המאפיינים?",
         options: [
-            { text: "כאב כרוני מפושט בשרירים, עייפות, הפרעות שינה, נקודות רגישות", correct: true },
-            { text: "דלקת במפרק אחד בלבד", correct: false },
-            { text: "שברים חוזרים בעצמות", correct: false },
-            { text: "פריחת עור חמורה", correct: false }
+            { text: "כאב שרירים כרוני מפושט, עייפות והפרעות שינה", correct: true },
+            { text: "דלקת מפרקים עם מדדי דלקת מוגברים בדם", correct: false },
+            { text: "חולשת שרירים מתקדמת עם CPK גבוה מאוד", correct: false },
+            { text: "שברים חוזרים עקב ירידה בצפיפות העצם", correct: false }
         ],
         category: "מחלות ראומטיות ואוטואימוניות",
         explanation: "פיברומיאלגיה: כאב כרוני מפושט, עייפות, הפרעות שינה, ערפל מוחי. אין ממצאים דלקתיים בבדיקות דם. טיפול: פעילות גופנית, שינה, תרופות (פרגבלין, דולוקסטין)."
@@ -1404,10 +1404,10 @@ const internalData = [
     {
         question: "מטופל עם תסמונת ריינו. מה ההנחיה הסיעודית?",
         options: [
-            { text: "הימנעות מחשיפה לקור, לבישת כפפות, הפסקת עישון, הימנעות מסטרס", correct: true },
-            { text: "חשיפה מכוונת לקור להרגלה", correct: false },
-            { text: "שימוש בחוסמי ביתא", correct: false },
-            { text: "הימנעות מפעילות גופנית", correct: false }
+            { text: "הימנעות מקור, כפפות והפסקת עישון", correct: true },
+            { text: "חשיפה הדרגתית לקור להרגלת כלי הדם", correct: false },
+            { text: "שימוש בחוסמי ביתא ובתכשירי דקונגסטנט", correct: false },
+            { text: "קומפרסים קרים על האצבעות בזמן התקף", correct: false }
         ],
         category: "מחלות ראומטיות ואוטואימוניות",
         explanation: "ריינו: וזוספזם באצבעות בתגובה לקור/סטרס. הנחיות: הימנעות מקור, כפפות, הפסקת עישון (מכווץ כלי דם), הימנעות מסטרס. תרופתי: חוסמי סידן."
@@ -1419,9 +1419,9 @@ const internalData = [
         question: "מטופל עם פגיעה באונה הפרונטלית. מה צפוי להיפגע?",
         options: [
             { text: "תנועה רצונית ודיבור (אזור ברוקה)", correct: true },
-            { text: "שמיעה ושפה קלטנית", correct: false },
-            { text: "ראייה", correct: false },
-            { text: "שיווי משקל", correct: false }
+            { text: "הבנת שפה (אזור ורניקה)", correct: false },
+            { text: "עיבוד ראייה ושדה ראייה", correct: false },
+            { text: "שיווי משקל וקואורדינציה", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "האונה הפרונטלית אחראית על תנועה רצונית (קורטקס מוטורי), שיפוט, תכנון, אישיות ודיבור אקספרסיבי (אזור ברוקה). פגיעה בברוקה = אפזיה מוטורית."
@@ -1431,8 +1431,8 @@ const internalData = [
         options: [
             { text: "אזור ורניקה באונה הטמפורלית", correct: true },
             { text: "אזור ברוקה באונה הפרונטלית", correct: false },
-            { text: "האונה האוקסיפיטלית", correct: false },
-            { text: "המוח הקטן", correct: false }
+            { text: "הקורטקס הראייתי באונה האוקסיפיטלית", correct: false },
+            { text: "המוח הקטן (צרבלום)", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "אזור ורניקה (אונה טמפורלית) אחראי על הבנת שפה. פגיעה = אפזיה קלטנית: המטופל מדבר בשטף אך מילים חסרות משמעות ואינו מבין. ברוקה = אפזיה מוטורית."
@@ -1440,10 +1440,10 @@ const internalData = [
     {
         question: "מטופל עם פגיעה בצרבלום (מוח קטן). מה צפוי?",
         options: [
-            { text: "הפרעה בשיווי משקל וקואורדינציה - צד הפגיעה זהה לצד הנגע", correct: true },
-            { text: "שיתוק בצד הנגדי לפגיעה", correct: false },
-            { text: "אובדן ראייה", correct: false },
-            { text: "אובדן שמיעה", correct: false }
+            { text: "הפרעה בשיווי משקל וקואורדינציה באותו צד", correct: true },
+            { text: "שיתוק ספסטי בצד הנגדי לפגיעה עם החזרים מוגברים", correct: false },
+            { text: "הפרעה בקואורדינציה ובשיווי משקל בצד הנגדי", correct: false },
+            { text: "אפזיה מוטורית ושיתוק פנים", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "הצרבלום שולט על שיווי משקל וקואורדינציה. שליטה איפסילטרלית (אותו צד): פגיעה בצרבלום ימין = הפרעה בצד ימין. שונה מהמוח הגדול שהשליטה קונטרלטרלית."
@@ -1451,20 +1451,20 @@ const internalData = [
     {
         question: "מטופל מחוסר הכרה עם כפיפת גפיים עליונות ופשיטת גפיים תחתונות. מה התנוחה ומה הציון ב-GCS?",
         options: [
-            { text: "דקורטיקציה (Decortication) - תגובה מוטורית 4 ב-GCS", correct: true },
-            { text: "דסרברציה (Decerebration) - תגובה מוטורית 3 ב-GCS", correct: false },
-            { text: "תגובה תקינה - ציון 6 ב-GCS", correct: false },
-            { text: "אין תגובה מוטורית - ציון 1 ב-GCS", correct: false }
+            { text: "דקורטיקציה - תגובה מוטורית 3 ב-GCS", correct: true },
+            { text: "דסרברציה - תגובה מוטורית 2 ב-GCS", correct: false },
+            { text: "דקורטיקציה - תגובה מוטורית 5 ב-GCS", correct: false },
+            { text: "דסרברציה - תגובה מוטורית 4 ב-GCS", correct: false }
         ],
         category: "נוירולוגיה",
-        explanation: "דקורטיקציה: כפיפה (Flexion) של גפיים עליונות, פשיטה של גפיים תחתונות = GCS מוטורי 4. דסרברציה: פשיטה (Extension) של כל הגפיים = GCS מוטורי 3 (חמורה יותר)."
+        explanation: "דקורטיקציה: כפיפה לא תקינה (Abnormal flexion) של גפיים עליונות ופשיטה של גפיים תחתונות = GCS מוטורי 3. דסרברציה: פשיטה (Extension) של כל הגפיים = GCS מוטורי 2 (חמורה יותר). ציון 4 הוא נסיגה מכאב (Withdrawal), תגובה תקינה יותר."
     },
     {
         question: "מהו סולם GCS (Glasgow Coma Scale)?",
         options: [
-            { text: "פקיחת עיניים (1-4) + תגובה מילולית (1-5) + תגובה מוטורית (1-6) = 3-15", correct: true },
-            { text: "לחץ דם + דופק + נשימות = ציון כולל", correct: false },
-            { text: "ציון מ-0 עד 10 בלבד", correct: false },
+            { text: "עיניים (1-4) + מילולית (1-5) + מוטורית (1-6) = 3-15", correct: true },
+            { text: "עיניים (1-5) + מילולית (1-5) + מוטורית (1-5) = 3-15", correct: false },
+            { text: "עיניים (0-4) + מילולית (0-5) + מוטורית (0-6) = 0-15", correct: false },
             { text: "כאב (1-5) + הכרה (1-5) + נשימה (1-5) = 3-15", correct: false }
         ],
         category: "נוירולוגיה",
@@ -1473,10 +1473,10 @@ const internalData = [
     {
         question: "מטופל עם GCS של 7. מה המשמעות?",
         options: [
-            { text: "חוסר הכרה חמור - יש לשקול אינטובציה והגנה על דרכי אוויר", correct: true },
-            { text: "מצב הכרה תקין", correct: false },
-            { text: "ישנוניות קלה בלבד", correct: false },
-            { text: "ציון מקסימלי", correct: false }
+            { text: "חוסר הכרה חמור - לשקול אינטובציה", correct: true },
+            { text: "ירידה קלה בהכרה - מעקב שעתי", correct: false },
+            { text: "חוסר הכרה בינוני - ניטור נוירולוגי", correct: false },
+            { text: "מצב הכרה תקין - המשך שגרה", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "GCS מתחת ל-8 מעיד על חוסר הכרה חמור. המטופל אינו מסוגל להגן על דרכי האוויר ויש לשקול אינטובציה. GCS 3 = מינימלי, GCS 15 = ערני."
@@ -1484,10 +1484,10 @@ const internalData = [
     {
         question: "מהו הרכב נוזל השדרה (CSF) התקין?",
         options: [
-            { text: "צלול וחסר צבע, גלוקוז 50-70 mg/dL, חלבון 15-45 mg/dL", correct: true },
-            { text: "עכור וצהבהב, גלוקוז מעל 100 mg/dL", correct: false },
-            { text: "אדום, חלבון מעל 200 mg/dL", correct: false },
-            { text: "צלול, ללא גלוקוז", correct: false }
+            { text: "צלול וחסר צבע, גלוקוז 50-70, חלבון 15-45 mg/dL", correct: true },
+            { text: "צלול וחסר צבע, גלוקוז 10-20, חלבון 150-450 mg/dL", correct: false },
+            { text: "עכור וצהבהב, גלוקוז 50-70, חלבון 15-45 mg/dL", correct: false },
+            { text: "צלול וורדרד, גלוקוז 100-150, חלבון 15-45 mg/dL", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "CSF תקין: צלול וחסר צבע, נפח 150 מ\"ל, גלוקוז 50-70, חלבון 15-45. בדלקת חיידקית: עכור, גלוקוז נמוך, חלבון גבוה, נויטרופילים."
@@ -1496,9 +1496,9 @@ const internalData = [
         question: "מטופל מיועד לניקור מותני (LP). באיזה גובה מבצעים את הניקור?",
         options: [
             { text: "L3-L4 או L4-L5", correct: true },
-            { text: "T10-T11", correct: false },
-            { text: "C3-C4", correct: false },
-            { text: "L1-L2", correct: false }
+            { text: "T11-T12 או T12-L1", correct: false },
+            { text: "L1-L2 או T12-L1", correct: false },
+            { text: "S1-S2 או S2-S3", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "ניקור מותני מבוצע ב-L3-L4 או L4-L5, מתחת לסיום חוט השדרה (Conus Medullaris ב-L1-L2) כדי למנוע פגיעה בחוט. המטופל במצב עוברי."
@@ -1506,10 +1506,10 @@ const internalData = [
     {
         question: "מטופל לאחר LP מתלונן על כאב ראש חמור בישיבה. מה הפעולה הסיעודית?",
         options: [
-            { text: "להשכיב שטוח, להגביר שתייה, ומעקב אחר הסימנים", correct: true },
-            { text: "להושיב אותו ולתת משככי כאב חזקים בלבד", correct: false },
-            { text: "לבצע LP נוסף", correct: false },
-            { text: "לשלוח לצילום ראש מיידי", correct: false }
+            { text: "השכבה שטוחה, הגברת שתייה ומעקב", correct: true },
+            { text: "הושבה זקופה, הגבלת שתייה ומעקב", correct: false },
+            { text: "השכבה בתנוחת Fowler ומתן משכך כאב", correct: false },
+            { text: "הגבלת נוזלים ובדיקת CT ראש דחופה", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "כאב ראש פוסט-LP נגרם מדליפת CSF. טיפול: שכיבה שטוחה (ללא כרית) למספר שעות, הידרציה מוגברת, קפאין, משככי כאב. במקרים עמידים: Blood Patch."
@@ -1520,7 +1520,7 @@ const internalData = [
             { text: "איסכמי (87% מהמקרים)", correct: true },
             { text: "המורגי (87% מהמקרים)", correct: false },
             { text: "שניהם בשיעור שווה", correct: false },
-            { text: "TIA הוא השכיח ביותר", correct: false }
+            { text: "TIA (שבץ חולף)", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "CVA איסכמי מהווה 87% מהמקרים (חסימת כלי דם). המורגי מהווה 13% (דימום). TIA הוא שבץ חולף (פחות מ-24 שעות) ומהווה אזהרה."
@@ -1529,9 +1529,9 @@ const internalData = [
         question: "מטופל עם שבץ איסכמי חריף. מהו חלון הזמן למתן tPA (מפרק קרישים)?",
         options: [
             { text: "עד 4.5 שעות מתחילת הסימנים", correct: true },
-            { text: "עד 24 שעות", correct: false },
-            { text: "עד שבוע", correct: false },
-            { text: "אין הגבלת זמן", correct: false }
+            { text: "עד 24 שעות מתחילת הסימנים", correct: false },
+            { text: "עד 12 שעות מתחילת הסימנים", correct: false },
+            { text: "עד 72 שעות מתחילת הסימנים", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "tPA (Tissue Plasminogen Activator) ניתן לשבץ איסכמי תוך 4.5 שעות מתחילת הסימנים. לכן חשוב לתעד את זמן תחילת הסימנים. 'Time is Brain'."
@@ -1539,10 +1539,10 @@ const internalData = [
     {
         question: "מהו הגורם השכיח ביותר לשבץ המורגי?",
         options: [
-            { text: "יתר לחץ דם (80% מהמקרים)", correct: true },
-            { text: "טראומה", correct: false },
-            { text: "סוכרת", correct: false },
-            { text: "גידול מוחי", correct: false }
+            { text: "יתר לחץ דם", correct: true },
+            { text: "טראומת ראש", correct: false },
+            { text: "סוכרת לא מאוזנת", correct: false },
+            { text: "גידול מוחי ראשוני", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "יתר לחץ דם הוא הגורם ב-80% ממקרי שבץ המורגי. לחץ דם גבוה כרוני מחליש את דפנות כלי הדם ומוביל לקרע."
@@ -1550,10 +1550,10 @@ const internalData = [
     {
         question: "מטופלת עם חשד לשבץ מוחי. מהם הסימנים על פי BE-FAST?",
         options: [
-            { text: "B-שיווי משקל, E-עיניים, F-פנים צונחים, A-חולשת זרוע, S-הפרעת דיבור, T-זמן להתקשר", correct: true },
-            { text: "B-דם, E-אנרגיה, F-חום, A-אלרגיה, S-ניתוח, T-טראומה", correct: false },
-            { text: "B-נשימה, E-אוזניים, F-רגליים, A-זרועות, S-עור, T-טמפרטורה", correct: false },
-            { text: "B-גב, E-סביבה, F-אוכל, A-פעילות, S-שינה, T-סמים", correct: false }
+            { text: "B-שיווי משקל, E-ראייה, F-צניחת פנים, A-חולשת זרוע, S-דיבור, T-זמן", correct: true },
+            { text: "B-לחץ דם, E-ראייה, F-צניחת פנים, A-חולשת זרוע, S-דיבור, T-טמפרטורה", correct: false },
+            { text: "B-נשימה, E-אוזניים, F-חום, A-אלרגיה, S-סוכר, T-טראומה", correct: false },
+            { text: "B-שיווי משקל, E-ערנות, F-חום, A-כאב בטן, S-עור, T-זמן", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "BE-FAST: Balance (שיווי משקל), Eyes (ראייה כפולה), Face (צניחת פנים), Arm (חולשת זרוע), Speech (הפרעת דיבור), Time (זמן - התקשרו מיד)."
@@ -1561,10 +1561,10 @@ const internalData = [
     {
         question: "מטופל עם שבץ בצד ימין של המוח. מה צפוי?",
         options: [
-            { text: "שיתוק בצד שמאל, הזנחה חד-צדדית שמאלית, הפרעות מרחביות", correct: true },
-            { text: "שיתוק בצד ימין ואפזיה", correct: false },
-            { text: "שיתוק בשתי הרגליים", correct: false },
-            { text: "אובדן שמיעה בלבד", correct: false }
+            { text: "שיתוק שמאלי, הזנחה שמאלית והפרעות מרחביות", correct: true },
+            { text: "שיתוק ימני, אפזיה והפרעות בשפה", correct: false },
+            { text: "שיתוק שמאלי ואפזיה מוטורית מלאה", correct: false },
+            { text: "שיתוק ימני והזנחה חד-צדדית ימנית", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "שבץ בצד ימין: שיתוק שמאלי (קונטרלטרלי), הזנחה חד-צדדית שמאלית (Neglect), הפרעות מרחביות. שבץ בצד שמאל: שיתוק ימני ואפזיה."
@@ -1572,10 +1572,10 @@ const internalData = [
     {
         question: "מהו SAH (Subarachnoid Hemorrhage)?",
         options: [
-            { text: "דימום תת-עכבישי, לרוב מפרץ מפרצת (אנוריזמה), עם כאב ראש פתאומי חמור", correct: true },
-            { text: "דימום מתחת לעצם הגולגולת", correct: false },
-            { text: "דימום בתוך חדרי המוח בלבד", correct: false },
-            { text: "שבץ איסכמי חולף", correct: false }
+            { text: "דימום תת-עכבישי, לרוב מפקיעת מפרצת", correct: true },
+            { text: "דימום אפידורלי, לרוב מקרע עורק מנינגאלי", correct: false },
+            { text: "דימום תת-דוראלי, לרוב מקרע ורידים מגשרים", correct: false },
+            { text: "דימום תוך-חדרי, לרוב מיתר לחץ דם כרוני", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "SAH: דימום תת-עכבישי, לרוב מפקיעת מפרצת. כאב ראש 'הגרוע ביותר בחיי' (Thunderclap Headache) פתאומי וחמור. מפרצות שכיחות ב-Circle of Willis."
@@ -1583,10 +1583,10 @@ const internalData = [
     {
         question: "היכן ממוקמת המפרצת השכיחה ביותר במוח?",
         options: [
-            { text: "עורק מחבר קדמי (Anterior Communicating Artery) ב-Circle of Willis", correct: true },
-            { text: "עורק הצוואר הפנימי", correct: false },
+            { text: "עורק מחבר קדמי (ACoA)", correct: true },
+            { text: "עורק מחבר אחורי (PCoA)", correct: false },
             { text: "עורק בזילרי", correct: false },
-            { text: "עורק מוח אחורי", correct: false }
+            { text: "עורק מוח אמצעי (MCA)", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "המפרצת השכיחה ביותר ממוקמת בעורק המחבר הקדמי (Anterior Communicating Artery) ב-Circle of Willis. פקיעת מפרצת גורמת ל-SAH."
@@ -1594,10 +1594,10 @@ const internalData = [
     {
         question: "מהו מחסום דם-מוח (BBB)?",
         options: [
-            { text: "מחסום סלקטיבי המורכב מאסטרוציטים שמגן על המוח מחומרים בדם", correct: true },
-            { text: "עצם הגולגולת בלבד", correct: false },
-            { text: "קרום הדורה", correct: false },
-            { text: "נוזל השדרה", correct: false }
+            { text: "מחסום סלקטיבי של תאי אנדותל ואסטרוציטים", correct: true },
+            { text: "קרום הדורה העוטף את המוח וחוט השדרה", correct: false },
+            { text: "שכבת נוזל השדרה המרפדת את המוח", correct: false },
+            { text: "מחסום של עצם הגולגולת והקרומים", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "BBB (Blood-Brain Barrier): מורכב מתאי אנדותל הדוקים ואסטרוציטים. מגביל מעבר של חומרים מהדם למוח. חלק מהתרופות אינן חוצות אותו."
@@ -1605,10 +1605,10 @@ const internalData = [
     {
         question: "מטופל עם ICP (לחץ תוך גולגולתי) מוגבר. מהם הסימנים?",
         options: [
-            { text: "כאב ראש, הקאות (ללא בחילה), שינויי הכרה, בצקת פפילה", correct: true },
-            { text: "כאב בטן ושלשולים", correct: false },
-            { text: "כאבי גב תחתון", correct: false },
-            { text: "חום גבוה וצמרמורת", correct: false }
+            { text: "כאב ראש, הקאות, שינויי הכרה ובצקת פפילה", correct: true },
+            { text: "כאב ראש, טכיקרדיה, תת לחץ דם ונשימה מהירה", correct: false },
+            { text: "שלשולים, כאבי בטן ועור חם ויבש", correct: false },
+            { text: "עייפות, עלייה במשקל ועור קר ויבש", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "סימני ICP מוגבר: כאב ראש (מחמיר בבוקר/שכיבה), הקאות סילוניות (ללא בחילה), שינויי הכרה, בצקת פפילה, ברדיקרדיה, יתר לחץ דם ונשימה לא סדירה (Cushing's Triad)."
@@ -1616,10 +1616,10 @@ const internalData = [
     {
         question: "מהי Cushing's Triad ומה היא מעידה?",
         options: [
-            { text: "יתר לחץ דם, ברדיקרדיה, נשימה לא סדירה - מעידה על הרניאציה מוחית", correct: true },
-            { text: "חום, טכיקרדיה, לחץ דם נמוך", correct: false },
-            { text: "כאב, חום, נפיחות", correct: false },
-            { text: "סוכר גבוה, קטונים, חמצת", correct: false }
+            { text: "יתר לחץ דם, ברדיקרדיה ונשימה לא סדירה - ICP מוגבר והרניאציה", correct: true },
+            { text: "תת לחץ דם, טכיקרדיה ונשימה מהירה - הלם תת-נפחי", correct: false },
+            { text: "תת לחץ דם, ורידי צוואר גודשים וקולות לב עמומים - טמפונדה", correct: false },
+            { text: "יתר לחץ דם, טכיקרדיה וחום - סערת בלוטת התריס", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "Cushing's Triad: 1) יתר לחץ דם, 2) ברדיקרדיה, 3) נשימה לא סדירה. מעידה על ICP מוגבר קריטי עם הרניאציה מוחית ממשמשת. מצב חירום!"
@@ -1627,10 +1627,10 @@ const internalData = [
     {
         question: "מטופל לאחר שבץ מוחי סובל מדיספגיה (קושי בבליעה). מה הפעולה הסיעודית?",
         options: [
-            { text: "הערכת בליעה לפני האכלה, הושבה בזווית 90°, מרקם מזון מותאם", correct: true },
-            { text: "להאכיל בשכיבה שטוחה", correct: false },
-            { text: "לתת רק נוזלים דקים", correct: false },
-            { text: "לצנתר מיד ללא הערכה", correct: false }
+            { text: "הערכת בליעה לפני האכלה וישיבה ב-90°", correct: true },
+            { text: "האכלה בשכיבה שטוחה ומתן נוזלים דקים בכוס", correct: false },
+            { text: "הושבה ב-30° ומתן נוזלים דקים בקש", correct: false },
+            { text: "החדרת זונדה מיד, ללא הערכת בליעה מוקדמת", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "בדיספגיה: הערכת בליעה (Swallowing Assessment) לפני כל אכילה PO, הושבה בזווית 90°, התאמת מרקם מזון, מעקב אחר סימני שאיפה (שיעול, חום)."
@@ -1638,10 +1638,10 @@ const internalData = [
     {
         question: "מטופלת עם אפילפסיה בהתקף פרכוסי (Seizure). מה הפעולה הסיעודית?",
         options: [
-            { text: "להגן על הראש, להניח על הצד, לא להכניס חפצים לפה, לתעד זמן ההתקף", correct: true },
-            { text: "להחזיק את הלשון", correct: false },
-            { text: "להכניס חפץ לפה למניעת נשיכה", correct: false },
-            { text: "לנסות לעצור את התנועות בכוח", correct: false }
+            { text: "הגנה על הראש והשכבה על הצד", correct: true },
+            { text: "הכנסת חפץ לפה למניעת נשיכת הלשון", correct: false },
+            { text: "ריסון הגפיים לעצירת התנועות", correct: false },
+            { text: "השכבה על הגב ומתן מים לשתייה", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "בהתקף פרכוסי: הגנה על הראש (כרית), Recovery Position (על הצד), אין להכניס חפצים לפה, תיעוד זמן ומשך ההתקף. מעל 5 דקות = Status Epilepticus = חירום."
@@ -1649,10 +1649,10 @@ const internalData = [
     {
         question: "מטופל עם מנינגיטיס חיידקי. מהם הסימנים האופייניים?",
         options: [
-            { text: "חום גבוה, קשיון עורף, כאב ראש חמור, רגישות לאור (פוטופוביה)", correct: true },
-            { text: "כאבי בטן ושלשולים", correct: false },
-            { text: "פריחה ללא חום", correct: false },
-            { text: "כאבי גב תחתון בלבד", correct: false }
+            { text: "חום, קשיון עורף, כאב ראש ופוטופוביה", correct: true },
+            { text: "כאב ראש חד-צדדי פועם עם אאורה וללא חום", correct: false },
+            { text: "חולשה חד-צדדית פתאומית וצניחת זווית הפה", correct: false },
+            { text: "חום, שיעול ליחתי וקוצר נשימה", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "מנינגיטיס חיידקי: חום גבוה, קשיון עורף (Nuchal Rigidity), כאב ראש חמור, פוטופוביה, סימני Kernig ו-Brudzinski חיוביים. CSF: עכור, גלוקוז נמוך, חלבון גבוה."
@@ -1661,9 +1661,9 @@ const internalData = [
         question: "מטופלת עם טרשת נפוצה (MS). מהו המאפיין של המחלה?",
         options: [
             { text: "דה-מיאלינציה במערכת העצבים המרכזית עם התלקחויות והפוגות", correct: true },
-            { text: "ניוון שרירים בלבד", correct: false },
-            { text: "זיהום ויראלי חד-פעמי", correct: false },
-            { text: "פגיעה בעצבים פריפריים בלבד", correct: false }
+            { text: "דה-מיאלינציה בעצבים ההיקפיים לאחר זיהום", correct: false },
+            { text: "חסר דופמין בגרעיני הבסיס עם החמרה הדרגתית", correct: false },
+            { text: "נוגדנים נגד קולטני אצטילכולין בצומת עצב-שריר", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "MS: מחלה אוטואימונית עם הרס מיאלין במערכת העצבים המרכזית. מאופיינת בהתלקחויות והפוגות (Relapsing-Remitting). סימנים: חולשה, פרסתזיות, הפרעות ראייה."
@@ -1671,10 +1671,10 @@ const internalData = [
     {
         question: "מטופל עם פרקינסון. מהם הסימנים הקלאסיים?",
         options: [
-            { text: "רעד במנוחה, נוקשות שרירים, איטיות תנועה (ברדיקינזיה), הפרעת הליכה", correct: true },
-            { text: "שיתוק חד-צדדי פתאומי", correct: false },
-            { text: "פרכוסים חוזרים", correct: false },
-            { text: "אובדן שמיעה הדרגתי", correct: false }
+            { text: "רעד במנוחה, נוקשות וברדיקינזיה", correct: true },
+            { text: "רעד בכוונה, היפוטוניה ואטקסיה בהליכה", correct: false },
+            { text: "חולשת שרירים שמחמירה במאמץ ופטוזיס", correct: false },
+            { text: "התלקחויות של הפרעות ראייה ונימול", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "פרקינסון: חסר דופמין בגרעיני הבסיס. סימנים: רעד במנוחה (Pill Rolling), ריגידיות (Cogwheel), ברדיקינזיה, הליכה בצעדים קטנים. טיפול: Levodopa."
@@ -1682,10 +1682,10 @@ const internalData = [
     {
         question: "מטופלת עם מיאסטניה גרביס. מהו המנגנון?",
         options: [
-            { text: "נוגדנים עצמיים נגד קולטני אצטילכולין בצומת עצב-שריר", correct: true },
-            { text: "חוסר בדופמין במוח", correct: false },
-            { text: "הרס מיאלין במערכת העצבים", correct: false },
-            { text: "פגיעה בשריר הלב", correct: false }
+            { text: "נוגדנים נגד קולטני אצטילכולין בצומת עצב-שריר", correct: true },
+            { text: "חסר דופמין בגרעיני הבסיס במוח", correct: false },
+            { text: "הרס מיאלין במערכת העצבים המרכזית ובעצב הראייה", correct: false },
+            { text: "ניוון של נוירונים מוטוריים עליונים ותחתונים בחוט השדרה", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "מיאסטניה גרביס: נוגדנים נגד קולטני אצטילכולין בצומת עצב-שריר. גורם לחולשת שרירים שמחמירה עם מאמץ ומשתפרת במנוחה. סיכון לקריזה מיאסטנית (כשל נשימתי)."
@@ -1694,9 +1694,9 @@ const internalData = [
         question: "מטופל עם AVM (Arteriovenous Malformation) מוחי. מהו הסיכון העיקרי?",
         options: [
             { text: "דימום מוחי מפקיעת המלפורמציה", correct: true },
-            { text: "זיהום חיידקי", correct: false },
-            { text: "אנמיה כרונית", correct: false },
-            { text: "אי ספיקת כליות", correct: false }
+            { text: "דמנציה מתקדמת מניוון קורטיקלי", correct: false },
+            { text: "אבצס מוחי מזיהום חיידקי", correct: false },
+            { text: "אנמיה כרונית מאיבוד דם סמוי", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "AVM הוא קשר חריג בין עורקים לוורידים במוח ללא רשת נימית. הסיכון העיקרי הוא דימום מוחי. יכול לגרום גם לפרכוסים וכאבי ראש."
@@ -1704,10 +1704,10 @@ const internalData = [
     {
         question: "מטופל לאחר שבץ מוחי עם המיפלגיה ימנית. מהי ההנחיה הסיעודית בהעברה מהמיטה לכיסא?",
         options: [
-            { text: "למקם את הכיסא בצד הבריא (שמאל) ולהעביר כשהצד הבריא מוביל", correct: true },
-            { text: "למקם את הכיסא בצד הפגוע (ימין)", correct: false },
-            { text: "להרים את המטופל ללא שיתוף פעולה", correct: false },
-            { text: "להשאיר את המטופל במיטה תמיד", correct: false }
+            { text: "כיסא בצד הבריא (שמאל), הצד הבריא מוביל", correct: true },
+            { text: "כיסא בצד הפגוע (ימין), הצד הפגוע מוביל", correct: false },
+            { text: "כיסא בצד הבריא (ימין), הצד הפגוע מוביל", correct: false },
+            { text: "כיסא מול המיטה, הרמה מלאה על ידי הצוות", correct: false }
         ],
         category: "נוירולוגיה",
         explanation: "בהמיפלגיה, הכיסא ממוקם בצד הבריא. המטופל מוביל עם הצד הבריא (חזק) ונתמך בצד הפגוע. יש לעודד עצמאות מרבית ושימוש בצד הבריא."
